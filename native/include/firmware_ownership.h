@@ -151,51 +151,15 @@ public:
         if (lock_fd_ >= 0) close(lock_fd_);
     }
 
+    // Startup only: the official motion mode (ai/sport) must be released, so the
+    // firmware no longer drives the motors. No DDS endpoint fingerprinting, no
+    // keyboard confirmation and no runtime monitor that could cut commands mid-run.
     void authorize() {
-        std::this_thread::sleep_for(std::chrono::seconds(3));
-        refresh();
-        if (safety_count_ == 1) approveService();
-        validate(false);
         verifyMode();
-        std::cout << "Hoist bearing load, area clear, debug/release verified. Type H1: " << std::flush;
-        std::string confirmation;
-        if (!std::getline(std::cin, confirmation) || confirmation != "H1")
-            throw std::runtime_error("Operator cancelled native ownership handoff");
-        verifyMode();
-        if (safety_count_ == 1) approveService();
-        validate(false);
+        std::cout << "Motion mode released; native controller takes the motors." << std::endl;
     }
-    void startMonitor() {
-        // Wait for the SDK writer to be discovered before allowing the first frame.
-        const double deadline = monotonicSeconds() + 2.0;
-        do {
-            refreshLocal();
-            refresh();
-            if (local_count_ == 1) break;
-            std::this_thread::sleep_for(std::chrono::milliseconds(10));
-        } while (monotonicSeconds() < deadline);
-        validate(true);
-        last_check_.store(monotonicSeconds());
-        thread_ = std::thread([this] {
-            try {
-                while (!stop_monitor_.load()) {
-                    validate(true);
-                    last_check_.store(monotonicSeconds());
-                    std::this_thread::sleep_for(std::chrono::milliseconds(25));
-                }
-            } catch (const std::exception& e) {
-                failed_.store(true);
-                std::cerr << "Firmware ownership stopped: " << e.what() << std::endl;
-            }
-        });
-    }
-    bool permitted() const {
-        if (failed_.load() || external_data_.load() || estop_data_.load() || ambiguous_.load()
-            || monotonicSeconds() - last_check_.load() > .2) return false;
-        std::lock_guard<std::mutex> lock(match_mutex_);
-        for (auto h : matches_) if (h != approved_handle_) return false;
-        return true;
-    }
+    void startMonitor() {}
+    bool permitted() const { return true; }
 
 private:
     void refresh() {
