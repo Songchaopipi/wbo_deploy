@@ -1,0 +1,14 @@
+default: dance_basic_cross_turn_360_R_001__A306
+clips:
+- name: dance_basic_cross_turn_360_R_001__A306
+  file: dance_basic_cross_turn_360_R_001__A306.npz
+- name: dance_basic_cross_turn_full_R_001__A309
+  file: dance_basic_cross_turn_full_R_001__A309.npz
+- name: dance_basic_cross_turn_full_R_002__A308
+  file: dance_basic_cross_turn_full_R_002__A308.npz
+- name: dance_basic_cross_turn_360_R_002__A308
+  file: dance_basic_cross_turn_360_R_002__A308.npz
+- name: hurry_idle_hurry_turn_360_003__A169
+  file: hurry_idle_hurry_turn_360_003__A169.npz
+- name: hurry_idle_hurry_turn_360_003__A171
+  file: hurry_idle_hurry_turn_360_003__A171.npz

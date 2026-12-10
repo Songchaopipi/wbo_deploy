@@ -1,0 +1,17 @@
+[bundle] /home/songchao/laptop_upload/g1_deployment/walking/policies/model_15999
+[bundle] checkpoint sha256 28adc930b0679f92d773e9cecad8b305b1e86ec3d129666a71f808152597931b
+[bundle] actor.onnx       aafd15cea116edc8f5bf62d8adb957e6c1da0388240423987a110f433820a51a
+[bundle] nwbo.onnx        c31ac85847036523e3cd6537dae9c15e39319af2138d9abeec63f53531b27e6b
+[bundle] controller.json  24251e48830548ca9c86a9606ce6926af83a1ac8b45d19ad8e8a3c84f6ed86a6
+[bundle] deploy.py        2d6b941809e33f2b2c86f2aa4ffc121082f6c705352b609eeb95253c349e3021
+[bundle] scene.mjb        a70f80bcf2264ccfa4160760be5c912dc9c6824c382c82c007176a848241cc5e
+[gains] kp 40.2 99.1 40.2 99.1 28.5 28.5 40.2 99.1 40.2 99.1 28.5 28.5 40.2 28.5 28.5 14.3 14.3 14.3 14.3 14.3 16.8 16.8 14.3 14.3 14.3 14.3 14.3 16.8 16.8
+[gains] kd 2.56 6.31 2.56 6.31 1.81 1.81 2.56 6.31 2.56 6.31 1.81 1.81 2.56 1.81 1.81 0.91 0.91 0.91 0.91 0.91 1.07 1.07 0.91 0.91 0.91 0.91 0.91 1.07 1.07
+[startup] lowstate ok: mode_machine=5 tick=2198887
+[probe] {'state_writers': ['01105a2d-f8f0-63b4-58e4-5bad00000203'], 'command_readers': ['01105a2d-f8f0-63b4-58e4-5bad00000a04'], 'foreign_writers': [], 'observed_messages': 0, 'matched_foreign_writer': False} CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+[probe] ServiceList=(0, [{'name': 'ai_sport', 'status': 1, 'protect': 0}, {'name': 'audio_player_service', 'status': 0, 'protect': 0}, {'name': 'auto_test_arm', 'status': 1, 'protect': 0}, {'name': 'auto_test_low', 'status': 1, 'protect': 0}, {'name': 'bashrunner', 'status': 0, 'protect': 0}, {'name': 'basic_service', 'status': 0, 'protect': 1}, {'name': 'battery_guard', 'status': 0, 'protect': 0}, {'name': 'chat_go', 'status': 0, 'protect': 0}, {'name': 'dex3_service_l', 'status': 0, 'protect': 0}, {'name': 'dex3_service_r', 'status': 0, 'protect': 0}, {'name': 'g1_arm_example', 'status': 0, 'protect': 0}, {'name': 'lidar_driver', 'status': 0, 'protect': 0}, {'name': 'log_system', 'status': 0, 'protect': 0}, {'name': 'master_service', 'status': 0, 'protect': 1}, {'name': 'motion_switcher', 'status': 0, 'protect': 0}, {'name': 'net_switcher', 'status': 0, 'protect': 0}, {'name': 'ota_box', 'status': 0, 'protect': 0}, {'name': 'ota_pipe', 'status': 0, 'protect': 0}, {'name': 'robot_state', 'status': 0, 'protect': 1}, {'name': 'robot_type_service', 'status': 0, 'protect': 0}, {'name': 'ros_bridge', 'status': 0, 'protect': 0}, {'name': 'state_estimator', 'status': 0, 'protect': 0}, {'name': 'unitree_slam', 'status': 0, 'protect': 0}, {'name': 'video_hub_pc4', 'status': 1, 'protect': 0}, {'name': 'vui_service', 'status': 0, 'protect': 0}, {'name': 'webrtc_bridge', 'status': 0, 'protect': 1}, {'name': 'webrtc_multicast_responder', 'status': 0, 'protect': 0}, {'name': 'webrtc_signal_server', 'status': 0, 'protect': 1}])
+[ClientStub] send request error. id: 5452459069438
+[ClientStub] send request error. id: 5453561245132
+[probe] G1 loco FSM={'fsm_id': (3102, None), 'fsm_mode': (3102, None)}
+[read-only] 100 fresh state frames evaluated, outputs discarded
+[probe] {'state_writers': ['01105a2d-f8f0-63b4-58e4-5bad00000203'], 'command_readers': ['01105a2d-f8f0-63b4-58e4-5bad00000a04'], 'foreign_writers': [], 'observed_messages': 0, 'matched_foreign_writer': False} firmware_debug_ownership=unverified

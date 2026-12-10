@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.16)
+project(unitree_mujoco_wbc LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type")
+set(MUJOCO_SIMULATE_ROOT "${CMAKE_CURRENT_SOURCE_DIR}" CACHE PATH "MuJoCo 3.3.6 simulate SDK")
+list(APPEND CMAKE_PREFIX_PATH "/opt/unitree_robotics/lib/cmake")
+find_package(unitree_sdk2 REQUIRED)
+find_package(Boost REQUIRED COMPONENTS program_options)
+file(GLOB VIEWER_SRC "${MUJOCO_SIMULATE_ROOT}/mujoco/simulate/glfw_*.cc" "${MUJOCO_SIMULATE_ROOT}/mujoco/simulate/platform_*.cc")
+add_executable(unitree_mujoco_wbc src/main.cc src/joystick/joystick.cc src/lodepng/lodepng.cpp
+ ${VIEWER_SRC} "${MUJOCO_SIMULATE_ROOT}/mujoco/simulate/simulate.cc")
+target_include_directories(unitree_mujoco_wbc PRIVATE /usr/local/include/iceoryx/v2.0.2
+ "${MUJOCO_SIMULATE_ROOT}/mujoco/include" "${MUJOCO_SIMULATE_ROOT}/mujoco/simulate" src/lodepng)
+target_link_directories(unitree_mujoco_wbc PRIVATE "${MUJOCO_SIMULATE_ROOT}/mujoco/lib")
+target_link_libraries(unitree_mujoco_wbc PRIVATE pthread mujoco glfw yaml-cpp unitree_sdk2 Boost::program_options fmt)
+set_target_properties(unitree_mujoco_wbc PROPERTIES BUILD_RPATH "$ORIGIN/../mujoco/lib;/opt/unitree_robotics/lib")

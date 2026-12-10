@@ -1,0 +1,121 @@
+# G1 WBC tracking: one policy, many motion clips (see config/clips/).
+policy_dir: config/policy/advanced_bf
+clips_dir: config/clips
+clips_manifest: manifest.yaml
+
+safety:
+  state_timeout_s: 0.10
+  policy_timeout_s: 0.10
+  policy_startup_timeout_s: 0.5
+  require_tick_progress: true
+  max_joint_velocity: 35.0
+  max_base_angular_velocity: 20.0
+  max_temperature: 80.0
+  max_target_velocity: 8.0
+  damping_kd: 3.0
+  terminal_joint_velocity: 0.5
+  terminal_anchor_linear_velocity: 0.15
+  terminal_anchor_angular_velocity: 0.3
+  stand_max_tilt: 0.35
+  stand_max_joint_velocity: 1.0
+  stand_max_joint_error: 0.5
+
+FSM:
+  _:
+    Passive:
+      id: 1
+    FixStand:
+      id: 2
+    Wbc_Tracking:
+      id: 3
+      type: WbcTracking
+    FloorReady:
+      id: 4
+
+  Passive:
+    transitions:
+      FixStand: LT + up.on_pressed
+      FloorReady: LT + down.on_pressed
+    mode: [
+      1,1,1,1,1,1,
+      1,1,1,1,1,1,
+      1,1,1,
+      1,1,1,1,1,1,1,
+      1,1,1,1,1,1,1,
+    ]
+    kd: [
+      3,3,3,3,3,3,
+      3,3,3,3,3,3,
+      3,3,3,
+      3,3,3,3,3,3,3,
+      3,3,3,3,3,3,3,
+    ]
+
+  FixStand:
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + A.on_pressed
+    kp: [
+      100,100,100,150,40,40,
+      100,100,100,150,40,40,
+      200,200,200,
+      40,40,40,40,40,40,40,
+      40,40,40,40,40,40,40,
+    ]
+    kd: [
+      2,2,2,4,2,2,
+      2,2,2,4,2,2,
+      5,5,5,
+      10,10,10,10,10,10,10,
+      10,10,10,10,10,10,10,
+    ]
+    ts: [0, 2]
+    qs: [
+      [],
+      [ -0.1, 0,0,0.3,-0.2,0,
+        -0.1, 0,0,0.3,-0.2,0,
+        0,0,0,
+        0.35, 0.18,0,0.87,0,0,0,
+        0.35,-0.18,0,0.87,0,0,0
+      ]
+    ]
+
+  FloorReady:
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + Y.on_pressed
+    ts: [0, 2]
+    kp: [
+      100,100,100,150,40,40,
+      100,100,100,150,40,40,
+      200,200,200,
+      40,40,40,40,40,40,40,
+      40,40,40,40,40,40,40,
+    ]
+    kd: [
+      2,2,2,4,2,2,
+      2,2,2,4,2,2,
+      5,5,5,
+      10,10,10,10,10,10,10,
+      10,10,10,10,10,10,10,
+    ]
+
+  Wbc_Tracking:
+    transitions:
+      Passive: LT + B.on_pressed
+    clip_next: RT + right.on_pressed
+    clip_prev: RT + left.on_pressed
+    clip_play: A.on_pressed
+    clip_stop: X.on_pressed
+    deadman: RB
+    clip_getup: up.on_pressed
+    clip_liedown: down.on_pressed
+    pose_clips:
+      getup: getup_01
+      liedown: liedown_01
+    time_start: 0.0
+    end_state: FixStand
+    terminal_hold_s: 0.5
+    terminal_timeout_s: 3.0
+    initial_pose_tolerance: 0.6
+    max_reference_tilt_error: 0.9

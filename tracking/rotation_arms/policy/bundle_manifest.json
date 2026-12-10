@@ -1,0 +1,67 @@
+{
+  "schema": "supermimic_tracking_deploy_bundle_v1",
+  "hardware_validated": false,
+  "controller_sha256": "6d1e9643d791565c2f160f927faaa59b7707df58784b96d2acf42d4143f30b78",
+  "files": {
+    "controller.yaml": {
+      "size": 3626,
+      "sha256": "a7a5e9c6e06a8125bf8a21070562dc8a314abe6ea678d0bee539be51b1ae6c7f"
+    },
+    "motions/Turn_Start_Jog_0135_001__A017.npz": {
+      "size": 8623324,
+      "sha256": "87e6b3e8ba83de6619dda76eb902e1fc6a7dd8f18f377a3fea95d9948b1fff57"
+    },
+    "motions/dance_basic_cross_turn_360_R_001__A306.npz": {
+      "size": 208092,
+      "sha256": "a68e1b2fa11d4d9baebbb1e773b27d85caf450b542a443f5ee899f444d4abe88"
+    },
+    "motions/dance_basic_cross_turn_360_R_002__A308.npz": {
+      "size": 245724,
+      "sha256": "c6aec0755ea8abd8423348e8153f2a5de84244e6da6341a2c0f05805745b8523"
+    },
+    "motions/dance_basic_cross_turn_full_R_001__A309.npz": {
+      "size": 294108,
+      "sha256": "e64fec4caaf8eab23d80f2a64c0b6222a54bd1bfbe17251adafd8f0149e86437"
+    },
+    "motions/dance_basic_cross_turn_full_R_002__A308.npz": {
+      "size": 371164,
+      "sha256": "280fd5dc25f8b66fda25b0a1f20422b2a4f59c2727fabda517ee84e06d031252"
+    },
+    "motions/hurry_idle_hurry_turn_360_003__A169.npz": {
+      "size": 277980,
+      "sha256": "5f2fd1a3513b408b4231a5984f810b8f748bd74ca4e29806ca68bb847e7d730e"
+    },
+    "motions/hurry_idle_hurry_turn_360_003__A171.npz": {
+      "size": 277980,
+      "sha256": "13b4ede8ddf586cedc5138f48a76f872101a64b024ba3f70d2ce956fab7e6ea2"
+    },
+    "motions/manifest.yaml": {
+      "size": 635,
+      "sha256": "e836d769fc6621e890da4b04b190fdad63abc4ce0191e794962a4f88a5bca062"
+    },
+    "motions/motion_manifest.json": {
+      "size": 5237,
+      "sha256": "4ef5abd5e3726bf15582e6a1ad549eda1bef02c92cf182bfaa4b2da5cca5256a"
+    },
+    "params/config.json": {
+      "size": 4740,
+      "sha256": "81990dda4feca60cae681f4232bea7c10a126376661168ea63045db6f9f16ac9"
+    },
+    "params/export_report.json": {
+      "size": 1194,
+      "sha256": "eac04dc7ac609e679569485864efc76b4dd89463f74ad9855604272d51e856a4"
+    },
+    "params/policy.onnx": {
+      "size": 28461174,
+      "sha256": "b6b21b9bb8ba5fe055e64ea203142736d9e6a99ec17e9c91b4e77f9a4cb7ffb4"
+    },
+    "params/wbo_evaluation.onnx": {
+      "size": 4303104,
+      "sha256": "573e8ee8695d277eec977f4ad1d7fcd05645857eac63d3d8918d237856a8461d"
+    },
+    "validation/native_replay.npz": {
+      "size": 877690,
+      "sha256": "a91ad84c3dd8072f3995ec87cde6a70511a87f551b5f6eedfb8f7aaaf3d02173"
+    }
+  }
+}

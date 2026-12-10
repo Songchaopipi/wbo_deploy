@@ -1,0 +1,26 @@
+{
+  "controller_sha256": "a6198f9a2319e0c75e164fc60f5832efd354b23702b2b96a0c2f52303b2b2dcd",
+  "hardware_test": "not_run",
+  "offline_library": "Preflight OK: mode=wbo, clips=136, obs=93, actions=29, dt=0.02, enable=held, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+  "parity": {
+    "frames": 256,
+    "max_observation_error": 1.40666962e-05,
+    "max_goal_error": 7.74860382e-07,
+    "max_action_error": 1.40666962e-05,
+    "max_target_error": 6.16908073e-06
+  },
+  "playlist_preflights": [
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
+    "Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)"
+  ],
+  "preparation_tilt_rad": 0.5,
+  "max_reference_tilt_error": 1.35
+}

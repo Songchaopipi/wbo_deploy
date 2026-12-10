@@ -1,0 +1,15 @@
+{
+  "states": [
+    "[23:30:32] state -> INTERP",
+    "[23:30:34] state -> HOLD",
+    "[23:30:36] state -> POLICY",
+    "[SAFETY] DAMP: operator L2+B",
+    "[23:31:21] state -> DAMP"
+  ],
+  "active_min_z_m": 0.6969102476958355,
+  "active_final_z_m": 0.7823873208011949,
+  "active_max_tilt_deg": 5.926164376941592,
+  "straight_distance_m": 5.117191453418797,
+  "active_samples": 2076,
+  "passed": true
+}

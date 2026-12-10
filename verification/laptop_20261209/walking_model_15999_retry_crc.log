@@ -1,0 +1,13 @@
+{
+  "states": [
+    "[22:50:12] state -> INTERP",
+    "[22:50:14] state -> HOLD",
+    "[22:50:16] state -> POLICY"
+  ],
+  "active_min_z_m": 0.697031720747542,
+  "active_final_z_m": 0.7823050271091062,
+  "active_max_tilt_deg": 5.691638218139423,
+  "straight_distance_m": 5.165182051002698,
+  "active_samples": 2092,
+  "passed": true
+}

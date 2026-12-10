@@ -1,0 +1,24 @@
+READ ONLY: subscribing rt/lowstate; no control commands. Showing 5 of 29 motors closest to temperature limits.
+T0=casing limit=80 C; T1=winding limit=80 C; config=tracking/policy/controller.yaml
+Waiting for fresh CRC-valid LowState; do not use stale temperatures.
+
+tick=206977 age=0.000s
+motor= 4 left_ankle_pitch_joint T0=39 T1=37 C dq=0.001 rad/s tau_est=0.032 Nm
+motor= 5 left_ankle_roll_joint T0=39 T1=38 C dq=-0.005 rad/s tau_est=-0.164 Nm
+motor=10 right_ankle_pitch_joint T0=39 T1=38 C dq=-0.000 rad/s tau_est=-0.027 Nm
+motor=18 left_elbow_joint T0=39 T1=38 C dq=0.003 rad/s tau_est=-0.062 Nm
+motor=28 right_wrist_yaw_joint T0=39 T1=28 C dq=-0.001 rad/s tau_est=0.000 Nm
+
+tick=207983 age=0.001s
+motor= 4 left_ankle_pitch_joint T0=39 T1=38 C dq=-0.001 rad/s tau_est=0.205 Nm
+motor= 5 left_ankle_roll_joint T0=39 T1=38 C dq=-0.001 rad/s tau_est=-0.090 Nm
+motor=10 right_ankle_pitch_joint T0=39 T1=38 C dq=-0.001 rad/s tau_est=-0.027 Nm
+motor=18 left_elbow_joint T0=39 T1=38 C dq=-0.012 rad/s tau_est=-0.062 Nm
+motor=28 right_wrist_yaw_joint T0=39 T1=28 C dq=-0.001 rad/s tau_est=0.020 Nm
+
+tick=208988 age=0.000s
+motor= 4 left_ankle_pitch_joint T0=39 T1=38 C dq=-0.002 rad/s tau_est=0.205 Nm
+motor= 5 left_ankle_roll_joint T0=39 T1=38 C dq=-0.004 rad/s tau_est=-0.090 Nm
+motor=10 right_ankle_pitch_joint T0=39 T1=38 C dq=-0.005 rad/s tau_est=-0.027 Nm
+motor=18 left_elbow_joint T0=39 T1=38 C dq=-0.009 rad/s tau_est=-0.062 Nm
+motor=28 right_wrist_yaw_joint T0=39 T1=28 C dq=0.000 rad/s tau_est=0.020 Nm

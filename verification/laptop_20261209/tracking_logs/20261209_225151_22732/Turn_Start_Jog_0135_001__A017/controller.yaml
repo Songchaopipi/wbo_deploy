@@ -1,0 +1,209 @@
+policy_dir: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+clips_dir: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225151_22732/Turn_Start_Jog_0135_001__A017/motions
+clips_manifest: manifest.yaml
+safety:
+  require_held_deadman: false
+  state_timeout_s: 0.1
+  policy_timeout_s: 0.1
+  policy_startup_timeout_s: 0.5
+  require_tick_progress: true
+  max_joint_velocity: 35.0
+  max_base_angular_velocity: 20.0
+  max_temperature: 80.0
+  max_target_velocity: 8.0
+  damping_kd: 3.0
+FSM:
+  _:
+    Passive:
+      id: 1
+    FixStand:
+      id: 2
+    Wbc_Tracking:
+      id: 3
+      type: WbcTracking
+  Passive:
+    transitions:
+      FixStand: LT + up
+    kd:
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+  FixStand:
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + A
+    kp:
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 200
+    - 200
+    - 200
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    kd:
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 5
+    - 5
+    - 5
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    ts:
+    - 0.0
+    - 0.02
+    qs:
+    - []
+    - - -0.13620389997959137
+      - 0.03750157356262207
+      - 0.2060229629278183
+      - 0.14961260557174683
+      - -0.19577887654304504
+      - 0.007389561738818884
+      - -0.15120039880275726
+      - -0.06329493969678879
+      - -0.29211631417274475
+      - 0.2192336767911911
+      - -0.2515999376773834
+      - -0.017735078930854797
+      - -0.06622639298439026
+      - -0.028274741023778915
+      - -0.1019565686583519
+      - 0.06356555223464966
+      - 0.1432143896818161
+      - -0.3528313934803009
+      - 1.039831280708313
+      - 0.14677022397518158
+      - -0.05818723142147064
+      - 0.01667872816324234
+      - 0.11889635026454926
+      - -0.08449820429086685
+      - 0.21591287851333618
+      - 1.0688735246658325
+      - -0.19183579087257385
+      - -0.12510672211647034
+      - 0.033525146543979645
+  Wbc_Tracking:
+    auto_play_on_entry: true
+    transitions:
+      Passive: LT + B.on_pressed
+    clip_next: RT + right.on_pressed
+    clip_prev: RT + left.on_pressed
+    clip_play: A.on_pressed
+    clip_stop: X.on_pressed
+    deadman: ''
+    clip_getup: ''
+    clip_liedown: ''
+    pose_clips: {}
+    time_start: 0.0
+    end_state: Passive
+    terminal_hold_s: 0.5
+    terminal_timeout_s: 3.0
+    initial_pose_tolerance: 0.6
+    max_reference_tilt_error: 0.9
+    policy_dir: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+    clips_dir: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225151_22732/Turn_Start_Jog_0135_001__A017/motions
+    clips_manifest: manifest.yaml
+    policy_backend: supermimic_tracking
+    pd_torque_clipping:
+      enabled: true
+      fraction: 1.0
+      joint_max_torque:
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 50.0
+      - 50.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0

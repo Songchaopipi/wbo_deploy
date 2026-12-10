@@ -1,0 +1,192 @@
+{
+  "schema": "ddc_cpp_lifecycle_validation_v1",
+  "backend": "cpp_loopback_dds",
+  "telemetry_schema": "ddc_lifecycle_telemetry_v1",
+  "acceptance_revision": "holosoma_stable_stand_v1",
+  "profile_sha256": "8ab9dc17df385db797077a6b58381e8b0cb3a6c86e5665899383f144380dcb6c",
+  "standing_policy_sha256": "c9d310f479c2da1e86f468de24f64e102a2a275c14eed0fa341473612d942294",
+  "num_clips": 10,
+  "success_count": 2,
+  "command_guards_enabled": true,
+  "reference_pose_freeze_used": false,
+  "hardware_used": false,
+  "clips": [
+    {
+      "clip": "sample_left_mirror_7232_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.94,
+      "min_z_m": 0.603207913902,
+      "final_z_m": 0.767523637494,
+      "final_roll_rad": 0.0101202996465,
+      "final_pitch_rad": 0.0323496099249,
+      "left_force_n": 166.358852695,
+      "right_force_n": 160.723379642,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.243046265222,
+      "physical_stand_hold_s": 3.0599999999999987,
+      "support_max_slip_m_s": 0.0118016486585,
+      "preparatory_swing_force_max_n": 0.0,
+      "plateau_arm_speed_rms_rad_s": 0.13160133895837436,
+      "plateau_arm_joint_drift_max_rad": 0.17645325180999993,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_130549_025734223_sample_left_mirror_7232_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "b80b32e3e1150cc5596680718a672656aa76b247cb1cf3549a4139e4c4e4c519",
+          "size": 3202581
+        },
+        "plant.csv": {
+          "sha256": "82d96d11a7fa20ddeb33771da23c33b70dc6b61217758a49f4d49a6266d1558c",
+          "size": 4712528
+        },
+        "controller.log": {
+          "sha256": "9f0cb793d189c1ab89588bae154e578459be6037001f2f8d607255d6d73022f6",
+          "size": 5541
+        },
+        "plant.log": {
+          "sha256": "468c7bde371490eb1d1397cba8a7b18cf01a00a185f7a2909e6d0977cb09e735",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "3780d6cea95897e28eb922d778c94dfcb396a9535f5e80a576742e22d20262da",
+          "size": 4607
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "9ec4b6ee9d3d54512fb1075f0e111d7345dc2cef3c5250f95cfbb8c205299f52",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "6ea3c8d1d7214c98712bd96a1d4e30764e4004f70e829fb9cc6965c50d01b2c5",
+        "size": 1737
+      }
+    },
+    {
+      "clip": "sample_left_4994_mj",
+      "success": false,
+      "failures": [
+        "arm/torso contact (peak count 1)"
+      ]
+    },
+    {
+      "clip": "sample_left_mirror_9126_mj",
+      "success": false,
+      "failures": [
+        "raised swing foot loaded or missing sustained raised-foot evidence"
+      ]
+    },
+    {
+      "clip": "sample_left_8770_mj",
+      "success": false,
+      "failures": [
+        "arm/torso contact (peak count 1)"
+      ]
+    },
+    {
+      "clip": "sample_left_mirror_7443_mj",
+      "success": false,
+      "failures": [
+        "arm/torso contact (peak count 1)"
+      ]
+    },
+    {
+      "clip": "sample_right_4442_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 10.02,
+      "min_z_m": 0.654465940612,
+      "final_z_m": 0.768142654652,
+      "final_roll_rad": 0.00787185603376,
+      "final_pitch_rad": 0.032451069137,
+      "left_force_n": 156.567155596,
+      "right_force_n": 170.524512012,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.25095904115300005,
+      "physical_stand_hold_s": 3.080000000000002,
+      "support_max_slip_m_s": 0.0065958344993,
+      "preparatory_swing_force_max_n": 0.0,
+      "plateau_arm_speed_rms_rad_s": 0.0946537644346973,
+      "plateau_arm_joint_drift_max_rad": 0.11181493414499999,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_130549_025491183_sample_right_4442_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "f1aa79d5269a84107cabd6af076a8a76400e50aeec3733319dc3941889cb6e5d",
+          "size": 3207336
+        },
+        "plant.csv": {
+          "sha256": "d80804f8e43b491dd33219e8156950a1092c92153c1f7137884b1080218a91ae",
+          "size": 4702191
+        },
+        "controller.log": {
+          "sha256": "59183554202b56e9e0a6f7458cede3174eff6e4bf955124a6f19794467608180",
+          "size": 5517
+        },
+        "plant.log": {
+          "sha256": "3beb2a023de62954e2c2a1a1ef08aa0bf0a5a05cf25028ab45e5b7a954997344",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "5155e10d6984c1c7d9e29a04d293ac5bf42425f30f17cf4645ac4454a0454995",
+          "size": 4589
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "c92e5ed947b91b66f25a798481f0d87b4ac6fbfdc765f707958e5ad0bdd4b68b",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "8522e3335266d7c7c577943d42f742fa15844b20e5ddd63f911cfea1697d93ea",
+        "size": 1719
+      }
+    },
+    {
+      "clip": "sample_right_mirror_1104_mj",
+      "success": false,
+      "failures": [
+        "arm/torso contact (peak count 1)"
+      ]
+    },
+    {
+      "clip": "sample_right_mirror_2090_mj",
+      "success": false,
+      "failures": [
+        "arm/torso contact (peak count 1)"
+      ]
+    },
+    {
+      "clip": "sample_right_483_mj",
+      "success": false,
+      "failures": [
+        "arm/torso contact (peak count 1)"
+      ]
+    },
+    {
+      "clip": "sample_right_3377_mj",
+      "success": false,
+      "failures": [
+        "arm/torso contact (peak count 1)"
+      ]
+    }
+  ],
+  "checkpoint_sha256": "12ab1fc74936ae5ba4681193697284e966c153abb852c143ff48198da962f730",
+  "policy_sha256": "d6a709e62b2d9b18a1834a0f4219ee631c3f30bdf3a100064085a9c367208795",
+  "motion_manifest_sha256": "611d44a81261271bfff02a98a58c45da50c904310ef8edd177447c1f8e462bb8",
+  "selection_sha256": "ff39cce34368a847eafefbd2cbf97e9d6043d01ee94b044db502c9bc6d1ec12c",
+  "controller_sha256": "9d9fe8ba44f6026c5a2cb14a37ed0bf501afa1f0486803dfcbe975c29ee6efd8",
+  "simulator_sha256": "acb476c32340f37058130950a77a1803e4bae9197f841394dda450bb99365707",
+  "selection_table_sha256": "2b65ce28ec956cb1c95dc701f1033120750807495509900612115dcddd996336"
+}

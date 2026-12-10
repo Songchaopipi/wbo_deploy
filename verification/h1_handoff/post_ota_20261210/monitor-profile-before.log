@@ -1,0 +1,2 @@
+endpoint counts {'publications': 103, 'subscriptions': 131, 'participants': 21}
+check ms median/max 35.23020450029435 90.41607499966631 heartbeat gap median/max 60.6548584992197 115.56157800077926 CRC 0

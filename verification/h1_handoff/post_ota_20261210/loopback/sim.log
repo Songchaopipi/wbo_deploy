@@ -1,0 +1,26 @@
+1796835306.602060 [190]     python: selected interface "lo" is not multicast-capable: disabling multicast
+pygame 2.6.1 (SDL 2.28.4, Python 3.11.15)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+[sim] scene=/home/songchao/laptop_upload/g1_deployment/walking/vendor/unitree_mujoco/unitree_robots/g1/scene_29dof.xml nu=29 dt=0.005 domain=190 iface=lo init=knees_bent band_file=/home/songchao/laptop_upload/g1_deployment/verification/h1_handoff/post_ota_20261210/loopback/band band_length=1.0 mode_machine=5 lock_waist=False locked motors=[] motor_temp=0 mass=35.112
+[sim] physics frozen until first rt/lowcmd arrives ...
+[sim] first LowCmd received, starting physics
+[sim] t=   0.00s elastic band ON
+[sim] t=   5.00s rtf=0.97 pelvis_z=0.662 tilt=  5.9deg band=1 lowcmd_rx=2591
+[sim] buttons -> ['L2', 'up']
+[sim] buttons -> -
+[sim] t=  10.00s rtf=0.97 pelvis_z=0.777 tilt=  4.2deg band=1 lowcmd_rx=5160
+[sim] buttons -> ['R2', 'A']
+[sim] buttons -> -
+[sim] t=  12.00s elastic band OFF
+[sim] t=  15.00s rtf=0.97 pelvis_z=0.782 tilt=  1.5deg band=0 lowcmd_rx=7761
+[sim] t=  20.00s rtf=0.96 pelvis_z=0.706 tilt=  2.0deg band=0 lowcmd_rx=10375
+[sim] t=  25.00s rtf=0.96 pelvis_z=0.704 tilt=  2.1deg band=0 lowcmd_rx=12973
+[sim] t=  30.00s rtf=0.96 pelvis_z=0.705 tilt=  1.6deg band=0 lowcmd_rx=15558
+[sim] t=  35.00s rtf=0.96 pelvis_z=0.704 tilt=  1.6deg band=0 lowcmd_rx=18159
+[sim] t=  40.00s rtf=0.96 pelvis_z=0.704 tilt=  1.1deg band=0 lowcmd_rx=20746
+[sim] t=  45.00s rtf=0.96 pelvis_z=0.705 tilt=  0.9deg band=0 lowcmd_rx=23338
+[sim] t=  50.00s rtf=0.96 pelvis_z=0.782 tilt=  1.4deg band=0 lowcmd_rx=25927
+[sim] buttons -> ['L2', 'B']
+[sim] buttons -> -
+[sim] t=  55.00s rtf=0.96 pelvis_z=0.147 tilt=122.3deg band=0 lowcmd_rx=28515
+[sim] exit (signal)

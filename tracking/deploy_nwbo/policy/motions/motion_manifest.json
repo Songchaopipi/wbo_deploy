@@ -1,0 +1,2520 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "policy_step_dt": 0.02,
+  "joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint"
+  ],
+  "body_names": [
+    "pelvis",
+    "left_hip_pitch_link",
+    "left_hip_roll_link",
+    "left_hip_yaw_link",
+    "left_knee_link",
+    "left_ankle_pitch_link",
+    "left_ankle_roll_link",
+    "right_hip_pitch_link",
+    "right_hip_roll_link",
+    "right_hip_yaw_link",
+    "right_knee_link",
+    "right_ankle_pitch_link",
+    "right_ankle_roll_link",
+    "waist_yaw_link",
+    "waist_roll_link",
+    "torso_link",
+    "left_shoulder_pitch_link",
+    "left_shoulder_roll_link",
+    "left_shoulder_yaw_link",
+    "left_elbow_link",
+    "left_wrist_roll_link",
+    "left_wrist_pitch_link",
+    "left_wrist_yaw_link",
+    "right_shoulder_pitch_link",
+    "right_shoulder_roll_link",
+    "right_shoulder_yaw_link",
+    "right_elbow_link",
+    "right_wrist_roll_link",
+    "right_wrist_pitch_link",
+    "right_wrist_yaw_link"
+  ],
+  "default": "walk_01",
+  "motion_values_changed": true,
+  "joint_order_handling": "reject_noncanonical",
+  "clips": [
+    {
+      "name": "idle_vigilance_loop_R_001__A503",
+      "file": "idle_vigilance_loop_R_001__A503.npz",
+      "source": "/home/songchao/paper_template/tase_WBO_RL/tasks/single_support/ddc/deploy/wbc-g1-deploy/config/comparisons/rotation_tracking/advanced_tracking/motions/idle_vigilance_loop_R_001__A503.npz",
+      "source_sha256": "bdc2d88249289a8ad96b22606a32d53c6df881f3b38be864411f38c629d173b8",
+      "frames": 371,
+      "fps": 50.0,
+      "duration_seconds": 7.4,
+      "body_names_assumed_canonical": false,
+      "omitted_metadata": [],
+      "sha256": "bdc2d88249289a8ad96b22606a32d53c6df881f3b38be864411f38c629d173b8"
+    },
+    {
+      "name": "big_light_two_hands_hold_long_R_001__A508",
+      "file": "big_light_two_hands_hold_long_R_001__A508.npz",
+      "source": "/home/songchao/paper_template/tase_WBO_RL/tasks/single_support/ddc/deploy/wbc-g1-deploy/config/comparisons/rotation_tracking/carry/motions/big_light_two_hands_hold_long_R_001__A508.npz",
+      "source_sha256": "d50596dce2327403855b00bfc49f1f481f87a15932163861057c20b39f495977",
+      "frames": 1713,
+      "fps": 50.0,
+      "duration_seconds": 34.24,
+      "body_names_assumed_canonical": false,
+      "omitted_metadata": [],
+      "sha256": "d50596dce2327403855b00bfc49f1f481f87a15932163861057c20b39f495977"
+    },
+    {
+      "name": "pass_beer_R_002__A533_M",
+      "file": "pass_beer_R_002__A533_M.npz",
+      "source": "/home/songchao/paper_template/tase_WBO_RL/tasks/single_support/ddc/deploy/wbc-g1-deploy/config/comparisons/rotation_tracking/pick_place/motions/pass_beer_R_002__A533_M.npz",
+      "source_sha256": "77e7893e98a8109c19b0294db302afdc3d4c719da5ea7e6af8e2692237ed0dd7",
+      "frames": 260,
+      "fps": 50.0,
+      "duration_seconds": 5.18,
+      "body_names_assumed_canonical": false,
+      "omitted_metadata": [],
+      "sha256": "77e7893e98a8109c19b0294db302afdc3d4c719da5ea7e6af8e2692237ed0dd7"
+    },
+    {
+      "name": "walk_01",
+      "file": "walk_01.npz",
+      "source": "/home/songchao/paper_template/tase_WBO_RL/tasks/single_support/ddc/deploy/wbc-g1-deploy/config/clips/walk_01.npz",
+      "source_sha256": "0eddb1de1158f3953742c7ca6eae048a0d0da16bbcceb4ded788e3ba2dce3518",
+      "frames": 411,
+      "fps": 50.0,
+      "duration_seconds": 8.2,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "05812c93ea9dfb63410111b6de4561093f482a49c9fd12fdc7f03d6a4d495535"
+    },
+    {
+      "name": "injured_R_leg_idle_turn_360_004__A169",
+      "file": "injured_R_leg_idle_turn_360_004__A169.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_idle_turn_360_004__A169.npz",
+      "source_sha256": "4d198b60009d688676f2e0dd1175a503d042b57427903dc53a483ecd267d0463",
+      "frames": 321,
+      "fps": 50.0,
+      "duration_seconds": 6.4,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "09eae2ee8370733341857729d8534db773438d7829949d9474039a33f1699ccf"
+    },
+    {
+      "name": "Turn_Start_Walk_0225_001__A019_M",
+      "file": "Turn_Start_Walk_0225_001__A019_M.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/Turn_Start_Walk_0225_001__A019_M.npz",
+      "source_sha256": "68a63eec5d8a4d65bffe30787fe0576fcaff3ea53d9b1fffbd6144dd2f7f2955",
+      "frames": 502,
+      "fps": 50.0,
+      "duration_seconds": 10.02,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "92fc4f2e7645c30b0e6c47e29ac948a2f75c058a4300fb338305ad2dc4c7caed"
+    },
+    {
+      "name": "Turn_Start_Jog_0135_001__A017",
+      "file": "Turn_Start_Jog_0135_001__A017.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/Turn_Start_Jog_0135_001__A017.npz",
+      "source_sha256": "b89e110fd665e863ed94a2e11e353d3e5ffcc015d4a2fab4f42fa89badf3c1cd",
+      "frames": 4810,
+      "fps": 50.0,
+      "duration_seconds": 96.18,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "87e6b3e8ba83de6619dda76eb902e1fc6a7dd8f18f377a3fea95d9948b1fff57"
+    },
+    {
+      "name": "turn_start_jog_045_001__A035_M",
+      "file": "turn_start_jog_045_001__A035_M.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_start_jog_045_001__A035_M.npz",
+      "source_sha256": "e6b7056ccfb53578b15f2fafd917c21cf5c252fcdeb78744520687dbf598608d",
+      "frames": 171,
+      "fps": 50.0,
+      "duration_seconds": 3.4,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "62fe897998549c11c285db4b0a2e56a73e0a9fc9a36ac13dfa12b81e0509a596"
+    },
+    {
+      "name": "fancy_spin_R_001__A431",
+      "file": "fancy_spin_R_001__A431.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/fancy_spin_R_001__A431.npz",
+      "source_sha256": "fc2e17bbea4ab28222fe16c3366aa372fc0c2a1a4b7360d02911b0d2aeab7ad0",
+      "frames": 343,
+      "fps": 50.0,
+      "duration_seconds": 6.84,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "3623201f9f4e5438ff4ea6f3a6fccb8178247981b0289f13a18f1fc9d346a6a0"
+    },
+    {
+      "name": "dance_vouge_pivot_walks_180_R_004__A316_M",
+      "file": "dance_vouge_pivot_walks_180_R_004__A316_M.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_vouge_pivot_walks_180_R_004__A316_M.npz",
+      "source_sha256": "e77911cf8f420fbfb1994e3bb44783dcf847b20ed9a42f579ba377e09fd17d55",
+      "frames": 498,
+      "fps": 50.0,
+      "duration_seconds": 9.94,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "96c6388dadfdfaa2bf7819726430a2180570b9d1ffefbc5c304ecd19a1ee5cd2"
+    },
+    {
+      "name": "jog_avoid_bump_spin_270_R_013__A184_M",
+      "file": "jog_avoid_bump_spin_270_R_013__A184_M.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/jog_avoid_bump_spin_270_R_013__A184_M.npz",
+      "source_sha256": "8029bc0148ce01cda8b43c21b6be0d77e889d0219e4fb7feca47a0fbc9a45028",
+      "frames": 433,
+      "fps": 50.0,
+      "duration_seconds": 8.64,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "b3c341f583e46f3ab0e0ff4c91bb840b8dd77a6d3a5361bbc385d74811aff8e4"
+    },
+    {
+      "name": "high_jump_full_turn_R_opt_1_002__A478",
+      "file": "high_jump_full_turn_R_opt_1_002__A478.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/high_jump_full_turn_R_opt_1_002__A478.npz",
+      "source_sha256": "854e4ee7cd4f54536b6fc9dc453a91114ed9dc4173778594772077f409d9bbf4",
+      "frames": 165,
+      "fps": 50.0,
+      "duration_seconds": 3.28,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "bdbf9d4b37e2cb07b048f749365db126eb4140eb94142ea99a4e9e1bfc1ff27c"
+    },
+    {
+      "name": "injured_R_leg_turn_jump_270_R_003__A231",
+      "file": "injured_R_leg_turn_jump_270_R_003__A231.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_turn_jump_270_R_003__A231.npz",
+      "source_sha256": "0ea9a069e99b9f4bb2dc519d5112e9632bc6a903d907acbfff56cf0c2e31248a",
+      "frames": 168,
+      "fps": 50.0,
+      "duration_seconds": 3.34,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "feaf06b7655e4cd2ed3404421f333c2feb33d2bbe0b5a4524b983f6fdbc6494c"
+    },
+    {
+      "name": "injured_R_leg_turn_jump_360_R_003__A230",
+      "file": "injured_R_leg_turn_jump_360_R_003__A230.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_turn_jump_360_R_003__A230.npz",
+      "source_sha256": "d8e3baf67e4485bc4c3004c5965a212e336c2cca97414d3001d3fb4f2dd25317",
+      "frames": 96,
+      "fps": 50.0,
+      "duration_seconds": 1.9,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "49082fd78b1bc56d05ecf1a1e8452c595a2e13dc639e129742a2cfcd2f86652a"
+    },
+    {
+      "name": "injured_R_leg_turn_jump_360_R_002__A233",
+      "file": "injured_R_leg_turn_jump_360_R_002__A233.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_turn_jump_360_R_002__A233.npz",
+      "source_sha256": "f7c8a64db245a95c90350b284072101ff51d0eb054da5af11e683f27c909025b",
+      "frames": 115,
+      "fps": 50.0,
+      "duration_seconds": 2.28,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "723fc4594bb56e39f8632c08fce75954d60bc43d6b3395662135a5476a99280d"
+    },
+    {
+      "name": "injured_R_leg_turn_jump_360_R_002__A349",
+      "file": "injured_R_leg_turn_jump_360_R_002__A349.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_turn_jump_360_R_002__A349.npz",
+      "source_sha256": "368ed7b319766b8ed0ef25298fb84f64e6a6f39c4e04fbe550653583f4197e89",
+      "frames": 119,
+      "fps": 50.0,
+      "duration_seconds": 2.36,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "5df1232e49e55797f2d2633af2fa586918c4f8dc4dcdaf873682604a21eab1d8"
+    },
+    {
+      "name": "injured_R_leg_turn_jump_360_R_001__A229",
+      "file": "injured_R_leg_turn_jump_360_R_001__A229.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_turn_jump_360_R_001__A229.npz",
+      "source_sha256": "162d0f87417bd68581456b577c3e24f945bd6eee694bfc4593c213b4f58ca766",
+      "frames": 144,
+      "fps": 50.0,
+      "duration_seconds": 2.86,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "65aae45064c0cde1fa1c3d1435eb6a74d0b05b30e448910fc79b42f327ab2dc1"
+    },
+    {
+      "name": "injured_R_leg_turn_jump_360_R_001__A230",
+      "file": "injured_R_leg_turn_jump_360_R_001__A230.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_turn_jump_360_R_001__A230.npz",
+      "source_sha256": "cb40af440df678870e3442a47c224e4b76deb91062b96393a4459348736ef588",
+      "frames": 145,
+      "fps": 50.0,
+      "duration_seconds": 2.88,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "73d51844bc1dd30cab411d8039e753a2b4a7ae378332fab6afc3ebd22a868b6e"
+    },
+    {
+      "name": "injured_torso_turn_jump_270_R_002__A231",
+      "file": "injured_torso_turn_jump_270_R_002__A231.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_torso_turn_jump_270_R_002__A231.npz",
+      "source_sha256": "2fb1126c9dcf896cf8944f2be6353f71b36cd8525af1d2d0944e92bcaf97d590",
+      "frames": 190,
+      "fps": 50.0,
+      "duration_seconds": 3.78,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "040e34bfb78de2c48ed9be7a23e2d4f22a4432e8f3190d7c07499724ba75f538"
+    },
+    {
+      "name": "injured_torso_turn_jump_360_R_003__A231",
+      "file": "injured_torso_turn_jump_360_R_003__A231.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_torso_turn_jump_360_R_003__A231.npz",
+      "source_sha256": "252d2c1321ddb4b2f40ddd69196b85b057c512d8fd7321a0f218d5979babb951",
+      "frames": 150,
+      "fps": 50.0,
+      "duration_seconds": 2.98,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "72beefc650a01b67755786c2bec549c3c66f5c2bdd3c8dbb7ad783261148a6ba"
+    },
+    {
+      "name": "injured_torso_turn_jump_360_R_002__A229",
+      "file": "injured_torso_turn_jump_360_R_002__A229.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_torso_turn_jump_360_R_002__A229.npz",
+      "source_sha256": "7dadfc6d234b08b731f090842b0a49c980e50c19ca3573d4df4eeeacc1fa1ee2",
+      "frames": 112,
+      "fps": 50.0,
+      "duration_seconds": 2.22,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "dc489c415497f8327a1c1da55508744834dd49727d7f92d9f670b801da481424"
+    },
+    {
+      "name": "injured_torso_turn_jump_360_R_002__A231",
+      "file": "injured_torso_turn_jump_360_R_002__A231.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_torso_turn_jump_360_R_002__A231.npz",
+      "source_sha256": "689915060a1e4316389c655888538d904c8676c15412f83aaa656850849ccf78",
+      "frames": 233,
+      "fps": 50.0,
+      "duration_seconds": 4.64,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "15f397ced8d6b6e902ecc26aad8fdd3cc3452120a36e9e035b4d460475730780"
+    },
+    {
+      "name": "jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A478",
+      "file": "jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A478.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A478.npz",
+      "source_sha256": "b3839cad4dc069ab79b411e783819576b90a1d88f53cbfac0e1960d621793f8a",
+      "frames": 346,
+      "fps": 50.0,
+      "duration_seconds": 6.9,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "516afd1c1416f02c497123758a4ace2f837d550e119347c38e291d08c22c4424"
+    },
+    {
+      "name": "jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A479",
+      "file": "jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A479.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A479.npz",
+      "source_sha256": "b6be23b3569428b87ff87bf8b6a9cc96def8ac030a5d50f0e14ad40f65100f00",
+      "frames": 435,
+      "fps": 50.0,
+      "duration_seconds": 8.68,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "6a13f9412ebd60ca4ed5097bff6c4f3ea251557bfb730a7a10d45b1d472053cd"
+    },
+    {
+      "name": "turn_high_jump_270_R_opt_2_001__A478",
+      "file": "turn_high_jump_270_R_opt_2_001__A478.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_high_jump_270_R_opt_2_001__A478.npz",
+      "source_sha256": "c78ead366df9852fa2cb57b1f284ca7bce92802a7841c3c87043f94654aaaba5",
+      "frames": 217,
+      "fps": 50.0,
+      "duration_seconds": 4.32,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "a16818e6a113d7bdbd5970b69bd57b988ddc5c0ae3b01229c71d960c194050cb"
+    },
+    {
+      "name": "turn_high_jump_360_R_opt_1_003__A478",
+      "file": "turn_high_jump_360_R_opt_1_003__A478.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_high_jump_360_R_opt_1_003__A478.npz",
+      "source_sha256": "7d973db6418bcb10228a54d7caf158f94a09f406eb215176cb613f6ea1c21c9e",
+      "frames": 137,
+      "fps": 50.0,
+      "duration_seconds": 2.72,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "ab87d5aed051e8b320defa612d111c0881df3bf87392cc1e237d7b3155ff26c0"
+    },
+    {
+      "name": "turn_high_jump_360_R_opt_1_004__A478",
+      "file": "turn_high_jump_360_R_opt_1_004__A478.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_high_jump_360_R_opt_1_004__A478.npz",
+      "source_sha256": "6b18cd57ca1570c3a45def83f8ff44a79cc4fa3e172f9b8acc54b6ec667659fc",
+      "frames": 158,
+      "fps": 50.0,
+      "duration_seconds": 3.14,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "59a32f446fcd0e79a46f963b1acbff2138ef910e73e054483a332262be33d8ec"
+    },
+    {
+      "name": "turn_jump_000_005__A030",
+      "file": "turn_jump_000_005__A030.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_000_005__A030.npz",
+      "source_sha256": "a1c07353ebc526d5c409e814ddeede25e9a6ac3b12529aee6311edd02f5d62e2",
+      "frames": 143,
+      "fps": 50.0,
+      "duration_seconds": 2.84,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "1c9294f8b1fecb0bcedc0dfeb1449301541a5858ba6cef48f7ee5dda2029170b"
+    },
+    {
+      "name": "turn_jump_000_004__A030",
+      "file": "turn_jump_000_004__A030.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_000_004__A030.npz",
+      "source_sha256": "52f26a9b57b4752d701ad344daa90dd1cedd38cb4cfd70ed50fe4a0a5f97ca3a",
+      "frames": 150,
+      "fps": 50.0,
+      "duration_seconds": 2.98,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "68e04b45853a330886f1a41c8bc7c4d99a132743108ca91056d4c9031a2a03da"
+    },
+    {
+      "name": "turn_jump_000_003__A029",
+      "file": "turn_jump_000_003__A029.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_000_003__A029.npz",
+      "source_sha256": "a9d46498d2f888065a6002c7f05ddb08c8dc29114d05c00a440e910a707cc0e5",
+      "frames": 130,
+      "fps": 50.0,
+      "duration_seconds": 2.58,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "068955381d40e51f6d81d065ca76c49b3da5f15e917ec36fa568e13263b81b94"
+    },
+    {
+      "name": "turn_jump_000_002__A033",
+      "file": "turn_jump_000_002__A033.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_000_002__A033.npz",
+      "source_sha256": "3c55e84e5e52e2bf00059c1fd36252f7b43a6123f861a063ba2bb5f618b52d51",
+      "frames": 128,
+      "fps": 50.0,
+      "duration_seconds": 2.54,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "37470b525782c10b3cb8216509594a66f4d62b69635747f57ad69c707914730e"
+    },
+    {
+      "name": "turn_jump_0000_003__A024",
+      "file": "turn_jump_0000_003__A024.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_0000_003__A024.npz",
+      "source_sha256": "a57112fbdf3efb5d2d7e1da54d51b00897dd9bdcd7843d70ee13ba147b3f808f",
+      "frames": 117,
+      "fps": 50.0,
+      "duration_seconds": 2.32,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "e76a58601190a63a3a9cb816528ed87c4c05894edf8cad2e600bd40414bdf981"
+    },
+    {
+      "name": "turn_jump_0000_003__A026",
+      "file": "turn_jump_0000_003__A026.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_0000_003__A026.npz",
+      "source_sha256": "3dbed804f56cbd9148b65691f4f151d7258ac54b51b96b7d46a25163592dabe0",
+      "frames": 111,
+      "fps": 50.0,
+      "duration_seconds": 2.2,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "a1c2624a4090e3bc3047dd024cbf7efd95b9bc32e79c54d946cb29824456d715"
+    },
+    {
+      "name": "turn_jump_0000_004__A024",
+      "file": "turn_jump_0000_004__A024.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_0000_004__A024.npz",
+      "source_sha256": "afe5d41dedfff76dc6e40cf0b9e41375f6cf6322ec72e00345c9dd8763bfcbc4",
+      "frames": 144,
+      "fps": 50.0,
+      "duration_seconds": 2.86,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "2d3260f3c31ae1860f1d824efec7efba57c1569e5f59e35942fe39424a14ed70"
+    },
+    {
+      "name": "turn_jump_0000_003__A028",
+      "file": "turn_jump_0000_003__A028.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_0000_003__A028.npz",
+      "source_sha256": "95eae0e6e23ae65799a7cbc09cfb86d0992b9c9f1f4db4cb2e547e66bd3985da",
+      "frames": 149,
+      "fps": 50.0,
+      "duration_seconds": 2.96,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "d0b3b9093e345a5f0e4ec2a39de604f9af01f20dfb0b8519bcf492f71307fbe4"
+    },
+    {
+      "name": "turn_jump_0000_002__A028",
+      "file": "turn_jump_0000_002__A028.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_0000_002__A028.npz",
+      "source_sha256": "825f3e2fd88c92fae14eb24ffa42e4c44fb52cece3846504a7df7d54d889131e",
+      "frames": 155,
+      "fps": 50.0,
+      "duration_seconds": 3.08,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "d9b9745b31b6fbd4a194b8fc5892437b3b36177d6e50fc53411a099e5a34587c"
+    },
+    {
+      "name": "turn_jump_0045_005__A024",
+      "file": "turn_jump_0045_005__A024.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_0045_005__A024.npz",
+      "source_sha256": "ab74f78b13ba764d9eb821071cec1ab3f852d4fc7f348e95173f4423bee2057c",
+      "frames": 131,
+      "fps": 50.0,
+      "duration_seconds": 2.6,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "838a754c8c712804eb2ea78463d389ebe7240d01cdcd18876b842cd26dba0828"
+    },
+    {
+      "name": "turn_jump_0045_004__A021",
+      "file": "turn_jump_0045_004__A021.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_0045_004__A021.npz",
+      "source_sha256": "0541dcca201cccf750d80a1f23d9c5cdfef51eee9b13ab1a782072a4f14bcab1",
+      "frames": 170,
+      "fps": 50.0,
+      "duration_seconds": 3.38,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "05f53ce2ccdbd91137a9c29050bf78c18295b7ca568008ec83d0c85e8f44d4f4"
+    },
+    {
+      "name": "turn_jump_0045_004__A022",
+      "file": "turn_jump_0045_004__A022.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_0045_004__A022.npz",
+      "source_sha256": "65d31b999a61eef550ac7e46e9cee300b31c1c667b1e35580296751cc99f8271",
+      "frames": 196,
+      "fps": 50.0,
+      "duration_seconds": 3.9,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "e49a8447cc22a898c25916a7097c075a1841e9f6724b82272450d79a2a03b193"
+    },
+    {
+      "name": "turn_jump_045_003__A036",
+      "file": "turn_jump_045_003__A036.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_045_003__A036.npz",
+      "source_sha256": "299fb02694866417e49e6db0a38f81e1d745c57e09ca9f99555ee8e038d30007",
+      "frames": 89,
+      "fps": 50.0,
+      "duration_seconds": 1.76,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "90a9df5198527f2018ec1f9d53ed319a09a3dd22b31bd36361ed27315ee94e0d"
+    },
+    {
+      "name": "turn_jump_045_001__A036",
+      "file": "turn_jump_045_001__A036.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_045_001__A036.npz",
+      "source_sha256": "9301767291a391ee577a3fdf10085015de06765d4b61adb73489aead43268db2",
+      "frames": 85,
+      "fps": 50.0,
+      "duration_seconds": 1.68,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "b2f7a9cdc52b3c3fc5ce88d988873570401f5c52a573ce47261828606f0232c7"
+    },
+    {
+      "name": "turn_jump_045_002__A036",
+      "file": "turn_jump_045_002__A036.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_045_002__A036.npz",
+      "source_sha256": "6a3f82540c1ef688233bd90b017a8fa5defee8f2ed45668885f8479d8c470eb0",
+      "frames": 99,
+      "fps": 50.0,
+      "duration_seconds": 1.96,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "17558c16c60ee7b288c043afb12bf6d60306cf968230469f0c3389c43e60cf5c"
+    },
+    {
+      "name": "turn_jump_045_004__A033",
+      "file": "turn_jump_045_004__A033.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_045_004__A033.npz",
+      "source_sha256": "15112d9dd008ab7e8b62734090bb19e822f6947754bbf991caebc9b3ffc291f1",
+      "frames": 99,
+      "fps": 50.0,
+      "duration_seconds": 1.96,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "60e9b21cca71171377f57d66d97d911ff17c99bd122bb85d662c1e0f75a9ab62"
+    },
+    {
+      "name": "turn_jump_045_003__A042",
+      "file": "turn_jump_045_003__A042.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_045_003__A042.npz",
+      "source_sha256": "73be7415182d46b2e285f98f93b20bda678492e368723f3e55f4f601fc4ff223",
+      "frames": 118,
+      "fps": 50.0,
+      "duration_seconds": 2.34,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "1343ff230d68b6910f26bfb68db24506c43961146f2435d05bb88bbd46a78298"
+    },
+    {
+      "name": "turn_jump_045_002__A033",
+      "file": "turn_jump_045_002__A033.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_045_002__A033.npz",
+      "source_sha256": "2a79855d5d026a3c7525cc66dc804c1732b50b748d1575bd2d26f111c5b8ccff",
+      "frames": 102,
+      "fps": 50.0,
+      "duration_seconds": 2.02,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "4eecf7a3572a958bece593228d39263683c504c9fa19e309b9806f2cfa3ea110"
+    },
+    {
+      "name": "turn_jump_045_001__A034",
+      "file": "turn_jump_045_001__A034.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_045_001__A034.npz",
+      "source_sha256": "a9e32dfd66d1e2aaf82158316bb71e2f9ad7bdc5d16d802a5bde01e24fa7863d",
+      "frames": 139,
+      "fps": 50.0,
+      "duration_seconds": 2.76,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "00e2a89a9deef9dab6e59f45181a2e8d33425ca6eb0bd3a6b34cc2e2d56c5d5f"
+    },
+    {
+      "name": "turn_jump_270_003__A059",
+      "file": "turn_jump_270_003__A059.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_270_003__A059.npz",
+      "source_sha256": "07ce488d8a7a743296a725c5c3d8c1a946dacea260ecf936247e5a6c6809c965",
+      "frames": 99,
+      "fps": 50.0,
+      "duration_seconds": 1.96,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "3dbbf6d1b62f4c6a10bcfd9ec181f31b0401e4186b6168b30b6121496d2cef9e"
+    },
+    {
+      "name": "turn_jump_270_002__A096",
+      "file": "turn_jump_270_002__A096.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_270_002__A096.npz",
+      "source_sha256": "12e3903f250ff1073f1fdffda516e6841c1d2438e3d6663878dd89fb1f479355",
+      "frames": 115,
+      "fps": 50.0,
+      "duration_seconds": 2.28,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "66395fea433d8948961a9ef97a4d6347f6e3b4857bb103aea266929165440ec1"
+    },
+    {
+      "name": "turn_jump_270_002__A059",
+      "file": "turn_jump_270_002__A059.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_270_002__A059.npz",
+      "source_sha256": "06de5b4e61bb4331d5ac32004eaf8a1a2fd9e200b7541577c1cbf66ff54dc742",
+      "frames": 108,
+      "fps": 50.0,
+      "duration_seconds": 2.14,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "0c13bd7b8276d87cf85c8cbc18706fe7e5942f6a56a61165802ee5768da693bb"
+    },
+    {
+      "name": "turn_jump_270_003__A183",
+      "file": "turn_jump_270_003__A183.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_270_003__A183.npz",
+      "source_sha256": "d7f25f026fe3d8b7c0266635c3594652c3763174f4789181307f18d88be31fcf",
+      "frames": 96,
+      "fps": 50.0,
+      "duration_seconds": 1.9,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "e0896ae1148c6259980156c4136abf12967ccdc156e04c84dabf860b0e136c10"
+    },
+    {
+      "name": "turn_jump_270_R_005__A237",
+      "file": "turn_jump_270_R_005__A237.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_270_R_005__A237.npz",
+      "source_sha256": "8e2c24ce8e364ca9c970c112c760d0f4df12dc08d9b1bdd5b56049bfbdcb08e7",
+      "frames": 95,
+      "fps": 50.0,
+      "duration_seconds": 1.88,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "4ec3023b7118110171fae7a6bac784bfc93999e4e28cb2a65a66ae1f68131e91"
+    },
+    {
+      "name": "turn_jump_270_R_005__A238",
+      "file": "turn_jump_270_R_005__A238.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_270_R_005__A238.npz",
+      "source_sha256": "709289db74558faeb75255105b65d2d7d4cd259e6e68e15145cf73ee6fd5c420",
+      "frames": 108,
+      "fps": 50.0,
+      "duration_seconds": 2.14,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "531312d60b443b24ad19284d10e91ae0829def383ba585cde28259ca6620062a"
+    },
+    {
+      "name": "turn_jump_270_R_002__A218",
+      "file": "turn_jump_270_R_002__A218.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_270_R_002__A218.npz",
+      "source_sha256": "dd7d7edd32e5b4cb972c8848bab238d9205532503dc365ba65fa6b774e7b58b8",
+      "frames": 84,
+      "fps": 50.0,
+      "duration_seconds": 1.66,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "670e176f93d73b594cd98907cc2485fdf3a14dccac948e3c377fb062d38992ef"
+    },
+    {
+      "name": "turn_jump_360_002__A063",
+      "file": "turn_jump_360_002__A063.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_002__A063.npz",
+      "source_sha256": "3f4dbb2e73ae9a1aa0623aef761f297870f9686bde194c11406daaab8e14bfcc",
+      "frames": 86,
+      "fps": 50.0,
+      "duration_seconds": 1.7,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "419f59ff84a6377a85b2430853df680e6034695ba60b4938e8d0f971cf20a4d2"
+    },
+    {
+      "name": "turn_jump_360_003__A093",
+      "file": "turn_jump_360_003__A093.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_003__A093.npz",
+      "source_sha256": "66ae241f41160e6a07f067619d5367ad5c131705e484a2772cdb1f465eded8f5",
+      "frames": 126,
+      "fps": 50.0,
+      "duration_seconds": 2.5,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "b82aaea65e238e1ab31416d58232d2f88d9b3c21e03443e69258df9345430415"
+    },
+    {
+      "name": "turn_jump_360_003__A059",
+      "file": "turn_jump_360_003__A059.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_003__A059.npz",
+      "source_sha256": "77e3c817fdc4150ae1790b9441af2da3c1faeb5776aba1a705b5033c972cbde4",
+      "frames": 98,
+      "fps": 50.0,
+      "duration_seconds": 1.94,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "3015586a2449a75f6170c8663b5c12dcebf25fe993d84fa2c9c4c6081ffbc206"
+    },
+    {
+      "name": "turn_jump_360_002__A066",
+      "file": "turn_jump_360_002__A066.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_002__A066.npz",
+      "source_sha256": "0b3f5699830fa1cab2f6c8d200d364f400e6b7fea8ebf81dfb0ee639c60108f0",
+      "frames": 98,
+      "fps": 50.0,
+      "duration_seconds": 1.94,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "b005688ef6da60ff0f9ed136f2e8e3513b75a389aab06cbd6bb4964c6d1ef52a"
+    },
+    {
+      "name": "turn_jump_360_001__A063",
+      "file": "turn_jump_360_001__A063.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_001__A063.npz",
+      "source_sha256": "dd3e2435122fe46fc41b07822695b815fa5b930a0ec1c819c36d9bf4da3b35e1",
+      "frames": 106,
+      "fps": 50.0,
+      "duration_seconds": 2.1,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "77169fe7c9e34827f888e3c94ca3d7706483c02f4573fe585ed30f9e02430c9e"
+    },
+    {
+      "name": "turn_jump_360_002__A059",
+      "file": "turn_jump_360_002__A059.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_002__A059.npz",
+      "source_sha256": "e208883c5c4f923f7274d1870810d86192396f914f38f646df81b09683ec71dd",
+      "frames": 110,
+      "fps": 50.0,
+      "duration_seconds": 2.18,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "3ef65a68ce2ca7f5541b0fccbbb523068b1c27fc5b5286d9274edf533cd9a713"
+    },
+    {
+      "name": "turn_jump_360_002__A094",
+      "file": "turn_jump_360_002__A094.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_002__A094.npz",
+      "source_sha256": "4d543a79d10c07aa2d021e1a1189dd3740708c1e91c45f9effa577571f7bcc0e",
+      "frames": 130,
+      "fps": 50.0,
+      "duration_seconds": 2.58,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "a119b5cff127b6dd4f6cde915ef13c755a17b857b4d77bcc770fb2d1cc8af49e"
+    },
+    {
+      "name": "turn_jump_360_001__A065",
+      "file": "turn_jump_360_001__A065.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_001__A065.npz",
+      "source_sha256": "2001196d583a6003c7b2edaeb7c1371f97a04d042f8a10aded803543cf89fbd2",
+      "frames": 132,
+      "fps": 50.0,
+      "duration_seconds": 2.62,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "80e7ce0109c54f84d3d3b7b515d3a8cba6167a80b068c82f64673b9864c2cbeb"
+    },
+    {
+      "name": "turn_jump_360_R_002__A214",
+      "file": "turn_jump_360_R_002__A214.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_002__A214.npz",
+      "source_sha256": "64c601671b6b1785376de5940d56bf256ad18625f623e1247a93632695b95003",
+      "frames": 124,
+      "fps": 50.0,
+      "duration_seconds": 2.46,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "05cabc8d54f3a75194d235130fafe711f432c214c4e7de215e3789f75f96e106"
+    },
+    {
+      "name": "turn_jump_360_R_003__A236",
+      "file": "turn_jump_360_R_003__A236.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_003__A236.npz",
+      "source_sha256": "e9705eda9a963b752ad763194060020edf1ae5804a6334d66e322325e25f3bfd",
+      "frames": 89,
+      "fps": 50.0,
+      "duration_seconds": 1.76,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "9d329118a164e45f442ffdf201639489a6e99cab8d41d3be25d03bb9f82ae7a2"
+    },
+    {
+      "name": "turn_jump_360_R_003__A234",
+      "file": "turn_jump_360_R_003__A234.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_003__A234.npz",
+      "source_sha256": "d48028546d26b6d9d1c41e6d20c73723049a73deb310f375d494931404298638",
+      "frames": 89,
+      "fps": 50.0,
+      "duration_seconds": 1.76,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "bd7e1cfff8381f0689e32587012ea08791be0a1739c0ffeed1b3607f210d4d39"
+    },
+    {
+      "name": "turn_jump_360_R_003__A235",
+      "file": "turn_jump_360_R_003__A235.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_003__A235.npz",
+      "source_sha256": "f8440b173f3c9d5b8e137a8ee7b05dcb99894545a6c0592fb42fb6a605bfbfca",
+      "frames": 89,
+      "fps": 50.0,
+      "duration_seconds": 1.76,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "38211ed813307514c47966cdbdb27f8f75df4f0ec67619b873897045a439c623"
+    },
+    {
+      "name": "turn_jump_360_R_002__A266",
+      "file": "turn_jump_360_R_002__A266.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_002__A266.npz",
+      "source_sha256": "983c004a785380716ff0b575ca19d5f0b8181a33b8cfa97993e284a3008e372d",
+      "frames": 123,
+      "fps": 50.0,
+      "duration_seconds": 2.44,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "2f660f45018cd3e1e4f88a0dc012ec896498e6c35c2904be85b6059a6eaf9863"
+    },
+    {
+      "name": "turn_jump_360_R_004__A255",
+      "file": "turn_jump_360_R_004__A255.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_004__A255.npz",
+      "source_sha256": "3fa017d451ec7ff97b0cbe2109c61bc9459a71110064af2721992f67142280a6",
+      "frames": 135,
+      "fps": 50.0,
+      "duration_seconds": 2.68,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "60ad911f5a1868f1f2c833035d6299fc45697efd62cf6255c87a0a261698c8f6"
+    },
+    {
+      "name": "turn_jump_360_R_002__A419",
+      "file": "turn_jump_360_R_002__A419.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_002__A419.npz",
+      "source_sha256": "792536acc84219a230879000bea236f18c000e907ea4657a6605b459a4ddef76",
+      "frames": 111,
+      "fps": 50.0,
+      "duration_seconds": 2.2,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "973679e477e4a0a16c0b5eb26a3c20abb2827d3e9381f159f5679a721d87fb71"
+    },
+    {
+      "name": "turn_jump_360_R_002__A235",
+      "file": "turn_jump_360_R_002__A235.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_002__A235.npz",
+      "source_sha256": "c0e1106eb91bd2031f14d2dd4de440876e4266fbb3f489fcbc3d1953d01851c0",
+      "frames": 100,
+      "fps": 50.0,
+      "duration_seconds": 1.98,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "7801a63bec5ee6d587b01484562c33e04c82fb1c39bdd7d7274dc70979ff36bf"
+    },
+    {
+      "name": "turn_jump_360_R_003__A218",
+      "file": "turn_jump_360_R_003__A218.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jump_360_R_003__A218.npz",
+      "source_sha256": "ec6a055097cd15c6cc432ab93521a76045251df34cca1fcb26cdeb346e7ffb69",
+      "frames": 111,
+      "fps": 50.0,
+      "duration_seconds": 2.2,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "73961669397ca6b522ec03173c522052b8e65a16fb6c70747417030f28c46502"
+    },
+    {
+      "name": "Turn_Start_Walk_0225_001__A017",
+      "file": "Turn_Start_Walk_0225_001__A017.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/Turn_Start_Walk_0225_001__A017.npz",
+      "source_sha256": "b062499ef4500ae83e9ae27f3423160477bdbeda1dea15a495bcd6c27ad05036",
+      "frames": 394,
+      "fps": 50.0,
+      "duration_seconds": 7.86,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "35962d74400abb01b1709fbc7b5d5ed88bc0c2b96ca31311ab4609319f0f13f5"
+    },
+    {
+      "name": "Turn_Start_Walk_0315_001__A020",
+      "file": "Turn_Start_Walk_0315_001__A020.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/Turn_Start_Walk_0315_001__A020.npz",
+      "source_sha256": "f7aea05662b0983a4cee55f98fec0414e86b7a7ffaf47801574408abfd9fdae6",
+      "frames": 342,
+      "fps": 50.0,
+      "duration_seconds": 6.82,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "d05ca1a422181f1884046e6b845ce231389e75e7e599f44a631630f42177d204"
+    },
+    {
+      "name": "dance_basic_cross_turn_360_R_001__A306",
+      "file": "dance_basic_cross_turn_360_R_001__A306.npz",
+      "source": "tracking/policy/motions/dance_basic_cross_turn_360_R_001__A306.npz",
+      "source_sha256": "9da99372dbc3752ccce29aaa928f715d336c9e0d47decd10b0ebba6e2b94c463",
+      "frames": 114,
+      "fps": 50.0,
+      "duration_seconds": 2.26,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "a68e1b2fa11d4d9baebbb1e773b27d85caf450b542a443f5ee899f444d4abe88"
+    },
+    {
+      "name": "dance_basic_cross_turn_360_R_002__A308",
+      "file": "dance_basic_cross_turn_360_R_002__A308.npz",
+      "source": "tracking/policy/motions/dance_basic_cross_turn_360_R_002__A308.npz",
+      "source_sha256": "746e50aaae8ff2421123e08e82dd2d633e524b05337e3c9157345184447d59af",
+      "frames": 135,
+      "fps": 50.0,
+      "duration_seconds": 2.68,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "c6aec0755ea8abd8423348e8153f2a5de84244e6da6341a2c0f05805745b8523"
+    },
+    {
+      "name": "dance_basic_cross_turn_360_R_fast_001__A308",
+      "file": "dance_basic_cross_turn_360_R_fast_001__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_cross_turn_360_R_fast_001__A308.npz",
+      "source_sha256": "7ef95cbd722818470192a4a7658a63cf7fa3bb479e53d1c5595db5014e30e7a6",
+      "frames": 116,
+      "fps": 50.0,
+      "duration_seconds": 2.3,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "139fb4ea09677fa6e223dbbc4517bfa4dc0f3f0f057d4663ad56f9b71487f95f"
+    },
+    {
+      "name": "dance_basic_cross_turn_full_R_002__A308",
+      "file": "dance_basic_cross_turn_full_R_002__A308.npz",
+      "source": "tracking/policy/motions/dance_basic_cross_turn_full_R_002__A308.npz",
+      "source_sha256": "722d6426ac8459253c86b38e47c5ff5dfac643afdf32654b3e57d04cedc29c63",
+      "frames": 205,
+      "fps": 50.0,
+      "duration_seconds": 4.08,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "280fd5dc25f8b66fda25b0a1f20422b2a4f59c2727fabda517ee84e06d031252"
+    },
+    {
+      "name": "dance_basic_cross_turn_full_R_001__A309",
+      "file": "dance_basic_cross_turn_full_R_001__A309.npz",
+      "source": "tracking/policy/motions/dance_basic_cross_turn_full_R_001__A309.npz",
+      "source_sha256": "1cc15a2d4b6519bd24136f5bd06baf2f818578442bdeea9d6505cad73d643a11",
+      "frames": 162,
+      "fps": 50.0,
+      "duration_seconds": 3.22,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "e64fec4caaf8eab23d80f2a64c0b6222a54bd1bfbe17251adafd8f0149e86437"
+    },
+    {
+      "name": "dance_basic_turn_v1_180_R_001__A310",
+      "file": "dance_basic_turn_v1_180_R_001__A310.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_180_R_001__A310.npz",
+      "source_sha256": "7298b2269d1afb6260ee396db36351096af5509fe034cdcfbdaf2efe85a2ac45",
+      "frames": 172,
+      "fps": 50.0,
+      "duration_seconds": 3.42,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "763525ce7bada0f27b8239d395f90fa487d943d2578643872e13b6f01edf27a1"
+    },
+    {
+      "name": "dance_basic_turn_v1_180_R_001__A308",
+      "file": "dance_basic_turn_v1_180_R_001__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_180_R_001__A308.npz",
+      "source_sha256": "6460968e562940d522203af887858f30e7d530349861fe01b413b0d93ad09613",
+      "frames": 175,
+      "fps": 50.0,
+      "duration_seconds": 3.48,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "a85292122106670d280c83ca679a084132d517c5435a4040dc66e86b2d22c047"
+    },
+    {
+      "name": "dance_basic_turn_v1_180_R_002__A308",
+      "file": "dance_basic_turn_v1_180_R_002__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_180_R_002__A308.npz",
+      "source_sha256": "9945c819068830f941fc6efe9782bfa7ebd1aca6e8f680d57ad2c31a0ad2d043",
+      "frames": 190,
+      "fps": 50.0,
+      "duration_seconds": 3.78,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "29028aae9811cead121302ba82bd99c03b801c44acf1ae358e6313500d2450c4"
+    },
+    {
+      "name": "dance_basic_turn_v1_180_R_fast_002__A310",
+      "file": "dance_basic_turn_v1_180_R_fast_002__A310.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_180_R_fast_002__A310.npz",
+      "source_sha256": "735e1128792a2aafde3f54316141ac32f1c7c5fdc56050795552d45198427def",
+      "frames": 160,
+      "fps": 50.0,
+      "duration_seconds": 3.18,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "00e4b419b3c7d9877b7fc2470d5b25148f5ad57a8db2f2b867717152443e6519"
+    },
+    {
+      "name": "dance_basic_turn_v1_180_R_fast_001__A308",
+      "file": "dance_basic_turn_v1_180_R_fast_001__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_180_R_fast_001__A308.npz",
+      "source_sha256": "aae6851e08eb90efcd0812860b5ce88e95dcbc1acc9f13543a9adc7842214b0d",
+      "frames": 173,
+      "fps": 50.0,
+      "duration_seconds": 3.44,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "4355837d4c20f028b92861502da784235c3d6e4187fcbf263999aaf88f5cc1bb"
+    },
+    {
+      "name": "dance_basic_turn_v1_180_R_loop_fast_003__A325",
+      "file": "dance_basic_turn_v1_180_R_loop_fast_003__A325.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_180_R_loop_fast_003__A325.npz",
+      "source_sha256": "2f9e8cb1d94e1f4b2a2d1a60a56fd7880a2f0d6f2347f51a2b750fbe5b228926",
+      "frames": 356,
+      "fps": 50.0,
+      "duration_seconds": 7.1,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "aff8f0f542469a9879cd027643f606baf4f542db6a1a9c48083210b648fca03a"
+    },
+    {
+      "name": "dance_basic_turn_v1_270_R_002__A307",
+      "file": "dance_basic_turn_v1_270_R_002__A307.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_270_R_002__A307.npz",
+      "source_sha256": "28de34e4e8599b3172bf24e24db25f56d024b48d09004684215ccbb102298d3c",
+      "frames": 185,
+      "fps": 50.0,
+      "duration_seconds": 3.68,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "645610b6a2a0243a16f413ec7790e9c4e25d57e9c4ce98b2a24982b0cd7d6a45"
+    },
+    {
+      "name": "dance_basic_turn_v1_270_R_002__A308",
+      "file": "dance_basic_turn_v1_270_R_002__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_270_R_002__A308.npz",
+      "source_sha256": "5eea2e031f83976dcfa732fd8146e9d3e9fb63cb6b2ca343d55cd7048305f755",
+      "frames": 184,
+      "fps": 50.0,
+      "duration_seconds": 3.66,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "75c320cacba201c51f03e2856f14b98f7959e9df427bd4d74c68563de60aecb0"
+    },
+    {
+      "name": "dance_basic_turn_v1_270_R_fast_002__A309",
+      "file": "dance_basic_turn_v1_270_R_fast_002__A309.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_270_R_fast_002__A309.npz",
+      "source_sha256": "95f6d2959c7451b02f92116de8cdf1a5a4637cdc5b33e89d09ab9f39546c45ff",
+      "frames": 137,
+      "fps": 50.0,
+      "duration_seconds": 2.72,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "900749de0c90e4b7077dc75ca6afdaf50fc9fb4c1b46bb68cbbb5c7c9290264f"
+    },
+    {
+      "name": "dance_basic_turn_v1_360_R_004__A309",
+      "file": "dance_basic_turn_v1_360_R_004__A309.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v1_360_R_004__A309.npz",
+      "source_sha256": "755cf9dea75920b23da6be44874c973279c4eeed49f53ba0d926f5520b8b1bf5",
+      "frames": 170,
+      "fps": 50.0,
+      "duration_seconds": 3.38,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "64e98ff3821d2789de32e5c084c3946f15d3868f5d34f1370527f833f69de81c"
+    },
+    {
+      "name": "dance_basic_turn_v2_180_R_002__A310",
+      "file": "dance_basic_turn_v2_180_R_002__A310.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_180_R_002__A310.npz",
+      "source_sha256": "90e170e3bab26a0f2bdd24cf308438150d8b1091165a67d7d380a56239542484",
+      "frames": 166,
+      "fps": 50.0,
+      "duration_seconds": 3.3,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "63837a0ab13009fd62d2262464364d2ea202aacfad851fb6ef20d36ece8ef041"
+    },
+    {
+      "name": "dance_basic_turn_v2_180_R_002__A309",
+      "file": "dance_basic_turn_v2_180_R_002__A309.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_180_R_002__A309.npz",
+      "source_sha256": "078b2c8d6a4c86be5a60ca90d0c856fdfc5299f68551268923c96e1bd9666ec4",
+      "frames": 180,
+      "fps": 50.0,
+      "duration_seconds": 3.58,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "2ee56e4343dce7a75bddf1e243073788fe2881e962ab9c66ce00cc7677e76eee"
+    },
+    {
+      "name": "dance_basic_turn_v2_180_R_fast_002__A310",
+      "file": "dance_basic_turn_v2_180_R_fast_002__A310.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_180_R_fast_002__A310.npz",
+      "source_sha256": "80f307dd3c3d0c098c0e8edfd94826b0b7650eafea516648a773dcf760694814",
+      "frames": 145,
+      "fps": 50.0,
+      "duration_seconds": 2.88,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "bd1eedf03be22a7030d1407846f573cf9c0e05cb1ffe773c15e4415bf3867589"
+    },
+    {
+      "name": "dance_basic_turn_v2_180_R_fast_001__A310",
+      "file": "dance_basic_turn_v2_180_R_fast_001__A310.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_180_R_fast_001__A310.npz",
+      "source_sha256": "b476f04cc69cb25f9e4fc1c53b1d16370484e5b53b8292615b885ab6699e6ffa",
+      "frames": 213,
+      "fps": 50.0,
+      "duration_seconds": 4.24,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "3cbd217eccd981d2cbcd492a7fd1894209f08f305c61893624f7ccee6c8f3c3e"
+    },
+    {
+      "name": "dance_basic_turn_v2_180_R_loop_001__A322",
+      "file": "dance_basic_turn_v2_180_R_loop_001__A322.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_180_R_loop_001__A322.npz",
+      "source_sha256": "5b3f7ec778a1091fb9fc4efe6a3f768ff73af3b97b1b665e94bd7829e716fa34",
+      "frames": 423,
+      "fps": 50.0,
+      "duration_seconds": 8.44,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "d2c8c9e8be661939444112ac0e0a5a60ca9c84281610ada4d44edb1f63d39073"
+    },
+    {
+      "name": "dance_basic_turn_v2_270_R_003__A308",
+      "file": "dance_basic_turn_v2_270_R_003__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_270_R_003__A308.npz",
+      "source_sha256": "33a1a4e60a4c99ac4f9a141cbf4399546d85c18c7ecb8396b6c9852517617229",
+      "frames": 185,
+      "fps": 50.0,
+      "duration_seconds": 3.68,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "84895d61ea5120bdee684b570b71de3cc53a012792210ff648758a9f3ec79bea"
+    },
+    {
+      "name": "dance_basic_turn_v2_270_R_fast_001__A308",
+      "file": "dance_basic_turn_v2_270_R_fast_001__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_270_R_fast_001__A308.npz",
+      "source_sha256": "718d8229c61206efde50a9bd5a3d3ae7cb547493bb12690cfb30c8564e9e2072",
+      "frames": 175,
+      "fps": 50.0,
+      "duration_seconds": 3.48,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "356324c8a61baf2cf4241e9c7491a25bcb06dbfe1e7105279c4754b4c78ab20d"
+    },
+    {
+      "name": "dance_basic_turn_v2_270_R_fast_002__A308",
+      "file": "dance_basic_turn_v2_270_R_fast_002__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_270_R_fast_002__A308.npz",
+      "source_sha256": "61027fc66c824f5cec9f307b6609f606a92c94feb292072c849556cc23223513",
+      "frames": 177,
+      "fps": 50.0,
+      "duration_seconds": 3.52,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "7aedd5a476f6273fb05fa8b65a754acf879bae9c3fb7cd58a66adbbbd99ad2a8"
+    },
+    {
+      "name": "dance_basic_turn_v2_270_R_loop_001__A324",
+      "file": "dance_basic_turn_v2_270_R_loop_001__A324.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_270_R_loop_001__A324.npz",
+      "source_sha256": "0475f9a505f09b44496b800e7322db34df695b9b8a02078b461ed1a662434bde",
+      "frames": 348,
+      "fps": 50.0,
+      "duration_seconds": 6.94,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "cfdd21c3e9c776be1166fb2acb3caf021f13aa2269c2c3138ba60bfbb167c6dc"
+    },
+    {
+      "name": "dance_basic_turn_v2_270_R_loop_fast__A323",
+      "file": "dance_basic_turn_v2_270_R_loop_fast__A323.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_270_R_loop_fast__A323.npz",
+      "source_sha256": "bfde12cf62a08f6029933c236eecd42eef9036976d041459ef3e6f3c7d9d3ebb",
+      "frames": 395,
+      "fps": 50.0,
+      "duration_seconds": 7.88,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "02f45eebbba20134a5af14b2b00a55484ce98e675c32a2cd093299bdea2bdce4"
+    },
+    {
+      "name": "dance_basic_turn_v2_270_R_loop_fast__A324",
+      "file": "dance_basic_turn_v2_270_R_loop_fast__A324.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_270_R_loop_fast__A324.npz",
+      "source_sha256": "44773af46f16b0f62732e1ff3eddebbac4808d9a3015b551d833b11a214863c0",
+      "frames": 230,
+      "fps": 50.0,
+      "duration_seconds": 4.58,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "ae0b56f5fe8dd049befec3b88a45273d86d56c6302971e24a8ceda6f17869750"
+    },
+    {
+      "name": "dance_basic_turn_v2_360_R_001__A310",
+      "file": "dance_basic_turn_v2_360_R_001__A310.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_360_R_001__A310.npz",
+      "source_sha256": "2fc389726f7dd30da6b9ceee165e89807f7593e1c138666ef3400b27fac7bf76",
+      "frames": 208,
+      "fps": 50.0,
+      "duration_seconds": 4.14,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "5c50127e2eff0cc9875ad1984a22938633cc7e6afb128ac905b87760160efc84"
+    },
+    {
+      "name": "dance_basic_turn_v2_360_R_001__A308",
+      "file": "dance_basic_turn_v2_360_R_001__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_360_R_001__A308.npz",
+      "source_sha256": "eaf45a4cfcf79714497189ba7dafef244f1664382fafc28ec3b9b03b952cfa4a",
+      "frames": 185,
+      "fps": 50.0,
+      "duration_seconds": 3.68,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "5eec5e2acec6292f2473e1d9531cb2b1ebe67905b94c7738ec6d1b8922095e07"
+    },
+    {
+      "name": "dance_basic_turn_v2_360_R_fast_002__A310",
+      "file": "dance_basic_turn_v2_360_R_fast_002__A310.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_360_R_fast_002__A310.npz",
+      "source_sha256": "50220b8660fbf6e43a5cdab481877862cc8f78af1d34ac013fc8ea4353374796",
+      "frames": 160,
+      "fps": 50.0,
+      "duration_seconds": 3.18,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "ba8e9507e02b2ad127b0b9cf0bcbbe3ede0baca207f2dda647944bb7429dc050"
+    },
+    {
+      "name": "dance_basic_turn_v2_360_R_fast_002__A308",
+      "file": "dance_basic_turn_v2_360_R_fast_002__A308.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_basic_turn_v2_360_R_fast_002__A308.npz",
+      "source_sha256": "ae05dd230f65dea8a480ed18c04447e6c318c29a3b25695d345f0f0935a8513f",
+      "frames": 152,
+      "fps": 50.0,
+      "duration_seconds": 3.02,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "f79d64aba51b01941ac0505e74a073174bff49afe62223349bc8f98ee076ab72"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_270_003__A169",
+      "file": "hurry_idle_hurry_turn_270_003__A169.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_hurry_turn_270_003__A169.npz",
+      "source_sha256": "9ea73b1ede654439ab5a006420a0f61d78ad95885b6541ae7c8b2ded8142cb45",
+      "frames": 136,
+      "fps": 50.0,
+      "duration_seconds": 2.7,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "4cf906dd56b6e72da3832d4f649a4c95900bc1c5b43cc76f57a30ca5d9597df0"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_270_003__A170",
+      "file": "hurry_idle_hurry_turn_270_003__A170.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_hurry_turn_270_003__A170.npz",
+      "source_sha256": "cd97fa0e5a1d7465aa3245902748e2cb9b992c6ba94ec32f4a417f21ac37e457",
+      "frames": 136,
+      "fps": 50.0,
+      "duration_seconds": 2.7,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "0984b64e82466c034c7ba68e0a4c9058f5297f9f3f6594d21a36dc955214ef32"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_270_002__A171",
+      "file": "hurry_idle_hurry_turn_270_002__A171.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_hurry_turn_270_002__A171.npz",
+      "source_sha256": "10be06516c3ac58bea630f818b701b4f4dbde26e2ef9ef42e92256da3896e46b",
+      "frames": 142,
+      "fps": 50.0,
+      "duration_seconds": 2.82,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "ed7ede36a5675dd28045ff9672c9645599fe6954d9ab23d30375bf0d7b666808"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_270_003__A171",
+      "file": "hurry_idle_hurry_turn_270_003__A171.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_hurry_turn_270_003__A171.npz",
+      "source_sha256": "22a8e37ede40223024dba9b5a82e2a253958ee068effeff9b6e0df5551710a0b",
+      "frames": 136,
+      "fps": 50.0,
+      "duration_seconds": 2.7,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "fd9c0c32890de349f424e889d202ac3306d00c1501156a26acbe8182ce168483"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_360_003__A171",
+      "file": "hurry_idle_hurry_turn_360_003__A171.npz",
+      "source": "tracking/policy/motions/hurry_idle_hurry_turn_360_003__A171.npz",
+      "source_sha256": "5ed2a3f02d83b664574e532bbbd00783580c4186f75c678a47aad81eed87b109",
+      "frames": 153,
+      "fps": 50.0,
+      "duration_seconds": 3.04,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "13b4ede8ddf586cedc5138f48a76f872101a64b024ba3f70d2ce956fab7e6ea2"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_360_003__A169",
+      "file": "hurry_idle_hurry_turn_360_003__A169.npz",
+      "source": "tracking/policy/motions/hurry_idle_hurry_turn_360_003__A169.npz",
+      "source_sha256": "373e509554807a5cfe5f62bc6b0a7c548943cb69527b77a604015f770b3dcd31",
+      "frames": 153,
+      "fps": 50.0,
+      "duration_seconds": 3.04,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "5f2fd1a3513b408b4231a5984f810b8f748bd74ca4e29806ca68bb847e7d730e"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_360_001__A170",
+      "file": "hurry_idle_hurry_turn_360_001__A170.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_hurry_turn_360_001__A170.npz",
+      "source_sha256": "cfaa03b5d68a97fd40dd905c1fe4aecbf4f89f0ae5ce48fdc4120bf1b472c31c",
+      "frames": 161,
+      "fps": 50.0,
+      "duration_seconds": 3.2,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "86e83f2a11b144c3160591a038132d0a785c3fd8f83bc862cc26cdd433b467b6"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_360_002__A171",
+      "file": "hurry_idle_hurry_turn_360_002__A171.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_hurry_turn_360_002__A171.npz",
+      "source_sha256": "31783aa46202845c59d89a876be4405f8c5dd5dfc79aef332e18399246544a21",
+      "frames": 161,
+      "fps": 50.0,
+      "duration_seconds": 3.2,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "5c1c8db7dac7022161d406924cd7ad87dbee7cce62c1d9762ff23367f3c39d56"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_360_R_003__A189",
+      "file": "hurry_idle_hurry_turn_360_R_003__A189.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_hurry_turn_360_R_003__A189.npz",
+      "source_sha256": "451a0b81e6b1fb745969e97b6e62ab1ab62ed6be1066969571d3398153a5c2f5",
+      "frames": 265,
+      "fps": 50.0,
+      "duration_seconds": 5.28,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "ebdf4a6cc7263b90d54d5c4787d340318303340d5aed437c1bc3efc3af2d655c"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_360_R_002__A190",
+      "file": "hurry_idle_hurry_turn_360_R_002__A190.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_hurry_turn_360_R_002__A190.npz",
+      "source_sha256": "8e2fa76b78282db7498db73e18e57a34043cf42202072eccbcfc6b8ed03be382",
+      "frames": 269,
+      "fps": 50.0,
+      "duration_seconds": 5.36,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "7ba4807a8f8ff32c2b61477046ade7bdc88cfe32060269ad4c77845526659134"
+    },
+    {
+      "name": "hurry_idle_turn_360_R_004__A281",
+      "file": "hurry_idle_turn_360_R_004__A281.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_turn_360_R_004__A281.npz",
+      "source_sha256": "82cb91650b2920bec13aec023de81a424bc3911261f2dd66c652974b22cc985e",
+      "frames": 263,
+      "fps": 50.0,
+      "duration_seconds": 5.24,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "aa884f80fb5ba276aaae806ebed6323b99c2c5e98435ec5e7574db03b4691f8b"
+    },
+    {
+      "name": "hurry_idle_turn_360_R_003__A281",
+      "file": "hurry_idle_turn_360_R_003__A281.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/hurry_idle_turn_360_R_003__A281.npz",
+      "source_sha256": "a078b88da7ed8bfdd95e92f11febfe73ad6105c89d86f75b122bc86b87e1747f",
+      "frames": 233,
+      "fps": 50.0,
+      "duration_seconds": 4.64,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "eba7f385d89ee4ef7ecdd1a5aa929e7982b9ac7578ec985ad59688e87117bdd5"
+    },
+    {
+      "name": "injured_R_leg_turn_jog_270_001__A173",
+      "file": "injured_R_leg_turn_jog_270_001__A173.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_turn_jog_270_001__A173.npz",
+      "source_sha256": "ba9e125d886eaa03fba89ca83ccca32d4d909870b4f980e4484b2d66941e6377",
+      "frames": 197,
+      "fps": 50.0,
+      "duration_seconds": 3.92,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "edee1e031b53233f83bb81c19c788f8bc1477c959bfa02a3b8740e258e0cbb89"
+    },
+    {
+      "name": "injured_R_leg_turn_jog_360_002__A173",
+      "file": "injured_R_leg_turn_jog_360_002__A173.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_R_leg_turn_jog_360_002__A173.npz",
+      "source_sha256": "3fed4534d1e0ac7be1348226747a1089c7afdc7853800266dccf68186cb59bca",
+      "frames": 171,
+      "fps": 50.0,
+      "duration_seconds": 3.4,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "c95bed1816aa89642724f07920f015b057ab7600b0d47eed716d238b0a357554"
+    },
+    {
+      "name": "injured_torso_turn_jog_360_R_001__A218",
+      "file": "injured_torso_turn_jog_360_R_001__A218.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/injured_torso_turn_jog_360_R_001__A218.npz",
+      "source_sha256": "8f5118c0fba86f07d753a4a1565899c810bd1709eb3145656679277d1ac40637",
+      "frames": 239,
+      "fps": 50.0,
+      "duration_seconds": 4.76,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "ce6e1188cf7af9ebff855e852cddebf3d2bae55b7731b70013b41cf3e65934c5"
+    },
+    {
+      "name": "neutral_turning_around_R_001__A119",
+      "file": "neutral_turning_around_R_001__A119.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/neutral_turning_around_R_001__A119.npz",
+      "source_sha256": "38034801bc8b0cb7de03d55733f6548409602c2799f55a7a09a25c862e72599e",
+      "frames": 152,
+      "fps": 50.0,
+      "duration_seconds": 3.02,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "6711715d2086afd60b14412228369003045b92551c15c89c15f53eb6bcb383c6"
+    },
+    {
+      "name": "neutral_turning_around_R_003__A097",
+      "file": "neutral_turning_around_R_003__A097.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/neutral_turning_around_R_003__A097.npz",
+      "source_sha256": "0c0f099bd458568cf14c5c2ac74da51cf9c0f38f729a09f7e7a1831de3c1788c",
+      "frames": 175,
+      "fps": 50.0,
+      "duration_seconds": 3.48,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "0d53f168c2e3f92ba23419af40736cc095484070014ac6bb3db9ee79ae4dd2cf"
+    },
+    {
+      "name": "turn_jog_270_001__A094",
+      "file": "turn_jog_270_001__A094.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_jog_270_001__A094.npz",
+      "source_sha256": "3c7de84ccf3b7ac400d08c6d08e2d9c74324ae18259330c3f94f5f14dac0b65f",
+      "frames": 130,
+      "fps": 50.0,
+      "duration_seconds": 2.58,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "eb81771f7f751dad2b3f3f575f11406e478db5559fb61bc450c28e7d109163e4"
+    },
+    {
+      "name": "turn_start_jog_000_003__A041",
+      "file": "turn_start_jog_000_003__A041.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_start_jog_000_003__A041.npz",
+      "source_sha256": "51e45d417127a8941e009c54fb3a0fed95b6b033d6b8f8d49540c591baf1b691",
+      "frames": 184,
+      "fps": 50.0,
+      "duration_seconds": 3.66,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "d0d4eb65395b97f9f077ee45c93062400e2a527ddf2f236db08e403127b20a84"
+    },
+    {
+      "name": "turn_start_jog_0000_002__A036",
+      "file": "turn_start_jog_0000_002__A036.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_start_jog_0000_002__A036.npz",
+      "source_sha256": "a908849420319c4f9fbe7d2b64b998db7af3098c7122c7901d5f1f4bdbd817b9",
+      "frames": 155,
+      "fps": 50.0,
+      "duration_seconds": 3.08,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "edfb8eb210a6581a987bbb5cfcedae0f44d11055cae802d09e603c5e946bc062"
+    },
+    {
+      "name": "turn_start_jog_0045_003__A022",
+      "file": "turn_start_jog_0045_003__A022.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_start_jog_0045_003__A022.npz",
+      "source_sha256": "ba04242133734deac2279a126e1a55abdfaaa2fa21db55726b213ce3e4b93d34",
+      "frames": 164,
+      "fps": 50.0,
+      "duration_seconds": 3.26,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "afe996e44b08fed283f2f88914ea1942cf5a8226abe066ffe3a5e789d112d16b"
+    },
+    {
+      "name": "turn_start_jog_0090_002__A028",
+      "file": "turn_start_jog_0090_002__A028.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_start_jog_0090_002__A028.npz",
+      "source_sha256": "b9cecff9a03e93c1d7c1c1ab180c7d2acca36b0b383b339db02ef887d885982b",
+      "frames": 166,
+      "fps": 50.0,
+      "duration_seconds": 3.3,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "028367b8367f1e987f1dd000011d421e30e6e4b673bb323c2e13da1d9994554a"
+    },
+    {
+      "name": "turn_start_jog_090_002__A036",
+      "file": "turn_start_jog_090_002__A036.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_start_jog_090_002__A036.npz",
+      "source_sha256": "6561d3c286795def7da260fe08b6f83a55895808264c81d82e6155b34d1c3bee",
+      "frames": 168,
+      "fps": 50.0,
+      "duration_seconds": 3.34,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "e6fa6aba0ea853fdb625976e5d985d4c6112640683ec4e5118cc6295ae04953a"
+    },
+    {
+      "name": "turn_start_walk_0000_003__A022",
+      "file": "turn_start_walk_0000_003__A022.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_start_walk_0000_003__A022.npz",
+      "source_sha256": "da555d37f95cc55354ff0d5fcc78f3e7e3cdec625cc65378b10b4bed3191242b",
+      "frames": 168,
+      "fps": 50.0,
+      "duration_seconds": 3.34,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "ca4bb9774df47fa735406b12fdaa4f05521667d9c223addd43ae48a47e0ab73f"
+    },
+    {
+      "name": "turn_start_walk_0000_003__A021",
+      "file": "turn_start_walk_0000_003__A021.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_start_walk_0000_003__A021.npz",
+      "source_sha256": "347481c6b0f53e3e4cfea8439de057f1406444697107f200dff7ec4c872c723e",
+      "frames": 171,
+      "fps": 50.0,
+      "duration_seconds": 3.4,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "64d9d9e327bc272578ac0770e9b12b5f032a5c297598ae66feba9270202afc25"
+    },
+    {
+      "name": "turn_walk_270_R_jog_ff_loop_225_R_point_dir_vertical_right_hand_360_head_front_R_001__A485",
+      "file": "turn_walk_270_R_jog_ff_loop_225_R_point_dir_vertical_right_hand_360_head_front_R_001__A485.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_walk_270_R_jog_ff_loop_225_R_point_dir_vertical_right_hand_360_head_front_R_001__A485.npz",
+      "source_sha256": "fe6dfe7ab3c546a628cf813203b0b5574ec91b8706e64985b7ef9d4902feec75",
+      "frames": 351,
+      "fps": 50.0,
+      "duration_seconds": 7.0,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "e27014cd34d25fe9912461807d17332e3ce2e4fd4923b8cb035c17f217d2b053"
+    },
+    {
+      "name": "turn_walk_360_003__A094",
+      "file": "turn_walk_360_003__A094.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_walk_360_003__A094.npz",
+      "source_sha256": "a982e9236d0a4eef5c45edda12072b8d599134b48bec316d9d62b703d84e281e",
+      "frames": 181,
+      "fps": 50.0,
+      "duration_seconds": 3.6,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "6150dda5eeb10791aa101931acddcc4a10b5d8d1d33c88d4b0c23e77d1cac4df"
+    },
+    {
+      "name": "turn_walk_360_003__A095",
+      "file": "turn_walk_360_003__A095.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/turn_walk_360_003__A095.npz",
+      "source_sha256": "abb180885ce7323c48a41aac336d5da735639e4a827291c859dcd5e9004611d6",
+      "frames": 178,
+      "fps": 50.0,
+      "duration_seconds": 3.54,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "01e79cd6bb2f02ef98e06688aacdfc00c3a03c8c803a3a97e8286e9ac57db238"
+    },
+    {
+      "name": "walk_ff_loop_270_R_turn_walk_360_R_point_dir_vertical_right_hand_head_180_head_front_R_003__A476",
+      "file": "walk_ff_loop_270_R_turn_walk_360_R_point_dir_vertical_right_hand_head_180_head_front_R_003__A476.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/walk_ff_loop_270_R_turn_walk_360_R_point_dir_vertical_right_hand_head_180_head_front_R_003__A476.npz",
+      "source_sha256": "38203e3e3915b4a7d2d44901d5788c93e17affa1ce0038467f55b8f0ddac473b",
+      "frames": 391,
+      "fps": 50.0,
+      "duration_seconds": 7.8,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "8834291e4897dbee42759ab86fdef2bf354dea9c0b215bdc2f902fd84dbe931f"
+    },
+    {
+      "name": "dance_latino_chase_mambo_pivot_R_fast_001__A313",
+      "file": "dance_latino_chase_mambo_pivot_R_fast_001__A313.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_latino_chase_mambo_pivot_R_fast_001__A313.npz",
+      "source_sha256": "94d5ca0b57ad969202ac2e7a697627677049d36a6a4f0feaf527dfbf7ed9a6bc",
+      "frames": 406,
+      "fps": 50.0,
+      "duration_seconds": 8.1,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "4f459db42ee1c4b106f66a755632dc837b225ee91ff73ed9c8cff1ea711b3e77"
+    },
+    {
+      "name": "dance_vouge_pivot_walks_180_R_fast_002__A319",
+      "file": "dance_vouge_pivot_walks_180_R_fast_002__A319.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_vouge_pivot_walks_180_R_fast_002__A319.npz",
+      "source_sha256": "f2a8fc0e66784020881688ebfe319249b00d2d9693065f98429dca443e900a71",
+      "frames": 237,
+      "fps": 50.0,
+      "duration_seconds": 4.72,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "273a8c535ae3ba65a17358cc59ada0dce63e4bf4c2d38e3ec421cce635346a2d"
+    },
+    {
+      "name": "dance_vouge_pivot_walks_180_R_fast_002__A316",
+      "file": "dance_vouge_pivot_walks_180_R_fast_002__A316.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/dance_vouge_pivot_walks_180_R_fast_002__A316.npz",
+      "source_sha256": "15a7832fb67776bee07b2766a54f83aeddf570f8c0826adc1cc41ba23b487b4c",
+      "frames": 439,
+      "fps": 50.0,
+      "duration_seconds": 8.76,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "8dec1b35b14ce969842813e9e071aab58e82eab8b0e8619ac322dfadd54042dd"
+    },
+    {
+      "name": "jog_avoid_bump_spin_270_R_001__A413",
+      "file": "jog_avoid_bump_spin_270_R_001__A413.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/jog_avoid_bump_spin_270_R_001__A413.npz",
+      "source_sha256": "813dda96de5d6ea5da62f7f1ece229d238b32dd1778e343d5ef8b65338f36888",
+      "frames": 217,
+      "fps": 50.0,
+      "duration_seconds": 4.32,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "39d861176582cfd16c3c5f0c44a69d5e047b10dd392a097b51add63f44c0cbcf"
+    },
+    {
+      "name": "jog_avoid_bump_spin_270_R_003__A413",
+      "file": "jog_avoid_bump_spin_270_R_003__A413.npz",
+      "source": "/home/songchao/NWBO_archive/tracking_data/wbc_mjlab/data/g1/train_all/jog_avoid_bump_spin_270_R_003__A413.npz",
+      "source_sha256": "349d22f3d62456e48e05d1c0cca7ad61f183c5caa4b541341378fc8e662c6c89",
+      "frames": 265,
+      "fps": 50.0,
+      "duration_seconds": 5.28,
+      "body_names_assumed_canonical": true,
+      "omitted_metadata": [
+        "robot"
+      ],
+      "sha256": "fb0efc31f4bbc55d0e10d0ae5a3b7559bbd68d20329bd0b7874058b306b66219"
+    }
+  ],
+  "files": {
+    "turn_jump_270_003__A059.npz": {
+      "sha256": "3dbbf6d1b62f4c6a10bcfd9ec181f31b0401e4186b6168b30b6121496d2cef9e",
+      "size": 181212
+    },
+    "turn_start_jog_045_001__A035_M.npz": {
+      "sha256": "62fe897998549c11c285db4b0a2e56a73e0a9fc9a36ac13dfa12b81e0509a596",
+      "size": 310236
+    },
+    "dance_basic_turn_v1_270_R_fast_002__A309.npz": {
+      "sha256": "900749de0c90e4b7077dc75ca6afdaf50fc9fb4c1b46bb68cbbb5c7c9290264f",
+      "size": 249308
+    },
+    "dance_basic_turn_v1_180_R_002__A308.npz": {
+      "sha256": "29028aae9811cead121302ba82bd99c03b801c44acf1ae358e6313500d2450c4",
+      "size": 344284
+    },
+    "turn_jump_0000_003__A028.npz": {
+      "sha256": "d0b3b9093e345a5f0e4ec2a39de604f9af01f20dfb0b8519bcf492f71307fbe4",
+      "size": 270812
+    },
+    "dance_basic_turn_v2_360_R_fast_002__A310.npz": {
+      "sha256": "ba8e9507e02b2ad127b0b9cf0bcbbe3ede0baca207f2dda647944bb7429dc050",
+      "size": 290524
+    },
+    "turn_start_jog_090_002__A036.npz": {
+      "sha256": "e6fa6aba0ea853fdb625976e5d985d4c6112640683ec4e5118cc6295ae04953a",
+      "size": 304860
+    },
+    "turn_jump_000_004__A030.npz": {
+      "sha256": "68e04b45853a330886f1a41c8bc7c4d99a132743108ca91056d4c9031a2a03da",
+      "size": 272604
+    },
+    "hurry_idle_hurry_turn_360_001__A170.npz": {
+      "sha256": "86e83f2a11b144c3160591a038132d0a785c3fd8f83bc862cc26cdd433b467b6",
+      "size": 292316
+    },
+    "dance_basic_turn_v2_180_R_002__A310.npz": {
+      "sha256": "63837a0ab13009fd62d2262464364d2ea202aacfad851fb6ef20d36ece8ef041",
+      "size": 301276
+    },
+    "dance_basic_turn_v2_270_R_003__A308.npz": {
+      "sha256": "84895d61ea5120bdee684b570b71de3cc53a012792210ff648758a9f3ec79bea",
+      "size": 335324
+    },
+    "dance_basic_turn_v1_180_R_fast_001__A308.npz": {
+      "sha256": "4355837d4c20f028b92861502da784235c3d6e4187fcbf263999aaf88f5cc1bb",
+      "size": 313820
+    },
+    "injured_R_leg_turn_jog_270_001__A173.npz": {
+      "sha256": "edee1e031b53233f83bb81c19c788f8bc1477c959bfa02a3b8740e258e0cbb89",
+      "size": 356828
+    },
+    "turn_jump_0000_003__A024.npz": {
+      "sha256": "e76a58601190a63a3a9cb816528ed87c4c05894edf8cad2e600bd40414bdf981",
+      "size": 213468
+    },
+    "turn_jump_270_002__A059.npz": {
+      "sha256": "0c13bd7b8276d87cf85c8cbc18706fe7e5942f6a56a61165802ee5768da693bb",
+      "size": 197340
+    },
+    "turn_jump_360_002__A063.npz": {
+      "sha256": "419f59ff84a6377a85b2430853df680e6034695ba60b4938e8d0f971cf20a4d2",
+      "size": 157916
+    },
+    "Turn_Start_Jog_0135_001__A017.npz": {
+      "sha256": "87e6b3e8ba83de6619dda76eb902e1fc6a7dd8f18f377a3fea95d9948b1fff57",
+      "size": 8623324
+    },
+    "turn_high_jump_270_R_opt_2_001__A478.npz": {
+      "sha256": "a16818e6a113d7bdbd5970b69bd57b988ddc5c0ae3b01229c71d960c194050cb",
+      "size": 392668
+    },
+    "turn_jump_270_R_005__A237.npz": {
+      "sha256": "4ec3023b7118110171fae7a6bac784bfc93999e4e28cb2a65a66ae1f68131e91",
+      "size": 174044
+    },
+    "dance_basic_turn_v2_360_R_001__A310.npz": {
+      "sha256": "5c50127e2eff0cc9875ad1984a22938633cc7e6afb128ac905b87760160efc84",
+      "size": 376540
+    },
+    "turn_high_jump_360_R_opt_1_004__A478.npz": {
+      "sha256": "59a32f446fcd0e79a46f963b1acbff2138ef910e73e054483a332262be33d8ec",
+      "size": 286940
+    },
+    "dance_basic_turn_v2_180_R_loop_001__A322.npz": {
+      "sha256": "d2c8c9e8be661939444112ac0e0a5a60ca9c84281610ada4d44edb1f63d39073",
+      "size": 761820
+    },
+    "idle_vigilance_loop_R_001__A503.npz": {
+      "sha256": "bdc2d88249289a8ad96b22606a32d53c6df881f3b38be864411f38c629d173b8",
+      "size": 668636
+    },
+    "turn_jump_360_002__A094.npz": {
+      "sha256": "a119b5cff127b6dd4f6cde915ef13c755a17b857b4d77bcc770fb2d1cc8af49e",
+      "size": 236764
+    },
+    "turn_jump_360_R_003__A235.npz": {
+      "sha256": "38211ed813307514c47966cdbdb27f8f75df4f0ec67619b873897045a439c623",
+      "size": 163292
+    },
+    "walk_ff_loop_270_R_turn_walk_360_R_point_dir_vertical_right_hand_head_180_head_front_R_003__A476.npz": {
+      "sha256": "8834291e4897dbee42759ab86fdef2bf354dea9c0b215bdc2f902fd84dbe931f",
+      "size": 704476
+    },
+    "jog_avoid_bump_spin_270_R_013__A184_M.npz": {
+      "sha256": "b3c341f583e46f3ab0e0ff4c91bb840b8dd77a6d3a5361bbc385d74811aff8e4",
+      "size": 779740
+    },
+    "turn_jump_000_003__A029.npz": {
+      "sha256": "068955381d40e51f6d81d065ca76c49b3da5f15e917ec36fa568e13263b81b94",
+      "size": 236764
+    },
+    "hurry_idle_hurry_turn_360_003__A169.npz": {
+      "sha256": "5f2fd1a3513b408b4231a5984f810b8f748bd74ca4e29806ca68bb847e7d730e",
+      "size": 277980
+    },
+    "turn_jump_360_R_003__A218.npz": {
+      "sha256": "73961669397ca6b522ec03173c522052b8e65a16fb6c70747417030f28c46502",
+      "size": 202716
+    },
+    "turn_jump_360_R_002__A235.npz": {
+      "sha256": "7801a63bec5ee6d587b01484562c33e04c82fb1c39bdd7d7274dc70979ff36bf",
+      "size": 183004
+    },
+    "jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A478.npz": {
+      "sha256": "516afd1c1416f02c497123758a4ace2f837d550e119347c38e291d08c22c4424",
+      "size": 623836
+    },
+    "turn_jump_360_001__A063.npz": {
+      "sha256": "77169fe7c9e34827f888e3c94ca3d7706483c02f4573fe585ed30f9e02430c9e",
+      "size": 193756
+    },
+    "dance_basic_turn_v2_180_R_fast_001__A310.npz": {
+      "sha256": "3cbd217eccd981d2cbcd492a7fd1894209f08f305c61893624f7ccee6c8f3c3e",
+      "size": 385500
+    },
+    "dance_latino_chase_mambo_pivot_R_fast_001__A313.npz": {
+      "sha256": "4f459db42ee1c4b106f66a755632dc837b225ee91ff73ed9c8cff1ea711b3e77",
+      "size": 731356
+    },
+    "turn_start_jog_0090_002__A028.npz": {
+      "sha256": "028367b8367f1e987f1dd000011d421e30e6e4b673bb323c2e13da1d9994554a",
+      "size": 301276
+    },
+    "turn_jump_360_003__A093.npz": {
+      "sha256": "b82aaea65e238e1ab31416d58232d2f88d9b3c21e03443e69258df9345430415",
+      "size": 229596
+    },
+    "turn_jump_045_002__A036.npz": {
+      "sha256": "17558c16c60ee7b288c043afb12bf6d60306cf968230469f0c3389c43e60cf5c",
+      "size": 181212
+    },
+    "injured_R_leg_turn_jump_360_R_002__A349.npz": {
+      "sha256": "5df1232e49e55797f2d2633af2fa586918c4f8dc4dcdaf873682604a21eab1d8",
+      "size": 217052
+    },
+    "turn_jump_0045_005__A024.npz": {
+      "sha256": "838a754c8c712804eb2ea78463d389ebe7240d01cdcd18876b842cd26dba0828",
+      "size": 238556
+    },
+    "turn_jump_360_R_004__A255.npz": {
+      "sha256": "60ad911f5a1868f1f2c833035d6299fc45697efd62cf6255c87a0a261698c8f6",
+      "size": 245724
+    },
+    "injured_R_leg_turn_jump_360_R_001__A230.npz": {
+      "sha256": "73d51844bc1dd30cab411d8039e753a2b4a7ae378332fab6afc3ebd22a868b6e",
+      "size": 263644
+    },
+    "dance_basic_turn_v2_270_R_loop_001__A324.npz": {
+      "sha256": "cfdd21c3e9c776be1166fb2acb3caf021f13aa2269c2c3138ba60bfbb167c6dc",
+      "size": 627420
+    },
+    "turn_jog_270_001__A094.npz": {
+      "sha256": "eb81771f7f751dad2b3f3f575f11406e478db5559fb61bc450c28e7d109163e4",
+      "size": 236764
+    },
+    "turn_jump_270_002__A096.npz": {
+      "sha256": "66395fea433d8948961a9ef97a4d6347f6e3b4857bb103aea266929165440ec1",
+      "size": 209884
+    },
+    "turn_jump_000_005__A030.npz": {
+      "sha256": "1c9294f8b1fecb0bcedc0dfeb1449301541a5858ba6cef48f7ee5dda2029170b",
+      "size": 260060
+    },
+    "turn_jump_045_003__A036.npz": {
+      "sha256": "90a9df5198527f2018ec1f9d53ed319a09a3dd22b31bd36361ed27315ee94e0d",
+      "size": 163292
+    },
+    "dance_vouge_pivot_walks_180_R_fast_002__A316.npz": {
+      "sha256": "8dec1b35b14ce969842813e9e071aab58e82eab8b0e8619ac322dfadd54042dd",
+      "size": 790492
+    },
+    "turn_jump_0045_004__A022.npz": {
+      "sha256": "e49a8447cc22a898c25916a7097c075a1841e9f6724b82272450d79a2a03b193",
+      "size": 355036
+    },
+    "turn_jump_360_R_002__A266.npz": {
+      "sha256": "2f660f45018cd3e1e4f88a0dc012ec896498e6c35c2904be85b6059a6eaf9863",
+      "size": 224220
+    },
+    "turn_jump_360_003__A059.npz": {
+      "sha256": "3015586a2449a75f6170c8663b5c12dcebf25fe993d84fa2c9c4c6081ffbc206",
+      "size": 179420
+    },
+    "turn_jump_360_R_002__A214.npz": {
+      "sha256": "05cabc8d54f3a75194d235130fafe711f432c214c4e7de215e3789f75f96e106",
+      "size": 226012
+    },
+    "injured_R_leg_idle_turn_360_004__A169.npz": {
+      "sha256": "09eae2ee8370733341857729d8534db773438d7829949d9474039a33f1699ccf",
+      "size": 579036
+    },
+    "turn_walk_270_R_jog_ff_loop_225_R_point_dir_vertical_right_hand_360_head_front_R_001__A485.npz": {
+      "sha256": "e27014cd34d25fe9912461807d17332e3ce2e4fd4923b8cb035c17f217d2b053",
+      "size": 632796
+    },
+    "dance_basic_turn_v2_180_R_002__A309.npz": {
+      "sha256": "2ee56e4343dce7a75bddf1e243073788fe2881e962ab9c66ce00cc7677e76eee",
+      "size": 326364
+    },
+    "fancy_spin_R_001__A431.npz": {
+      "sha256": "3623201f9f4e5438ff4ea6f3a6fccb8178247981b0289f13a18f1fc9d346a6a0",
+      "size": 618460
+    },
+    "hurry_idle_turn_360_R_004__A281.npz": {
+      "sha256": "aa884f80fb5ba276aaae806ebed6323b99c2c5e98435ec5e7574db03b4691f8b",
+      "size": 475100
+    },
+    "turn_jump_360_002__A066.npz": {
+      "sha256": "b005688ef6da60ff0f9ed136f2e8e3513b75a389aab06cbd6bb4964c6d1ef52a",
+      "size": 179420
+    },
+    "dance_basic_cross_turn_full_R_002__A308.npz": {
+      "sha256": "280fd5dc25f8b66fda25b0a1f20422b2a4f59c2727fabda517ee84e06d031252",
+      "size": 371164
+    },
+    "high_jump_full_turn_R_opt_1_002__A478.npz": {
+      "sha256": "bdbf9d4b37e2cb07b048f749365db126eb4140eb94142ea99a4e9e1bfc1ff27c",
+      "size": 299484
+    },
+    "Turn_Start_Walk_0225_001__A017.npz": {
+      "sha256": "35962d74400abb01b1709fbc7b5d5ed88bc0c2b96ca31311ab4609319f0f13f5",
+      "size": 709852
+    },
+    "jog_avoid_bump_spin_270_R_003__A413.npz": {
+      "sha256": "fb0efc31f4bbc55d0e10d0ae5a3b7559bbd68d20329bd0b7874058b306b66219",
+      "size": 478684
+    },
+    "turn_jump_045_001__A034.npz": {
+      "sha256": "00e2a89a9deef9dab6e59f45181a2e8d33425ca6eb0bd3a6b34cc2e2d56c5d5f",
+      "size": 252892
+    },
+    "turn_jump_045_004__A033.npz": {
+      "sha256": "60e9b21cca71171377f57d66d97d911ff17c99bd122bb85d662c1e0f75a9ab62",
+      "size": 181212
+    },
+    "turn_jump_000_002__A033.npz": {
+      "sha256": "37470b525782c10b3cb8216509594a66f4d62b69635747f57ad69c707914730e",
+      "size": 233180
+    },
+    "turn_start_walk_0000_003__A022.npz": {
+      "sha256": "ca4bb9774df47fa735406b12fdaa4f05521667d9c223addd43ae48a47e0ab73f",
+      "size": 304860
+    },
+    "dance_basic_turn_v2_270_R_loop_fast__A324.npz": {
+      "sha256": "ae0b56f5fe8dd049befec3b88a45273d86d56c6302971e24a8ceda6f17869750",
+      "size": 415964
+    },
+    "turn_jump_360_R_003__A234.npz": {
+      "sha256": "bd7e1cfff8381f0689e32587012ea08791be0a1739c0ffeed1b3607f210d4d39",
+      "size": 163292
+    },
+    "turn_jump_045_001__A036.npz": {
+      "sha256": "b2f7a9cdc52b3c3fc5ce88d988873570401f5c52a573ce47261828606f0232c7",
+      "size": 156124
+    },
+    "turn_start_jog_000_003__A041.npz": {
+      "sha256": "d0d4eb65395b97f9f077ee45c93062400e2a527ddf2f236db08e403127b20a84",
+      "size": 333532
+    },
+    "Turn_Start_Walk_0315_001__A020.npz": {
+      "sha256": "d05ca1a422181f1884046e6b845ce231389e75e7e599f44a631630f42177d204",
+      "size": 616668
+    },
+    "big_light_two_hands_hold_long_R_001__A508.npz": {
+      "sha256": "d50596dce2327403855b00bfc49f1f481f87a15932163861057c20b39f495977",
+      "size": 3073500
+    },
+    "dance_basic_turn_v1_270_R_002__A307.npz": {
+      "sha256": "645610b6a2a0243a16f413ec7790e9c4e25d57e9c4ce98b2a24982b0cd7d6a45",
+      "size": 335324
+    },
+    "injured_R_leg_turn_jump_360_R_003__A230.npz": {
+      "sha256": "49082fd78b1bc56d05ecf1a1e8452c595a2e13dc639e129742a2cfcd2f86652a",
+      "size": 175836
+    },
+    "manifest.yaml": {
+      "sha256": "8090dba3aeaea98ecb8d29547aa59e154c21d637af810fdf6e65aae7669e61bc",
+      "size": 11982
+    },
+    "turn_jump_270_003__A183.npz": {
+      "sha256": "e0896ae1148c6259980156c4136abf12967ccdc156e04c84dabf860b0e136c10",
+      "size": 175836
+    },
+    "dance_basic_turn_v2_270_R_fast_001__A308.npz": {
+      "sha256": "356324c8a61baf2cf4241e9c7491a25bcb06dbfe1e7105279c4754b4c78ab20d",
+      "size": 317404
+    },
+    "turn_jump_0000_003__A026.npz": {
+      "sha256": "a1c2624a4090e3bc3047dd024cbf7efd95b9bc32e79c54d946cb29824456d715",
+      "size": 202716
+    },
+    "dance_basic_turn_v2_270_R_loop_fast__A323.npz": {
+      "sha256": "02f45eebbba20134a5af14b2b00a55484ce98e675c32a2cd093299bdea2bdce4",
+      "size": 711644
+    },
+    "injured_torso_turn_jump_360_R_002__A229.npz": {
+      "sha256": "dc489c415497f8327a1c1da55508744834dd49727d7f92d9f670b801da481424",
+      "size": 204508
+    },
+    "walk_01.npz": {
+      "sha256": "05812c93ea9dfb63410111b6de4561093f482a49c9fd12fdc7f03d6a4d495535",
+      "size": 740316
+    },
+    "dance_basic_turn_v1_180_R_loop_fast_003__A325.npz": {
+      "sha256": "aff8f0f542469a9879cd027643f606baf4f542db6a1a9c48083210b648fca03a",
+      "size": 641756
+    },
+    "turn_jump_045_002__A033.npz": {
+      "sha256": "4eecf7a3572a958bece593228d39263683c504c9fa19e309b9806f2cfa3ea110",
+      "size": 186588
+    },
+    "turn_walk_360_003__A094.npz": {
+      "sha256": "6150dda5eeb10791aa101931acddcc4a10b5d8d1d33c88d4b0c23e77d1cac4df",
+      "size": 328156
+    },
+    "turn_jump_0000_002__A028.npz": {
+      "sha256": "d9b9745b31b6fbd4a194b8fc5892437b3b36177d6e50fc53411a099e5a34587c",
+      "size": 281564
+    },
+    "turn_jump_270_R_002__A218.npz": {
+      "sha256": "670e176f93d73b594cd98907cc2485fdf3a14dccac948e3c377fb062d38992ef",
+      "size": 154332
+    },
+    "neutral_turning_around_R_001__A119.npz": {
+      "sha256": "6711715d2086afd60b14412228369003045b92551c15c89c15f53eb6bcb383c6",
+      "size": 276188
+    },
+    "dance_basic_cross_turn_full_R_001__A309.npz": {
+      "sha256": "e64fec4caaf8eab23d80f2a64c0b6222a54bd1bfbe17251adafd8f0149e86437",
+      "size": 294108
+    },
+    "dance_basic_turn_v2_360_R_001__A308.npz": {
+      "sha256": "5eec5e2acec6292f2473e1d9531cb2b1ebe67905b94c7738ec6d1b8922095e07",
+      "size": 335324
+    },
+    "turn_jump_360_R_003__A236.npz": {
+      "sha256": "9d329118a164e45f442ffdf201639489a6e99cab8d41d3be25d03bb9f82ae7a2",
+      "size": 163292
+    },
+    "injured_torso_turn_jog_360_R_001__A218.npz": {
+      "sha256": "ce6e1188cf7af9ebff855e852cddebf3d2bae55b7731b70013b41cf3e65934c5",
+      "size": 432092
+    },
+    "turn_high_jump_360_R_opt_1_003__A478.npz": {
+      "sha256": "ab87d5aed051e8b320defa612d111c0881df3bf87392cc1e237d7b3155ff26c0",
+      "size": 249308
+    },
+    "turn_start_walk_0000_003__A021.npz": {
+      "sha256": "64d9d9e327bc272578ac0770e9b12b5f032a5c297598ae66feba9270202afc25",
+      "size": 310236
+    },
+    "jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A479.npz": {
+      "sha256": "6a13f9412ebd60ca4ed5097bff6c4f3ea251557bfb730a7a10d45b1d472053cd",
+      "size": 783324
+    },
+    "turn_jump_045_003__A042.npz": {
+      "sha256": "1343ff230d68b6910f26bfb68db24506c43961146f2435d05bb88bbd46a78298",
+      "size": 215260
+    },
+    "injured_torso_turn_jump_360_R_003__A231.npz": {
+      "sha256": "72beefc650a01b67755786c2bec549c3c66f5c2bdd3c8dbb7ad783261148a6ba",
+      "size": 272604
+    },
+    "injured_R_leg_turn_jump_360_R_002__A233.npz": {
+      "sha256": "723fc4594bb56e39f8632c08fce75954d60bc43d6b3395662135a5476a99280d",
+      "size": 209884
+    },
+    "hurry_idle_hurry_turn_360_R_003__A189.npz": {
+      "sha256": "ebdf4a6cc7263b90d54d5c4787d340318303340d5aed437c1bc3efc3af2d655c",
+      "size": 478684
+    },
+    "dance_basic_turn_v2_180_R_fast_002__A310.npz": {
+      "sha256": "bd1eedf03be22a7030d1407846f573cf9c0e05cb1ffe773c15e4415bf3867589",
+      "size": 263644
+    },
+    "hurry_idle_turn_360_R_003__A281.npz": {
+      "sha256": "eba7f385d89ee4ef7ecdd1a5aa929e7982b9ac7578ec985ad59688e87117bdd5",
+      "size": 421340
+    },
+    "hurry_idle_hurry_turn_270_002__A171.npz": {
+      "sha256": "ed7ede36a5675dd28045ff9672c9645599fe6954d9ab23d30375bf0d7b666808",
+      "size": 258268
+    },
+    "injured_R_leg_turn_jump_360_R_001__A229.npz": {
+      "sha256": "65aae45064c0cde1fa1c3d1435eb6a74d0b05b30e448910fc79b42f327ab2dc1",
+      "size": 261852
+    },
+    "injured_R_leg_turn_jog_360_002__A173.npz": {
+      "sha256": "c95bed1816aa89642724f07920f015b057ab7600b0d47eed716d238b0a357554",
+      "size": 310236
+    },
+    "turn_jump_360_002__A059.npz": {
+      "sha256": "3ef65a68ce2ca7f5541b0fccbbb523068b1c27fc5b5286d9274edf533cd9a713",
+      "size": 200924
+    },
+    "hurry_idle_hurry_turn_270_003__A171.npz": {
+      "sha256": "fd9c0c32890de349f424e889d202ac3306d00c1501156a26acbe8182ce168483",
+      "size": 247516
+    },
+    "hurry_idle_hurry_turn_270_003__A170.npz": {
+      "sha256": "0984b64e82466c034c7ba68e0a4c9058f5297f9f3f6594d21a36dc955214ef32",
+      "size": 247516
+    },
+    "dance_basic_turn_v1_270_R_002__A308.npz": {
+      "sha256": "75c320cacba201c51f03e2856f14b98f7959e9df427bd4d74c68563de60aecb0",
+      "size": 333532
+    },
+    "jog_avoid_bump_spin_270_R_001__A413.npz": {
+      "sha256": "39d861176582cfd16c3c5f0c44a69d5e047b10dd392a097b51add63f44c0cbcf",
+      "size": 392668
+    },
+    "neutral_turning_around_R_003__A097.npz": {
+      "sha256": "0d53f168c2e3f92ba23419af40736cc095484070014ac6bb3db9ee79ae4dd2cf",
+      "size": 317404
+    },
+    "turn_walk_360_003__A095.npz": {
+      "sha256": "01e79cd6bb2f02ef98e06688aacdfc00c3a03c8c803a3a97e8286e9ac57db238",
+      "size": 322780
+    },
+    "dance_basic_turn_v1_180_R_fast_002__A310.npz": {
+      "sha256": "00e4b419b3c7d9877b7fc2470d5b25148f5ad57a8db2f2b867717152443e6519",
+      "size": 290524
+    },
+    "hurry_idle_hurry_turn_270_003__A169.npz": {
+      "sha256": "4cf906dd56b6e72da3832d4f649a4c95900bc1c5b43cc76f57a30ca5d9597df0",
+      "size": 247516
+    },
+    "dance_basic_turn_v1_180_R_001__A308.npz": {
+      "sha256": "a85292122106670d280c83ca679a084132d517c5435a4040dc66e86b2d22c047",
+      "size": 317404
+    },
+    "pass_beer_R_002__A533_M.npz": {
+      "sha256": "77e7893e98a8109c19b0294db302afdc3d4c719da5ea7e6af8e2692237ed0dd7",
+      "size": 469724
+    },
+    "turn_jump_270_R_005__A238.npz": {
+      "sha256": "531312d60b443b24ad19284d10e91ae0829def383ba585cde28259ca6620062a",
+      "size": 197340
+    },
+    "turn_jump_0045_004__A021.npz": {
+      "sha256": "05f53ce2ccdbd91137a9c29050bf78c18295b7ca568008ec83d0c85e8f44d4f4",
+      "size": 308444
+    },
+    "Turn_Start_Walk_0225_001__A019_M.npz": {
+      "sha256": "92fc4f2e7645c30b0e6c47e29ac948a2f75c058a4300fb338305ad2dc4c7caed",
+      "size": 903388
+    },
+    "dance_basic_turn_v1_360_R_004__A309.npz": {
+      "sha256": "64e98ff3821d2789de32e5c084c3946f15d3868f5d34f1370527f833f69de81c",
+      "size": 308444
+    },
+    "injured_torso_turn_jump_360_R_002__A231.npz": {
+      "sha256": "15f397ced8d6b6e902ecc26aad8fdd3cc3452120a36e9e035b4d460475730780",
+      "size": 421340
+    },
+    "dance_vouge_pivot_walks_180_R_004__A316_M.npz": {
+      "sha256": "96c6388dadfdfaa2bf7819726430a2180570b9d1ffefbc5c304ecd19a1ee5cd2",
+      "size": 896220
+    },
+    "dance_basic_turn_v2_360_R_fast_002__A308.npz": {
+      "sha256": "f79d64aba51b01941ac0505e74a073174bff49afe62223349bc8f98ee076ab72",
+      "size": 276188
+    },
+    "turn_start_jog_0045_003__A022.npz": {
+      "sha256": "afe996e44b08fed283f2f88914ea1942cf5a8226abe066ffe3a5e789d112d16b",
+      "size": 297692
+    },
+    "hurry_idle_hurry_turn_360_R_002__A190.npz": {
+      "sha256": "7ba4807a8f8ff32c2b61477046ade7bdc88cfe32060269ad4c77845526659134",
+      "size": 485852
+    },
+    "dance_basic_cross_turn_360_R_002__A308.npz": {
+      "sha256": "c6aec0755ea8abd8423348e8153f2a5de84244e6da6341a2c0f05805745b8523",
+      "size": 245724
+    },
+    "turn_jump_360_001__A065.npz": {
+      "sha256": "80e7ce0109c54f84d3d3b7b515d3a8cba6167a80b068c82f64673b9864c2cbeb",
+      "size": 240348
+    },
+    "dance_basic_cross_turn_360_R_001__A306.npz": {
+      "sha256": "a68e1b2fa11d4d9baebbb1e773b27d85caf450b542a443f5ee899f444d4abe88",
+      "size": 208092
+    },
+    "dance_basic_turn_v2_270_R_fast_002__A308.npz": {
+      "sha256": "7aedd5a476f6273fb05fa8b65a754acf879bae9c3fb7cd58a66adbbbd99ad2a8",
+      "size": 320988
+    },
+    "dance_basic_turn_v1_180_R_001__A310.npz": {
+      "sha256": "763525ce7bada0f27b8239d395f90fa487d943d2578643872e13b6f01edf27a1",
+      "size": 312028
+    },
+    "dance_vouge_pivot_walks_180_R_fast_002__A319.npz": {
+      "sha256": "273a8c535ae3ba65a17358cc59ada0dce63e4bf4c2d38e3ec421cce635346a2d",
+      "size": 428508
+    },
+    "injured_torso_turn_jump_270_R_002__A231.npz": {
+      "sha256": "040e34bfb78de2c48ed9be7a23e2d4f22a4432e8f3190d7c07499724ba75f538",
+      "size": 344284
+    },
+    "turn_jump_360_R_002__A419.npz": {
+      "sha256": "973679e477e4a0a16c0b5eb26a3c20abb2827d3e9381f159f5679a721d87fb71",
+      "size": 202716
+    },
+    "turn_jump_0000_004__A024.npz": {
+      "sha256": "2d3260f3c31ae1860f1d824efec7efba57c1569e5f59e35942fe39424a14ed70",
+      "size": 261852
+    },
+    "hurry_idle_hurry_turn_360_002__A171.npz": {
+      "sha256": "5c1c8db7dac7022161d406924cd7ad87dbee7cce62c1d9762ff23367f3c39d56",
+      "size": 292316
+    },
+    "injured_R_leg_turn_jump_270_R_003__A231.npz": {
+      "sha256": "feaf06b7655e4cd2ed3404421f333c2feb33d2bbe0b5a4524b983f6fdbc6494c",
+      "size": 304860
+    },
+    "turn_start_jog_0000_002__A036.npz": {
+      "sha256": "edfb8eb210a6581a987bbb5cfcedae0f44d11055cae802d09e603c5e946bc062",
+      "size": 281564
+    },
+    "dance_basic_cross_turn_360_R_fast_001__A308.npz": {
+      "sha256": "139fb4ea09677fa6e223dbbc4517bfa4dc0f3f0f057d4663ad56f9b71487f95f",
+      "size": 211676
+    },
+    "hurry_idle_hurry_turn_360_003__A171.npz": {
+      "sha256": "13b4ede8ddf586cedc5138f48a76f872101a64b024ba3f70d2ce956fab7e6ea2",
+      "size": 277980
+    }
+  }
+}

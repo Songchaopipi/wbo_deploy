@@ -1,0 +1,35 @@
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-09 22:51:21] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:51:22] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+1796827882.060747 [187] wbc_g1_ctr: selected interface "lo" is not multicast-capable: disabling multicast
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=93, actions=29, dt=0.02, enable=latched, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+[2026-12-09 22:51:22] [info] Waiting for connection to robot...
+[2026-12-09 22:51:22] [info] Connected to robot.
+[2026-12-09 22:51:22] [info] Initializing State_Passive ...
+[2026-12-09 22:51:22] [info] Initializing State_FixStand ...
+[2026-12-09 22:51:22] [info] Initializing State_Wbc_Tracking ...
+[2026-12-09 22:51:22] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:51:22] [info] C++ FSM policy backend: supermimic_tracking, obs=93 history=1 goal=640
+[2026-12-09 22:51:22] [info] Motion clip [1/1] pass_beer_R_002__A533_M (5.20s)
+[2026-12-09 22:51:22] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:51:22] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:51:22] [info] FSM: Start Passive
+[2026-12-09 22:51:22] [info] supermimic_tracking simulation: one-shot Passive -> FixStand -> Wbc_Tracking auto-entry
+Standing start: [L2 + D-pad Up] FixStand, then [R2 + A] Tracking. R1 is not required.
+Single standing reference starts on WBC entry; no extra A press.
+Latched tracking enable. Press [L2 + B] for Passive.
+[2026-12-09 22:51:22] [info] FSM: FixStand
+[2026-12-09 22:51:22] [info] Motion clip [1/1] pass_beer_R_002__A533_M (5.20s)
+[2026-12-09 22:51:22] [info] WBC single-reference auto-play armed: pass_beer_R_002__A533_M (no extra A press)
+[2026-12-09 22:51:22] [info] FSM: Wbc_Tracking
+[2026-12-09 22:51:22] [info] Playing motion clip: pass_beer_R_002__A533_M (auto-play)
+[2026-12-09 22:51:23] [info] History/goal C++ frame=49 hold=false dq_max=1.19767
+[2026-12-09 22:51:24] [info] History/goal C++ frame=99 hold=false dq_max=4.10771
+[2026-12-09 22:51:25] [info] History/goal C++ frame=149 hold=false dq_max=0.12968
+[2026-12-09 22:51:26] [info] History/goal C++ frame=199 hold=false dq_max=1.91371
+[2026-12-09 22:51:27] [info] History/goal C++ frame=249 hold=false dq_max=0.16198
+[2026-12-09 22:51:28] [info] Clip completed: bounded terminal hold, then guarded Passive
+[2026-12-09 22:51:28] [info] FSM: Passive

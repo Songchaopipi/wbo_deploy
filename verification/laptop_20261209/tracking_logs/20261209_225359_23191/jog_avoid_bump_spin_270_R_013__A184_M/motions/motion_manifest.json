@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "jog_avoid_bump_spin_270_R_013__A184_M.npz": {
+      "sha256": "b3c341f583e46f3ab0e0ff4c91bb840b8dd77a6d3a5361bbc385d74811aff8e4",
+      "size": 779740
+    },
+    "manifest.yaml": {
+      "sha256": "e645416e488d2faee71fc4ed852712c01ca4f5c54f359336ba5da7b81f470635",
+      "size": 150
+    }
+  }
+}

@@ -1,0 +1,4 @@
+clips:
+- file: walk_01.npz
+  name: walk_01
+default: walk_01

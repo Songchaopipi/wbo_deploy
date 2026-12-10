@@ -1,0 +1,234 @@
+# Nominal DDC lifecycle controller template; prepare() selects a verified v2 bundle.
+policy_dir: config/policy/ddc_latest_cpp
+clips_dir: config/policy/ddc_latest_cpp/motions
+clips_manifest: manifest.yaml
+safety:
+  require_held_deadman: false
+  state_timeout_s: 0.1
+  policy_timeout_s: 0.1
+  policy_startup_timeout_s: 0.5
+  require_tick_progress: true
+  max_joint_velocity: 35.0
+  max_base_angular_velocity: 20.0
+  max_temperature: 80.0
+  max_target_velocity: 8.0
+  damping_kd: 3.0
+FSM:
+  _:
+    Passive:
+      id: 1
+    FixStand:
+      id: 2
+      type: DdcNominalReady
+    Wbc_Tracking:
+      id: 3
+      type: WbcTracking
+    HolosomaLoco:
+      id: 4
+      # Same zero-speed-only Holosoma implementation as FixStand.
+      type: DdcNominalReady
+  Passive:
+    transitions:
+      FixStand: LT + up
+    kd:
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+  FixStand:
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + A
+    kp:
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 200
+    - 200
+    - 200
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    kd:
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 5
+    - 5
+    - 5
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    ts:
+    - 0
+    - 2
+    qs:
+    - []
+    - - -0.312
+      - 0.0
+      - 0.0
+      - 0.669
+      - -0.363
+      - 0.0
+      - -0.312
+      - 0.0
+      - 0.0
+      - 0.669
+      - -0.363
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.2
+      - 0.2
+      - 0.0
+      - 0.6
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.2
+      - -0.2
+      - 0.0
+      - 0.6
+      - 0.0
+      - 0.0
+      - 0.0
+    policy_dir: config/policy/ddc_latest_cpp
+    standing_policy_dir: config/policy/holosoma_g1_ppo
+    clips_dir: config/policy/ddc_latest_cpp/motions
+    clips_manifest: manifest.yaml
+  HolosomaLoco:
+    policy_dir: config/policy/holosoma_g1_ppo
+    standing_policy_dir: config/policy/holosoma_g1_ppo
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + A
+  Wbc_Tracking:
+    auto_play_on_entry: true
+    transitions:
+      Passive: LT + B.on_pressed
+      HolosomaLoco: RT + left
+    clip_next: ''
+    clip_prev: ''
+    clip_play: A.on_pressed
+    clip_stop: X.on_pressed
+    deadman: ''
+    entry_blend_s: 0.5
+    clip_getup: ''
+    clip_liedown: ''
+    pose_clips: {}
+    time_start: 0.0
+    # The finite DDC actor owns nominal entry, tracking, landing and its
+    # trained three-second return tail.  After that tail, hand off smoothly to
+    # the existing C++ zero-speed stand actor.  It uses the exact same q0 and
+    # gains, but keeps base/IMU feedback active indefinitely instead of
+    # repeatedly evaluating a frozen finite-horizon DDC endpoint.
+    end_state: HolosomaLoco
+    terminal_hold_s: 0.5
+    terminal_timeout_s: 3.0
+    initial_pose_tolerance: 0.35
+    max_reference_tilt_error: 0.9
+    policy_dir: config/policy/ddc_latest_cpp
+    clips_dir: config/policy/ddc_latest_cpp/motions
+    clips_manifest: manifest.yaml
+    policy_backend: ddc
+    pd_torque_clipping:
+      enabled: true
+      fraction: 0.98
+      joint_max_torque:
+      - 83.3
+      - 131.0
+      - 83.3
+      - 131.0
+      - 50.0
+      - 50.0
+      - 83.3
+      - 131.0
+      - 83.3
+      - 131.0
+      - 50.0
+      - 50.0
+      - 83.3
+      - 50.0
+      - 50.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0
+    nominal_lifecycle: true
+    nominal_stable_s: 0.5

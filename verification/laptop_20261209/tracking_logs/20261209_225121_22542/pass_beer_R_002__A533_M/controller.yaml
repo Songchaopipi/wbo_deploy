@@ -1,0 +1,209 @@
+policy_dir: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+clips_dir: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225121_22542/pass_beer_R_002__A533_M/motions
+clips_manifest: manifest.yaml
+safety:
+  require_held_deadman: false
+  state_timeout_s: 0.1
+  policy_timeout_s: 0.1
+  policy_startup_timeout_s: 0.5
+  require_tick_progress: true
+  max_joint_velocity: 35.0
+  max_base_angular_velocity: 20.0
+  max_temperature: 80.0
+  max_target_velocity: 8.0
+  damping_kd: 3.0
+FSM:
+  _:
+    Passive:
+      id: 1
+    FixStand:
+      id: 2
+    Wbc_Tracking:
+      id: 3
+      type: WbcTracking
+  Passive:
+    transitions:
+      FixStand: LT + up
+    kd:
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+  FixStand:
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + A
+    kp:
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 200
+    - 200
+    - 200
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    kd:
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 5
+    - 5
+    - 5
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    ts:
+    - 0.0
+    - 0.02
+    qs:
+    - []
+    - - 0.014084696769714355
+      - 0.1670372188091278
+      - 0.12849780917167664
+      - 0.19285815954208374
+      - -0.10612954199314117
+      - -0.20050445199012756
+      - 0.08587806671857834
+      - -0.23959825932979584
+      - -0.28741464018821716
+      - 0.18865297734737396
+      - -0.18607299029827118
+      - 0.20881205797195435
+      - -0.04371146112680435
+      - -0.01225471030920744
+      - 0.18146513402462006
+      - -0.011034833267331123
+      - 0.35157492756843567
+      - -0.617275059223175
+      - 0.9461206197738647
+      - 0.4083508551120758
+      - 0.007499646861106157
+      - 0.12457923591136932
+      - -0.016598092392086983
+      - -0.28958818316459656
+      - 0.33719372749328613
+      - 1.156794786453247
+      - -0.4774021804332733
+      - -0.13184186816215515
+      - -0.008351730182766914
+  Wbc_Tracking:
+    auto_play_on_entry: true
+    transitions:
+      Passive: LT + B.on_pressed
+    clip_next: RT + right.on_pressed
+    clip_prev: RT + left.on_pressed
+    clip_play: A.on_pressed
+    clip_stop: X.on_pressed
+    deadman: ''
+    clip_getup: ''
+    clip_liedown: ''
+    pose_clips: {}
+    time_start: 0.0
+    end_state: Passive
+    terminal_hold_s: 0.5
+    terminal_timeout_s: 3.0
+    initial_pose_tolerance: 0.6
+    max_reference_tilt_error: 0.9
+    policy_dir: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+    clips_dir: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225121_22542/pass_beer_R_002__A533_M/motions
+    clips_manifest: manifest.yaml
+    policy_backend: supermimic_tracking
+    pd_torque_clipping:
+      enabled: true
+      fraction: 1.0
+      joint_max_torque:
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 50.0
+      - 50.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0

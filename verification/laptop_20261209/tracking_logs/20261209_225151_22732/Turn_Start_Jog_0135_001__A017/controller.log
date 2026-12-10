@@ -1,0 +1,126 @@
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-09 22:51:52] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:51:52] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+1796827912.267409 [190] wbc_g1_ctr: selected interface "lo" is not multicast-capable: disabling multicast
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=93, actions=29, dt=0.02, enable=latched, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+[2026-12-09 22:51:52] [info] Waiting for connection to robot...
+[2026-12-09 22:51:52] [info] Connected to robot.
+[2026-12-09 22:51:52] [info] Initializing State_Passive ...
+[2026-12-09 22:51:52] [info] Initializing State_FixStand ...
+[2026-12-09 22:51:52] [info] Initializing State_Wbc_Tracking ...
+[2026-12-09 22:51:52] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:51:52] [info] C++ FSM policy backend: supermimic_tracking, obs=93 history=1 goal=640
+[2026-12-09 22:51:52] [info] Motion clip [1/1] Turn_Start_Jog_0135_001__A017 (96.20s)
+[2026-12-09 22:51:53] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:51:53] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:51:53] [info] FSM: Start Passive
+[2026-12-09 22:51:53] [info] supermimic_tracking simulation: one-shot Passive -> FixStand -> Wbc_Tracking auto-entry
+Standing start: [L2 + D-pad Up] FixStand, then [R2 + A] Tracking. R1 is not required.
+Single standing reference starts on WBC entry; no extra A press.
+Latched tracking enable. Press [L2 + B] for Passive.
+[2026-12-09 22:51:53] [info] FSM: FixStand
+[2026-12-09 22:51:53] [info] Motion clip [1/1] Turn_Start_Jog_0135_001__A017 (96.20s)
+[2026-12-09 22:51:53] [info] WBC single-reference auto-play armed: Turn_Start_Jog_0135_001__A017 (no extra A press)
+[2026-12-09 22:51:53] [info] FSM: Wbc_Tracking
+[2026-12-09 22:51:53] [info] Playing motion clip: Turn_Start_Jog_0135_001__A017 (auto-play)
+[2026-12-09 22:51:54] [info] History/goal C++ frame=49 hold=false dq_max=3.33570
+[2026-12-09 22:51:55] [info] History/goal C++ frame=99 hold=false dq_max=9.50735
+[2026-12-09 22:51:56] [info] History/goal C++ frame=149 hold=false dq_max=5.63100
+[2026-12-09 22:51:57] [info] History/goal C++ frame=199 hold=false dq_max=8.55836
+[2026-12-09 22:51:58] [info] History/goal C++ frame=249 hold=false dq_max=3.87317
+[2026-12-09 22:51:59] [info] History/goal C++ frame=299 hold=false dq_max=1.29415
+[2026-12-09 22:52:00] [info] History/goal C++ frame=349 hold=false dq_max=0.28931
+[2026-12-09 22:52:01] [info] History/goal C++ frame=399 hold=false dq_max=0.30203
+[2026-12-09 22:52:02] [info] History/goal C++ frame=449 hold=false dq_max=6.81747
+[2026-12-09 22:52:03] [info] History/goal C++ frame=499 hold=false dq_max=5.61898
+[2026-12-09 22:52:04] [info] History/goal C++ frame=549 hold=false dq_max=3.16542
+[2026-12-09 22:52:05] [info] History/goal C++ frame=599 hold=false dq_max=3.99226
+[2026-12-09 22:52:06] [info] History/goal C++ frame=649 hold=false dq_max=8.60923
+[2026-12-09 22:52:07] [info] History/goal C++ frame=699 hold=false dq_max=2.63106
+[2026-12-09 22:52:08] [info] History/goal C++ frame=749 hold=false dq_max=0.40015
+[2026-12-09 22:52:09] [info] History/goal C++ frame=799 hold=false dq_max=0.62565
+[2026-12-09 22:52:10] [info] History/goal C++ frame=849 hold=false dq_max=0.46061
+[2026-12-09 22:52:11] [info] History/goal C++ frame=899 hold=false dq_max=0.15678
+[2026-12-09 22:52:12] [info] History/goal C++ frame=949 hold=false dq_max=0.04606
+[2026-12-09 22:52:13] [info] History/goal C++ frame=999 hold=false dq_max=0.02482
+[2026-12-09 22:52:14] [info] History/goal C++ frame=1049 hold=false dq_max=0.05057
+[2026-12-09 22:52:15] [info] History/goal C++ frame=1099 hold=false dq_max=0.06813
+[2026-12-09 22:52:16] [info] History/goal C++ frame=1149 hold=false dq_max=0.12863
+[2026-12-09 22:52:17] [info] History/goal C++ frame=1199 hold=false dq_max=0.03756
+[2026-12-09 22:52:18] [info] History/goal C++ frame=1249 hold=false dq_max=0.09893
+[2026-12-09 22:52:19] [info] History/goal C++ frame=1299 hold=false dq_max=0.27409
+[2026-12-09 22:52:20] [info] History/goal C++ frame=1349 hold=false dq_max=3.71494
+[2026-12-09 22:52:21] [info] History/goal C++ frame=1399 hold=false dq_max=6.39483
+[2026-12-09 22:52:22] [info] History/goal C++ frame=1449 hold=false dq_max=7.09718
+[2026-12-09 22:52:23] [info] History/goal C++ frame=1499 hold=false dq_max=3.93065
+[2026-12-09 22:52:24] [info] History/goal C++ frame=1549 hold=false dq_max=5.72887
+[2026-12-09 22:52:25] [info] History/goal C++ frame=1599 hold=false dq_max=1.26418
+[2026-12-09 22:52:26] [info] History/goal C++ frame=1649 hold=false dq_max=0.40665
+[2026-12-09 22:52:27] [info] History/goal C++ frame=1699 hold=false dq_max=0.41873
+[2026-12-09 22:52:28] [info] History/goal C++ frame=1749 hold=false dq_max=3.06876
+[2026-12-09 22:52:29] [info] History/goal C++ frame=1799 hold=false dq_max=7.56417
+[2026-12-09 22:52:30] [info] History/goal C++ frame=1849 hold=false dq_max=6.50932
+[2026-12-09 22:52:31] [info] History/goal C++ frame=1899 hold=false dq_max=7.08858
+[2026-12-09 22:52:32] [info] History/goal C++ frame=1949 hold=false dq_max=7.27895
+[2026-12-09 22:52:33] [info] History/goal C++ frame=1999 hold=false dq_max=2.24223
+[2026-12-09 22:52:34] [info] History/goal C++ frame=2049 hold=false dq_max=0.17644
+[2026-12-09 22:52:35] [info] History/goal C++ frame=2099 hold=false dq_max=0.44600
+[2026-12-09 22:52:36] [info] History/goal C++ frame=2149 hold=false dq_max=1.54149
+[2026-12-09 22:52:37] [info] History/goal C++ frame=2199 hold=false dq_max=4.40656
+[2026-12-09 22:52:38] [info] History/goal C++ frame=2249 hold=false dq_max=3.28973
+[2026-12-09 22:52:39] [info] History/goal C++ frame=2299 hold=false dq_max=5.54886
+[2026-12-09 22:52:40] [info] History/goal C++ frame=2349 hold=false dq_max=7.80879
+[2026-12-09 22:52:41] [info] History/goal C++ frame=2399 hold=false dq_max=1.92112
+[2026-12-09 22:52:42] [info] History/goal C++ frame=2449 hold=false dq_max=1.85799
+[2026-12-09 22:52:43] [info] History/goal C++ frame=2499 hold=false dq_max=1.75852
+[2026-12-09 22:52:44] [info] History/goal C++ frame=2549 hold=false dq_max=3.90785
+[2026-12-09 22:52:45] [info] History/goal C++ frame=2599 hold=false dq_max=5.35152
+[2026-12-09 22:52:46] [info] History/goal C++ frame=2649 hold=false dq_max=8.41592
+[2026-12-09 22:52:47] [info] History/goal C++ frame=2699 hold=false dq_max=5.80882
+[2026-12-09 22:52:48] [info] History/goal C++ frame=2749 hold=false dq_max=8.24101
+[2026-12-09 22:52:49] [info] History/goal C++ frame=2799 hold=false dq_max=0.55924
+[2026-12-09 22:52:50] [info] History/goal C++ frame=2849 hold=false dq_max=0.37844
+[2026-12-09 22:52:51] [info] History/goal C++ frame=2899 hold=false dq_max=4.07633
+[2026-12-09 22:52:52] [info] History/goal C++ frame=2949 hold=false dq_max=6.48372
+[2026-12-09 22:52:53] [info] History/goal C++ frame=2999 hold=false dq_max=4.45665
+[2026-12-09 22:52:54] [info] History/goal C++ frame=3049 hold=false dq_max=3.97049
+[2026-12-09 22:52:55] [info] History/goal C++ frame=3099 hold=false dq_max=7.11593
+[2026-12-09 22:52:56] [info] History/goal C++ frame=3149 hold=false dq_max=1.58778
+[2026-12-09 22:52:57] [info] History/goal C++ frame=3199 hold=false dq_max=0.74923
+[2026-12-09 22:52:58] [info] History/goal C++ frame=3248 hold=false dq_max=0.47103
+[2026-12-09 22:52:59] [info] History/goal C++ frame=3298 hold=false dq_max=4.29471
+[2026-12-09 22:53:00] [info] History/goal C++ frame=3348 hold=false dq_max=8.26554
+[2026-12-09 22:53:01] [info] History/goal C++ frame=3398 hold=false dq_max=3.46700
+[2026-12-09 22:53:02] [info] History/goal C++ frame=3448 hold=false dq_max=4.92844
+[2026-12-09 22:53:03] [info] History/goal C++ frame=3498 hold=false dq_max=6.55643
+[2026-12-09 22:53:04] [info] History/goal C++ frame=3548 hold=false dq_max=3.07274
+[2026-12-09 22:53:05] [info] History/goal C++ frame=3598 hold=false dq_max=0.56542
+[2026-12-09 22:53:06] [info] History/goal C++ frame=3648 hold=false dq_max=0.40700
+[2026-12-09 22:53:07] [info] History/goal C++ frame=3698 hold=false dq_max=3.36446
+[2026-12-09 22:53:08] [info] History/goal C++ frame=3748 hold=false dq_max=8.32469
+[2026-12-09 22:53:09] [info] History/goal C++ frame=3798 hold=false dq_max=3.44192
+[2026-12-09 22:53:10] [info] History/goal C++ frame=3848 hold=false dq_max=4.24796
+[2026-12-09 22:53:11] [info] History/goal C++ frame=3898 hold=false dq_max=6.60865
+[2026-12-09 22:53:12] [info] History/goal C++ frame=3948 hold=false dq_max=2.79223
+[2026-12-09 22:53:13] [info] History/goal C++ frame=3998 hold=false dq_max=0.40655
+[2026-12-09 22:53:14] [info] History/goal C++ frame=4048 hold=false dq_max=0.92176
+[2026-12-09 22:53:15] [info] History/goal C++ frame=4099 hold=false dq_max=3.66457
+[2026-12-09 22:53:16] [info] History/goal C++ frame=4149 hold=false dq_max=8.08336
+[2026-12-09 22:53:17] [info] History/goal C++ frame=4199 hold=false dq_max=6.10968
+[2026-12-09 22:53:18] [info] History/goal C++ frame=4249 hold=false dq_max=4.21931
+[2026-12-09 22:53:19] [info] History/goal C++ frame=4299 hold=false dq_max=3.83486
+[2026-12-09 22:53:20] [info] History/goal C++ frame=4349 hold=false dq_max=3.43131
+[2026-12-09 22:53:21] [info] History/goal C++ frame=4399 hold=false dq_max=0.50215
+[2026-12-09 22:53:22] [info] History/goal C++ frame=4449 hold=false dq_max=1.52244
+[2026-12-09 22:53:23] [info] History/goal C++ frame=4499 hold=false dq_max=5.79825
+[2026-12-09 22:53:24] [info] History/goal C++ frame=4549 hold=false dq_max=3.56239
+[2026-12-09 22:53:25] [info] History/goal C++ frame=4599 hold=false dq_max=8.03510
+[2026-12-09 22:53:26] [info] History/goal C++ frame=4649 hold=false dq_max=6.83808
+[2026-12-09 22:53:27] [info] History/goal C++ frame=4699 hold=false dq_max=4.87337
+[2026-12-09 22:53:28] [info] History/goal C++ frame=4749 hold=false dq_max=1.57562
+[2026-12-09 22:53:29] [info] History/goal C++ frame=4799 hold=false dq_max=2.13346
+[2026-12-09 22:53:29] [info] Clip completed: bounded terminal hold, then guarded Passive
+[2026-12-09 22:53:29] [info] FSM: Passive

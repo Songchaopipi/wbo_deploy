@@ -1,0 +1,11 @@
+index	clip	last_frame	time_from_completion_to_stand_ms	shoulder_yaw_at_completion_rad	time_to_settled_s	bilateral_stable_final_3s	arm_torso_samples_before_handoff	arm_torso_samples_after_handoff	full_lifecycle	failure	evidence
+1	sample_left_mirror_7232_mj	948	40.0	0.9716	1.458	1	0	0	1		single_support/logs/ddc_cpp_sim2sim/20261210_130549_025734223_sample_left_mirror_7232_mj
+2	sample_left_4994_mj	948	59.8	0.9749	1.48	1	1	0	0	arm/torso contact (peak count 1)	single_support/logs/ddc_cpp_sim2sim/20261210_130622_270220412_sample_left_4994_mj
+3	sample_left_mirror_9126_mj	948	60.5	0.9592	1.913	1	0	0	0	raised swing foot loaded or missing sustained raised-foot evidence	single_support/logs/ddc_cpp_sim2sim/20261210_130655_542885686_sample_left_mirror_9126_mj
+4	sample_left_8770_mj	948	60.2	0.9702	1.476	1	121	0	0	arm/torso contact (peak count 1)	single_support/logs/ddc_cpp_sim2sim/20261210_130728_728375233_sample_left_8770_mj
+5	sample_left_mirror_7443_mj	948	57.9	0.9686	1.49	1	1	0	0	arm/torso contact (peak count 1)	single_support/logs/ddc_cpp_sim2sim/20261210_130801_939813793_sample_left_mirror_7443_mj
+6	sample_right_4442_mj	948	40.0	0.9598	1.876	1	0	0	1		single_support/logs/ddc_cpp_sim2sim/20261210_130549_025491183_sample_right_4442_mj
+7	sample_right_mirror_1104_mj	948	60.5	0.964	2.069	1	1	0	0	arm/torso contact (peak count 1)	single_support/logs/ddc_cpp_sim2sim/20261210_130622_270659871_sample_right_mirror_1104_mj
+8	sample_right_mirror_2090_mj	948	41.4	0.9545	1.816	1	1	0	0	arm/torso contact (peak count 1)	single_support/logs/ddc_cpp_sim2sim/20261210_130655_596806695_sample_right_mirror_2090_mj
+9	sample_right_483_mj	948	60.0	0.9919	1.49	1	7	0	0	arm/torso contact (peak count 1)	single_support/logs/ddc_cpp_sim2sim/20261210_130728_860896194_sample_right_483_mj
+10	sample_right_3377_mj	948	60.1	0.9755	1.949	1	1	0	0	arm/torso contact (peak count 1)	single_support/logs/ddc_cpp_sim2sim/20261210_130854_019218881_sample_right_3377_mj

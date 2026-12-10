@@ -1,0 +1,5 @@
+MuJoCo version 3.3.6
+[unitree_mujoco] headless real-time mode enabled; no GLFW window created
+Mujoco data is prepared
+1796827912.324183 [190] unitree_mu: selected interface "lo" is not multicast-capable: disabling multicast
+[unitree_mujoco] headless auto start after 0.715724s with LowCmd ready

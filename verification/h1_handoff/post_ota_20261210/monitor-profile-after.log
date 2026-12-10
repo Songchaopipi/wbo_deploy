@@ -1,0 +1,3 @@
+cached endpoint counts 103 131 21
+check ms median/max 0.19574099951569224 2.426697999908356 heartbeat gap median/max 25.491777000752336 28.462903999752598 CRC 0
+No real LowCmd writer created; local sink only

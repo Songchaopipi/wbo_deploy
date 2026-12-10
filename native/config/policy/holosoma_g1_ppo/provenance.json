@@ -1,0 +1,187 @@
+{
+  "repository": "https://github.com/amazon-far/holosoma",
+  "commit": "0148b01f9d4866e6a601ca00394972a3013f20eb",
+  "algorithm": "PPO",
+  "license": "Apache-2.0",
+  "iteration_disclosed": false,
+  "hardware_validated_here": false,
+  "downloads": {
+    "policy.onnx": {
+      "source_path": "src/holosoma_inference/holosoma_inference/models/loco/g1_29dof/ppo_g1_29dof.onnx",
+      "url": "https://raw.githubusercontent.com/amazon-far/holosoma/0148b01f9d4866e6a601ca00394972a3013f20eb/src/holosoma_inference/holosoma_inference/models/loco/g1_29dof/ppo_g1_29dof.onnx",
+      "sha256": "c9d310f479c2da1e86f468de24f64e102a2a275c14eed0fa341473612d942294",
+      "bytes": 882235
+    },
+    "upstream/g1-29dof-loco.yaml": {
+      "source_path": "src/holosoma_inference/holosoma_cpp/config/inference/g1-29dof-loco.yaml",
+      "url": "https://raw.githubusercontent.com/amazon-far/holosoma/0148b01f9d4866e6a601ca00394972a3013f20eb/src/holosoma_inference/holosoma_cpp/config/inference/g1-29dof-loco.yaml",
+      "sha256": "c9526b8a6cfc4ae86da547fb83a98f188d5e948a5bd02c1e147387ae2c8acb76",
+      "bytes": 12351
+    },
+    "LICENSE": {
+      "source_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/amazon-far/holosoma/0148b01f9d4866e6a601ca00394972a3013f20eb/LICENSE",
+      "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+      "bytes": 10142
+    },
+    "upstream/policy.cpp": {
+      "source_path": "src/holosoma_inference/holosoma_cpp/src/policy.cpp",
+      "url": "https://raw.githubusercontent.com/amazon-far/holosoma/0148b01f9d4866e6a601ca00394972a3013f20eb/src/holosoma_inference/holosoma_cpp/src/policy.cpp",
+      "sha256": "f1fea729475a45a71f08ea6c466efd21d103fc4d56f8d2e73b72eb2a99014106",
+      "bytes": 17263
+    },
+    "upstream/observation.cpp": {
+      "source_path": "src/holosoma_inference/holosoma_cpp/src/observation.cpp",
+      "url": "https://raw.githubusercontent.com/amazon-far/holosoma/0148b01f9d4866e6a601ca00394972a3013f20eb/src/holosoma_inference/holosoma_cpp/src/observation.cpp",
+      "sha256": "fcf3477f64a0c180201d7deb393d26c87217444041b354b65269e3d81d50e091",
+      "bytes": 3614
+    },
+    "upstream/locomotion_policy.cpp": {
+      "source_path": "src/holosoma_inference/holosoma_cpp/src/locomotion_policy.cpp",
+      "url": "https://raw.githubusercontent.com/amazon-far/holosoma/0148b01f9d4866e6a601ca00394972a3013f20eb/src/holosoma_inference/holosoma_cpp/src/locomotion_policy.cpp",
+      "sha256": "4c3e373dd853450a0ff82e0304f59d5abbed29b7457a3f01b7494bd4fd656af9",
+      "bytes": 4044
+    }
+  },
+  "model_io": {
+    "input": {
+      "name": "actor_obs",
+      "dtype": "float32",
+      "shape": [
+        1,
+        100
+      ]
+    },
+    "output": {
+      "name": "action",
+      "dtype": "float32",
+      "shape": [
+        1,
+        29
+      ]
+    }
+  },
+  "observation_order": "alphabetically sorted term names, not YAML list order",
+  "observation_history_length": 1,
+  "observation_terms": [
+    {
+      "name": "actions",
+      "offset": 0,
+      "dim": 29,
+      "scale": 1.0
+    },
+    {
+      "name": "base_ang_vel",
+      "offset": 29,
+      "dim": 3,
+      "scale": 0.25
+    },
+    {
+      "name": "command_ang_vel",
+      "offset": 32,
+      "dim": 1,
+      "scale": 1.0
+    },
+    {
+      "name": "command_lin_vel",
+      "offset": 33,
+      "dim": 2,
+      "scale": 1.0
+    },
+    {
+      "name": "cos_phase",
+      "offset": 35,
+      "dim": 2,
+      "scale": 1.0
+    },
+    {
+      "name": "dof_pos",
+      "offset": 37,
+      "dim": 29,
+      "scale": 1.0
+    },
+    {
+      "name": "dof_vel",
+      "offset": 66,
+      "dim": 29,
+      "scale": 0.05
+    },
+    {
+      "name": "projected_gravity",
+      "offset": 95,
+      "dim": 3,
+      "scale": 1.0
+    },
+    {
+      "name": "sin_phase",
+      "offset": 98,
+      "dim": 2,
+      "scale": 1.0
+    }
+  ],
+  "source_evidence": {
+    "alphabetical_observations": {
+      "file": "upstream/observation.cpp",
+      "lines": [
+        11
+      ]
+    },
+    "action_clip": {
+      "file": "upstream/policy.cpp",
+      "lines": [
+        224
+      ]
+    },
+    "scalar_scale": {
+      "file": "upstream/policy.cpp",
+      "lines": [
+        247
+      ]
+    },
+    "scale_application": {
+      "file": "upstream/policy.cpp",
+      "lines": [
+        250
+      ]
+    },
+    "nominal_offset": {
+      "file": "upstream/policy.cpp",
+      "lines": [
+        332
+      ]
+    },
+    "previous_action": {
+      "file": "upstream/locomotion_policy.cpp",
+      "lines": [
+        24
+      ]
+    },
+    "previous_action_is_clipped": {
+      "file": "upstream/policy.cpp",
+      "lines": [
+        245
+      ]
+    },
+    "phase_initialization": {
+      "file": "upstream/policy.cpp",
+      "lines": [
+        179,
+        409
+      ]
+    }
+  },
+  "source_config_model_path": "../../../holosoma_inference/models/loco/g1_29dof/fastsac_g1_29dof.onnx",
+  "model_selection_note": "Source config references FastSAC; this bundle selects PPO with the same observation/action contract.",
+  "action_contract": {
+    "formula": "q_target = nominal + 0.25 * clip(raw_action, -100, 100)",
+    "scalar_scale": 0.25,
+    "per_joint_action_scales_used": false,
+    "previous_action_observation": "clipped, unscaled action",
+    "gain_source": "ONNX metadata kp/kd",
+    "phase_initial_radians": [
+      0.0,
+      3.141592653589793
+    ]
+  },
+  "validation_scope": "Artifact hashes, ONNX checker, metadata, and pinned source contract only; no DDS, robot, or simulation."
+}

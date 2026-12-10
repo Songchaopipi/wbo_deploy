@@ -1,0 +1,113 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: program_options 
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/songchao/laptop_upload/g1_deployment/native/build
+[  4%] Building CXX object CMakeFiles/cnpy_lib.dir/thirdparty/cnpy/cnpy.cpp.o
+[  8%] Linking CXX static library libcnpy_lib.a
+[  8%] Built target cnpy_lib
+[ 13%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/MotionClipLibrary.cpp.o
+[ 21%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/State_WbcTracking.cpp.o
+[ 21%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/State_DdcNominalReady.cpp.o
+[ 26%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/WbcMotionLoader.cpp.o
+[ 30%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/wbc_mdp_registrations.cpp.o
+[ 34%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/motion_npz.cpp.o
+[ 39%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/motion_reference_obs.cpp.o
+[ 43%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/wbc_tracking_params.cpp.o
+[ 47%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/pd_torque_clip.cpp.o
+[ 52%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/wbo_observation_model.cpp.o
+[ 56%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/wbo_observation_runtime.cpp.o
+[ 60%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/deploy_safety.cpp.o
+[ 65%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/deploy_preflight.cpp.o
+[ 69%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/bundle_integrity.cpp.o
+[ 73%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/supermimic_policy.cpp.o
+[ 78%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/ddc_observation.cpp.o
+[ 82%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/holosoma_policy.cpp.o
+[ 86%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/State_HolosomaLoco.cpp.o
+[ 91%] Linking CXX static library libwbc_g1_deploy_lib.a
+[ 91%] Built target wbc_g1_deploy_lib
+[ 95%] Building CXX object apps/CMakeFiles/wbc_g1_ctrl.dir/wbc_g1_ctrl/main.cpp.o
+[100%] Linking CXX executable ../wbc_g1_ctrl
+[100%] Built target wbc_g1_ctrl
+Consolidate compiler generated dependencies of target cnpy_lib
+[  8%] Built target cnpy_lib
+Consolidate compiler generated dependencies of target wbc_g1_deploy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+[ 95%] Building CXX object apps/CMakeFiles/g1_motor_temperatures.dir/g1_motor_temperatures.cpp.o
+[100%] Linking CXX executable ../g1_motor_temperatures
+[100%] Built target g1_motor_temperatures
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+[ 95%] Building CXX object CMakeFiles/supermimic_tracking_parity.dir/tests/supermimic_tracking_parity.cpp.o
+[100%] Linking CXX executable supermimic_tracking_parity
+[100%] Built target supermimic_tracking_parity
+[  8%] Built target cnpy_lib
+[ 87%] Built target wbc_g1_deploy_lib
+[ 91%] Building CXX object CMakeFiles/deploy_safety_test.dir/tests/deploy_safety_test.cpp.o
+[ 95%] Building CXX object CMakeFiles/deploy_safety_test.dir/src/deploy_safety.cpp.o
+[100%] Linking CXX executable deploy_safety_test
+[100%] Built target deploy_safety_test
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+[ 95%] Building CXX object CMakeFiles/nominal_stand_handoff_test.dir/tests/nominal_stand_handoff_test.cpp.o
+[100%] Linking CXX executable nominal_stand_handoff_test
+[100%] Built target nominal_stand_handoff_test
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+[ 95%] Building CXX object CMakeFiles/simulation_start_sequence_test.dir/tests/simulation_start_sequence_test.cpp.o
+[100%] Linking CXX executable simulation_start_sequence_test
+[100%] Built target simulation_start_sequence_test
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+[ 95%] Building CXX object CMakeFiles/lowstate_integrity_test.dir/tests/lowstate_integrity_test.cpp.o
+[100%] Linking CXX executable lowstate_integrity_test
+[100%] Built target lowstate_integrity_test
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+[ 95%] Building CXX object CMakeFiles/holosoma_policy_test.dir/tests/holosoma_policy_test.cpp.o
+[100%] Linking CXX executable holosoma_policy_test
+[100%] Built target holosoma_policy_test
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Looking for C++ include pthread.h
+-- Looking for C++ include pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: program_options 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/songchao/laptop_upload/g1_deployment/native/build-plant
+[ 12%] Building CXX object CMakeFiles/unitree_mujoco_wbc.dir/src/lodepng/lodepng.cpp.o
+[ 37%] Building CXX object CMakeFiles/unitree_mujoco_wbc.dir/src/main.cc.o
+[ 37%] Building CXX object CMakeFiles/unitree_mujoco_wbc.dir/src/joystick/joystick.cc.o
+[ 50%] Building CXX object CMakeFiles/unitree_mujoco_wbc.dir/mujoco/simulate/glfw_adapter.cc.o
+[ 62%] Building CXX object CMakeFiles/unitree_mujoco_wbc.dir/mujoco/simulate/glfw_dispatch.cc.o
+[ 75%] Building CXX object CMakeFiles/unitree_mujoco_wbc.dir/mujoco/simulate/platform_ui_adapter.cc.o
+[ 87%] Building CXX object CMakeFiles/unitree_mujoco_wbc.dir/mujoco/simulate/simulate.cc.o
+[100%] Linking CXX executable unitree_mujoco_wbc
+[100%] Built target unitree_mujoco_wbc
+Runtime dependencies OK 3.10.0 1.24.4

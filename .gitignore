@@ -1,0 +1,15 @@
+/.venv/
+/.deps/
+__pycache__/
+*.pyc
+/native/build/*
+!/native/build/wbc_g1_ctrl_playlist_tilt
+/native/build-plant/
+/native/sdk-build/
+/native/sdk-local/
+logs/
+log/
+/verification/laptop_20261209/cyclonedds-src/
+.env
+.env.*
+/verification/laptop_20261209/cyclonedds-build/

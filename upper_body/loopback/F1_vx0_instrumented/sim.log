@@ -1,0 +1,23 @@
+/home/songchao/anaconda3/envs/wbo_env/lib/python3.11/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+1796819100.738335 [174]     python: selected interface "lo" is not multicast-capable: disabling multicast
+pygame 2.6.1 (SDL 2.28.4, Python 3.11.15)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+[sim] scene=/home/songchao/tase_WBO_RL_quiet_arms/g1_deployment/walking/vendor/unitree_mujoco/unitree_robots/g1/scene_29dof.xml nu=29 dt=0.005 domain=174 iface=lo init=knees_bent band_file=/home/songchao/tase_WBO_RL_quiet_arms/g1_deployment/upper_body/loopback/F1_vx0_instrumented/band band_length=1.0 mode_machine=5 lock_waist=False locked motors=[] motor_temp=0 mass=35.112
+[sim] physics frozen until first rt/lowcmd arrives ...
+[sim] first LowCmd received, starting physics
+[sim] t=   0.00s elastic band ON
+[sim] buttons -> ['L2', 'up']
+[sim] buttons -> -
+[sim] t=   5.00s rtf=0.99 pelvis_z=0.674 tilt=  4.9deg band=1 lowcmd_rx=2535
+[sim] buttons -> ['R1', 'A']
+[sim] buttons -> -
+[sim] t=  10.00s rtf=0.99 pelvis_z=0.788 tilt=  2.6deg band=1 lowcmd_rx=5065
+[sim] t=  10.90s elastic band OFF
+[sim] t=  15.00s rtf=0.99 pelvis_z=0.783 tilt=  0.2deg band=0 lowcmd_rx=7599
+[sim] t=  20.00s rtf=0.99 pelvis_z=0.782 tilt=  1.0deg band=0 lowcmd_rx=10132
+[sim] t=  25.00s rtf=0.99 pelvis_z=0.781 tilt=  1.4deg band=0 lowcmd_rx=12669
+[sim] t=  30.00s rtf=0.99 pelvis_z=0.783 tilt=  1.6deg band=0 lowcmd_rx=15204
+[sim] t=  35.00s rtf=0.99 pelvis_z=0.782 tilt=  0.7deg band=0 lowcmd_rx=17738
+[sim] t=  40.00s rtf=0.99 pelvis_z=0.781 tilt=  0.2deg band=0 lowcmd_rx=20270
+[sim] exit (signal)

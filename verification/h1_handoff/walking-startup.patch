@@ -1,0 +1,610 @@
+--- a/walking/g1_walking_runner.py
++++ b/walking/g1_walking_runner.py
+@@ -14,7 +14,7 @@
+   PASSIVE  kp=0, kd=3 on all 29 joints
+   --[L2+up]--> INTERP  cosine blend measured q -> bundle default_q over --interp-s, training PD gains
+   ----------> HOLD     training PD gains at default_q (the hoist carries the robot)
+-  --[R1+A]--> POLICY   only after HOLD >= --hold-min-s with tilt < --start-max-tilt-deg and max|dq| < --start-max-dq;
++  --[R2+A]--> POLICY   only after HOLD >= --hold-min-s with tilt < --start-max-tilt-deg and max|dq| < --start-max-dq;
+                        training PD gains; command from the sticks: left stick up/down = vx, left stick left/right = vy,
+                        right stick left/right = wz (all clipped to --max-* and rate limited); release = stand in place
+   POLICY --[L2+up]--> INTERP back to default_q (hoist must carry the robot)
+@@ -50,7 +50,7 @@
+ # INTERP/HOLD use the policy's own training PD gains: the SuperMimic stand gains (arm kd 10) made the light
+ # wrist and shoulder joints oscillate at ~19 rad/s in the 5 ms DDS simulator, and one gain set avoids a jump
+ # when the policy starts.
+-COMBOS = {"interp": gc.combo_mask("L2", "up"), "policy": gc.combo_mask("R1", "A"), "damp": gc.combo_mask("L2", "B")}
++COMBOS = {"interp": gc.combo_mask("L2", "up"), "policy": gc.combo_mask("R2", "A"), "damp": gc.combo_mask("L2", "B")}
+ GAIT = np.array([0.8, 0.75], np.float32)  # period s, torso height m: the value of every deployment check
+ 
+ 
+@@ -97,7 +97,7 @@
+ class Robot:
+     """DDS I/O: latest lowstate, debounced buttons and a 500 Hz rt/lowcmd thread."""
+ 
+-    def __init__(self, args, *, receive_only=False):
++    def __init__(self, args, *, receive_only=False, combos=None):
+         from unitree_sdk2py.core.channel import ChannelSubscriber
+         from unitree_sdk2py.idl.default import unitree_hg_msg_dds__LowCmd_
+         from unitree_sdk2py.idl.unitree_hg.msg.dds_ import LowCmd_, LowState_
+@@ -107,7 +107,9 @@
+         self.crc = CRC()
+         self.lock = threading.Lock()
+         self.msg, self.msg_t, self.n_msg = None, 0.0, 0
+-        self.combo = gc.ComboDebounce(COMBOS)
++        self.combo = gc.ComboDebounce(combos if combos is not None else dict(COMBOS, policy=gc.combo_mask("R1", "A")))
++        self.bad_crc = 0
++        self.ownership_error = None
+         self.events: list[str] = []
+         self.mm_latched = None
+         self.damp_reason = None
+@@ -134,10 +136,13 @@
+     def _on_state(self, msg):
+         t = time.monotonic()
+         if self.args.domain == 0 and msg.crc != self.crc.Crc(msg):
++            self.bad_crc += 1
+             return
+         keys = gc.remote_keys(msg.wireless_remote)
+-        fired = self.combo.update(keys, t)
+         with self.lock:
++            if self.args.domain == 0 and self.msg is not None and msg.tick == self.msg.tick:
++                return
++            fired = self.combo.update(keys, t)
+             self.msg, self.msg_t = msg, t
+             self.n_msg += 1
+             mm = int(msg.mode_machine)
+@@ -193,6 +198,12 @@
+             _, t = self.latest()
+             if active() and t and time.monotonic() - t > self.args.stale_ms / 1000:
+                 self.request_damp(f"lowstate stale for {1000 * (time.monotonic() - t):.0f} ms")
++            if hasattr(self, "owner_checked_at") and time.monotonic() - self.owner_checked_at > .2:
++                self.ownership_error = "DDS ownership monitor stale"
++                self.stop.set()
++                break
++            if self.stop.is_set():
++                break
+             self.send()
+             if self.write_fail >= 50:
+                 self.request_damp("50 consecutive failed rt/lowcmd writes")
+@@ -236,24 +247,6 @@
+         self.twist[:] = 0.0
+ 
+ 
+-def inspect_command_channel(domain):
+-    from cyclonedds.builtin import BuiltinDataReader, BuiltinTopicDcpsPublication
+-    from cyclonedds.core import InstanceState
+-    from cyclonedds.domain import DomainParticipant
+-
+-    participant = DomainParticipant(domain)
+-    reader = BuiltinDataReader(participant, BuiltinTopicDcpsPublication)
+-    time.sleep(3.0)
+-    endpoints = reader.read(4096)
+-    if len(endpoints) == 4096:
+-        raise SystemExit("DDS discovery snapshot truncated")
+-    topics = [e.topic_name for e in endpoints if e.sample_info.valid_data
+-              and e.sample_info.instance_state == InstanceState.Alive]
+-    if "rt/lowstate" not in topics:
+-        raise SystemExit("DDS discovery could not verify the LowState writer")
+-    return topics.count("rt/lowcmd")
+-
+-
+ def shadow_policy(robot, runtime, packet_type, stale_ms):
+     runtime.reset()
+     last_tick = None
+@@ -321,7 +314,7 @@
+     print("[gains] kp " + " ".join(f"{v:.1f}" for v in kp) + "\n[gains] kd " + " ".join(f"{v:.2f}" for v in kd), flush=True)
+ 
+     gc.init_dds(a.domain, a.iface)
+-    robot = Robot(a, receive_only=True)
++    robot = Robot(a, receive_only=True, combos=COMBOS)
+     t_wait = time.monotonic()
+     while robot.latest()[0] is None:
+         if time.monotonic() - t_wait > 3.0:
+@@ -332,20 +325,29 @@
+     if a.real_robot:
+         if int(msg.mode_machine) != gc.MODE_MACHINE_FULL:
+             raise SystemExit(f"mode_machine={int(msg.mode_machine)}: this runner needs the full 29-DoF G1 (5)")
+-        writers = inspect_command_channel(a.domain)
+-        code, name, raw = gc.check_motion_mode()
+-        print(f"[startup] motion service code={code} name={name!r}; discovered lowcmd writers={writers}", flush=True)
++        import handoff
++        if not a.read_only:
++            lock_fd = handoff.instance_lock()
++        probe = handoff.Discovery(a.domain)
++        time.sleep(3)
++        print(f"[probe] {probe.inspect()} CheckMode={gc.check_motion_mode()!r}", flush=True)
+         if a.read_only:
++            print(f"[probe] ServiceList={handoff.read_service_status()!r}", flush=True)
++            print(f"[probe] G1 loco FSM={handoff.read_firmware_fsm()!r}", flush=True)
+             shadow_policy(robot, runtime, SensorPacket, a.stale_ms)
++            print(f"[probe] {probe.inspect()} firmware_debug_ownership=unverified", flush=True)
+             return
+-        if code != 0 or not isinstance(raw, dict) or not isinstance(raw.get("name"), str):
+-            raise SystemExit("Control ownership query failed")
+-        if name or writers:
+-            raise SystemExit(f"Hardware actuation blocked: motion mode={name!r}, lowcmd writers={writers}")
+-        _, received = robot.latest()
+-        if robot.damp_reason or (time.monotonic() - received) * 1000 > a.stale_ms:
+-            raise SystemExit("LowState changed or went stale during startup checks")
+-    robot.open_publisher()
++        try:
++            writer = handoff.open_checked_writer(robot, a, probe, gc.check_motion_mode, input)
++        except RuntimeError as error:
++            raise SystemExit(f"[handoff blocked] {error}") from None
++        robot.pub = handoff.GuardedWriter(robot, probe, writer)
++        with robot.lock:
++            robot.events.clear()
++            robot.combo = gc.ComboDebounce(COMBOS)
++        threading.Thread(target=robot.pub.monitor, daemon=True).start()
++    else:
++        robot.open_publisher()
+ 
+     state = {"name": "PASSIVE", "t": time.monotonic()}
+     interp = {}
+@@ -372,6 +374,8 @@
+     nxt, overruns, last_print, t_start = time.perf_counter(), 0, 0.0, time.monotonic()
+     try:
+         while not state.get("exit"):
++            if robot.ownership_error:
++                raise RuntimeError(robot.ownership_error)
+             msg, _ = robot.latest()
+             st = gc.extract_state(msg)
+             now = time.monotonic()
+@@ -394,7 +398,7 @@
+                     if np.abs(st.dq).max() > a.start_max_dq:
+                         why.append(f"max|dq| {np.abs(st.dq).max():.2f}")
+                     if why:
+-                        print("[REFUSED] R1+A: " + "; ".join(why), flush=True)
++                        print("[REFUSED] R2+A: " + "; ".join(why), flush=True)
+                     else:
+                         runtime.reset()
+                         shaper.reset()
+@@ -467,12 +471,15 @@
+         robot.request_damp("exception")
+     finally:
+         robot.request_damp(robot.damp_reason or "exit")
+-        time.sleep(1.0)  # the command thread keeps sending damping commands
++        robot.stop.wait(1.0)  # allow fault damping only while ownership is retained
+         robot.stop.set()
++        cmd_thread.join(timeout=1.0)
+         out = a.log_dir / f"walking_{stamp}.npz"
+         np.savez_compressed(out, **{k: np.asarray(v) for k, v in log.items()},
+                             bundle=str(bundle), files=json.dumps(files), args=json.dumps(vars(a), default=str))
+-        print(f"[exit] damping sent; log {out}", flush=True)
++        print(f"[exit] log {out}; ownership_error={robot.ownership_error}", flush=True)
++        if robot.ownership_error:
++            raise SystemExit("Conflicting or unverified publisher: transmission stopped; keep hoist supporting G1")
+ 
+ 
+ if __name__ == "__main__":
+--- /dev/null
++++ b/walking/handoff.py
+@@ -0,0 +1,183 @@
++"""H1 real-hardware ownership checks. No mode switching RPCs."""
++import ctypes
++import fcntl
++import os
++import threading
++import time
++
++from cyclonedds.builtin import BuiltinDataReader, BuiltinTopicDcpsPublication, BuiltinTopicDcpsSubscription
++from cyclonedds.core import InstanceState, Listener
++from cyclonedds.domain import DomainParticipant
++from cyclonedds.pub import DataWriter
++from cyclonedds.sub import DataReader
++from cyclonedds.topic import Topic
++from cyclonedds.qos import Qos, Policy
++from unitree_sdk2py.idl.unitree_hg.msg.dds_ import LowCmd_
++
++
++def instance_lock():
++    fd = os.open("/run/lock/nwbo-g1-h1.lock", os.O_RDWR | os.O_CREAT | os.O_NOFOLLOW, 0o600)
++    try:
++        fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
++    except BaseException:
++        os.close(fd)
++        raise
++    return fd  # keep for the lifetime of the process
++
++
++class Discovery:
++    def __init__(self, domain):
++        self.participant = DomainParticipant(domain)
++        self.publications = BuiltinDataReader(self.participant, BuiltinTopicDcpsPublication)
++        self.subscriptions = BuiltinDataReader(self.participant, BuiltinTopicDcpsSubscription)
++        self.topic = Topic(self.participant, "rt/lowcmd", LowCmd_)
++        self.ever_matched_writer = False
++
++        def on_match(reader, status):
++            if status.total_count:
++                self.ever_matched_writer = True
++
++        self.reader = DataReader(self.participant, self.topic,
++                                 qos=Qos(Policy.Reliability.BestEffort, Policy.History.KeepLast(64),
++                                         Policy.IgnoreLocal.Participant),
++                                 listener=Listener(on_subscription_matched=on_match))
++        self.messages = 0
++
++    @staticmethod
++    def endpoints(reader):
++        data = reader.read(4096)
++        if len(data) == 4096:
++            raise RuntimeError("DDS discovery truncated")
++        return [e for e in data if e.sample_info.valid_data and
++                e.sample_info.instance_state == InstanceState.Alive]
++
++    def inspect(self, own=None):
++        pubs = self.endpoints(self.publications)
++        subs = self.endpoints(self.subscriptions)
++        state_endpoints = [e for e in pubs if e.topic_name == "rt/lowstate"
++                  and e.type_name == "unitree_hg::msg::dds_::LowState_"]
++        states = [str(e.key) for e in state_endpoints]
++        sources = {e.participant_key for e in state_endpoints}
++        commands = [str(e.key) for e in pubs if e.topic_name == "rt/lowcmd" and e.key != own]
++        peer_endpoints = [e for e in subs if e.topic_name == "rt/lowcmd"
++                 and e.type_name == "unitree_hg::msg::dds_::LowCmd_" and e.participant_key in sources
++                 and e.qos[Policy.Reliability] == Policy.Reliability.BestEffort]
++        peers = [str(e.key) for e in peer_endpoints]
++        self.peer_handles = {e.sample_info.instance_handle for e in peer_endpoints}
++        self.messages += len(self.reader.take(128))
++        return dict(state_writers=states, command_readers=peers, foreign_writers=commands,
++                    observed_messages=self.messages, matched_foreign_writer=self.ever_matched_writer)
++
++    def check(self, own=None):
++        evidence = self.inspect(own)
++        if (len(evidence['state_writers']) != 1 or not evidence['command_readers']
++                or evidence['foreign_writers'] or evidence['observed_messages'] or evidence['matched_foreign_writer']):
++            raise RuntimeError(f"DDS ownership unavailable: {evidence}")
++        return evidence
++
++
++def check_match(probe, writer):
++    """CycloneDDS 0.10 Python omits this public ddsc endpoint matching query."""
++    get_matches = writer._dll_handle.dds_get_matched_subscriptions
++    get_matches.argtypes = (ctypes.c_int32, ctypes.POINTER(ctypes.c_uint64), ctypes.c_size_t)
++    get_matches.restype = ctypes.c_int32
++    handles = (ctypes.c_uint64 * 128)()
++    count = get_matches(writer._ref, handles, len(handles))
++    if not 0 < count <= len(handles) or not probe.peer_handles.intersection(handles[:count]):
++        raise RuntimeError("No matched LowCmd reader on the LowState participant")
++
++
++class GuardedWriter:
++    def __init__(self, robot, probe, writer):
++        self.robot, self.probe, self.writer = robot, probe, writer
++        self.send_lock = threading.Lock()
++        self.robot.owner_checked_at = time.monotonic()
++
++    def Write(self, sample):
++        with self.send_lock:
++            if self.probe.ever_matched_writer:
++                self.robot.ownership_error = "Foreign rt/lowcmd writer matched"
++                self.robot.stop.set()
++            if self.robot.stop.is_set():
++                return False
++            self.writer.write(sample)
++            return True
++
++    def monitor(self):
++        try:
++            while not self.robot.stop.is_set():
++                self.probe.check(self.writer.guid)
++                check_match(self.probe, self.writer)
++                self.robot.owner_checked_at = time.monotonic()
++                self.robot.stop.wait(.025)
++        except Exception as error:
++            with self.send_lock:
++                self.robot.ownership_error = str(error)
++                self.robot.stop.set()
++
++
++def check_mode(reply):
++    code, name, raw = reply
++    if (code != 0 or not isinstance(raw, dict) or not isinstance(name, str)
++            or raw.get("name") != name or raw.get("form") not in ("0", "")):
++        raise RuntimeError(f"Invalid motion service response: {reply}")
++    if name:
++        raise RuntimeError(f"Firmware low-level handoff unverified for mode {raw!r}; keep read-only")
++
++
++def check_state(robot, args):
++    import numpy as np
++    import g1_common as gc
++    msg, at = robot.latest()
++    if msg is None or time.monotonic() - at > args.stale_ms / 1000 or robot.bad_crc or robot.damp_reason:
++        raise RuntimeError("Invalid, stale or discontinuous LowState")
++    st = gc.extract_state(msg)
++    if (st.mode_machine != 5 or st.mode_pr != 0 or st.keys or
++            not all(np.isfinite(v).all() for v in (st.q, st.dq, st.quat, st.gyro, st.temp)) or
++            np.max(st.temp) > args.max_temp):
++        raise RuntimeError("Check G1 model, PR mode, temperature and released remote buttons")
++
++
++def authorize(robot, args, probe, query, confirm):
++    for final in (False, True):
++        reply = query()
++        print(f"[handoff] CheckMode={reply!r}", flush=True)
++        probe.check()
++        check_mode(reply)
++        check_state(robot, args)
++        if not final and confirm("Hoist bearing load, area clear, debug/release verified. Type H1: ") != "H1":
++            raise RuntimeError("Operator cancelled handoff")
++
++
++def open_checked_writer(robot, args, probe, query, confirm):
++    authorize(robot, args, probe, query, confirm)
++    writer = DataWriter(probe.participant, probe.topic)
++    probe.check(writer.guid)
++    check_match(probe, writer)
++    check_state(robot, args)
++    return writer
++
++
++def read_firmware_fsm():
++    """Read the G1 SDK's registered FSM queries. Values have no ownership semantics here."""
++    from unitree_sdk2py.g1.loco.g1_loco_api import ROBOT_API_ID_LOCO_GET_FSM_ID, ROBOT_API_ID_LOCO_GET_FSM_MODE
++    from unitree_sdk2py.g1.loco.g1_loco_client import LocoClient
++    client = LocoClient()
++    client.SetTimeout(1.)
++    client.Init()
++    return {key: client._Call(api, "{}") for key, api in
++            (("fsm_id", ROBOT_API_ID_LOCO_GET_FSM_ID), ("fsm_mode", ROBOT_API_ID_LOCO_GET_FSM_MODE))}
++
++
++def read_service_status():
++    """Read raw service supervisor states for diagnosis, independent of CheckMode."""
++    from unitree_sdk2py.go2.robot_state.robot_state_client import RobotStateClient
++
++    client = RobotStateClient()
++    client.SetTimeout(2.)
++    client.Init()
++    code, services = client.ServiceList()
++    return code, None if services is None else [
++        {"name": service.name, "status": service.status, "protect": service.protect}
++        for service in services
++    ]
+--- /dev/null
++++ b/walking/test_handoff.py
+@@ -0,0 +1,150 @@
++"""H1 startup regression. Real DDS participants below use only lo, domain 188."""
++import os
++import threading
++import time
++import unittest
++from types import SimpleNamespace
++from unittest.mock import Mock, patch
++
++from cyclonedds.domain import DomainParticipant
++from cyclonedds.pub import DataWriter
++from cyclonedds.qos import Policy, Qos
++from cyclonedds.sub import DataReader
++from cyclonedds.topic import Topic
++from unitree_sdk2py.idl.default import unitree_hg_msg_dds__LowCmd_, unitree_hg_msg_dds__LowState_
++from unitree_sdk2py.idl.unitree_hg.msg.dds_ import LowCmd_, LowState_
++
++import handoff
++import g1_common as gc
++from g1_walking_runner import COMBOS, Robot
++
++
++class HandoffTest(unittest.TestCase):
++    def setUp(self):
++        self.args = SimpleNamespace(stale_ms=100, max_temp=70)
++        self.state = unitree_hg_msg_dds__LowState_()
++        self.state.mode_machine = 5
++        self.robot = SimpleNamespace(latest=lambda: (self.state, time.monotonic()), bad_crc=0, damp_reason=None)
++        self.query = Mock(return_value=(0, "", {"form": "0", "name": ""}))
++        self.probe = Mock()
++        self.confirm = Mock(return_value="H1")
++
++    def rejected(self):
++        with patch.object(handoff, "DataWriter") as factory:
++            with self.assertRaises(RuntimeError):
++                handoff.open_checked_writer(self.robot, self.args, self.probe, self.query, self.confirm)
++            factory.assert_not_called()
++
++    def test_unknown_rpc_and_ai(self):
++        for reply in ((3102, None, None), (0, "", {}), (0, "", {"form": "?", "name": ""}),
++                      (0, "ai", {"form": "0", "name": "ai"})):
++            with self.subTest(reply=reply):
++                self.query.return_value = reply
++                self.rejected()
++
++    def test_failed_discovery(self):
++        self.probe.check.side_effect = RuntimeError("discovery unavailable")
++        self.rejected()
++
++    def test_bad_crc(self):
++        from unitree_sdk2py.utils.crc import CRC
++        self.robot.args = SimpleNamespace(domain=0)
++        self.robot.crc = CRC()
++        self.state.crc = self.robot.crc.Crc(self.state) ^ 1
++        Robot._on_state(self.robot, self.state)
++        self.assertEqual(self.robot.bad_crc, 1)
++        self.rejected()
++
++    def test_stale(self):
++        self.robot.latest = lambda: (self.state, time.monotonic() - 1)
++        self.rejected()
++
++    def test_changes_during_confirmation(self):
++        def change(_):
++            self.state.mode_machine = 4
++            return "H1"
++        self.confirm.side_effect = change
++        self.rejected()
++        self.assertEqual(self.query.call_count, 2)
++
++    def test_pr_buttons_and_temperature(self):
++        self.state.mode_pr = 1
++        self.rejected()
++        self.state.mode_pr = 0
++        self.state.motor_state[0].temperature[0] = 90
++        self.rejected()
++        self.state.motor_state[0].temperature[0] = 25
++        self.state.wireless_remote[2] = 1
++        self.rejected()
++
++    def test_loss_of_ownership_stops_damping_too(self):
++        writer = Mock()
++        self.robot.stop = threading.Event()
++        self.probe.ever_matched_writer = False
++        gate = handoff.GuardedWriter(self.robot, self.probe, writer)
++        self.probe.check.side_effect = RuntimeError("new writer")
++        gate.monitor()
++        self.assertTrue(self.robot.stop.is_set())
++        self.assertFalse(gate.Write(unitree_hg_msg_dds__LowCmd_()))
++        writer.write.assert_not_called()
++
++    def test_single_instance(self):
++        fd = handoff.instance_lock()
++        try:
++            with self.assertRaises(BlockingIOError):
++                handoff.instance_lock()
++        finally:
++            os.close(fd)
++
++    def test_policy_debounce(self):
++        detector = gc.ComboDebounce(COMBOS)
++        t = 0.
++        def hold(mask):
++            nonlocal t
++            result = []
++            for _ in range(30):
++                t += .01
++                result.extend(detector.update(mask, t))
++            return result
++        self.assertEqual(hold(COMBOS["policy"]), [])
++        hold(0)
++        self.assertEqual(hold(gc.combo_mask("R1", "A")), [])
++        hold(0)
++        self.assertEqual(hold(gc.combo_mask("R2", "A")), ["policy"])
++
++    def test_real_dds_readers_and_competitors(self):
++        gc.init_dds(188, "lo")
++        self.probe = handoff.Discovery(188)
++        peer = DomainParticipant(188)
++        state_writer = DataWriter(peer, Topic(peer, "rt/lowstate", LowState_))
++        topic = Topic(peer, "rt/lowcmd", LowCmd_)
++        command_reader = DataReader(peer, topic, qos=Qos(Policy.Reliability.BestEffort))
++        time.sleep(.2)
++        self.assertIn(str(state_writer.guid), self.probe.check()["state_writers"])
++        self.assertIn(str(command_reader.guid), self.probe.check()["command_readers"])
++        own = handoff.open_checked_writer(self.robot, self.args, self.probe, self.query, self.confirm)
++        own.write(unitree_hg_msg_dds__LowCmd_())
++        time.sleep(.1)
++        self.assertEqual(self.probe.check(own.guid)["observed_messages"], 0)
++        del own
++        time.sleep(.1)
++        foreign = []
++        def compete(_):
++            foreign.append(DataWriter(peer, topic))
++            time.sleep(.15)
++            return "H1"
++        self.confirm.side_effect = compete
++        # Patch only the handoff factory. The simulated competitor uses the real DDS class.
++        self.rejected()
++        silent = self.probe.inspect()
++        self.assertIn(str(foreign[0].guid), silent["foreign_writers"])
++        self.assertEqual(silent["observed_messages"], 0)
++        self.rejected()
++        foreign[0].write(unitree_hg_msg_dds__LowCmd_())
++        time.sleep(.1)
++        self.assertGreater(self.probe.inspect()["observed_messages"], 0)
++        self.rejected()
++
++
++if __name__ == "__main__":
++    unittest.main(verbosity=2)
+--- a/walking/sim_walking_test.py
++++ b/walking/sim_walking_test.py
+@@ -1,8 +1,8 @@
+ #!/usr/bin/env python3
+ """End-to-end DDS test of g1_walking_runner.py against Unitree's MuJoCo G1 (official MJCF, not the training scene).
+ 
+-Operator script: band on -> L2+up (stand) -> R1+A (policy) -> band off -> walk/turn/side-step commands -> stop.
+-Pass: no DAMP, pelvis height stays > 0.5 m after the band is released, the robot moves forward when asked.
++Operator script: band on -> L2+up (stand) -> R2+A (policy) -> band off -> walk/turn/side-step commands -> stop.
++Pass: only the scripted final DAMP, pelvis height stays > 0.5 m after the band is released, the robot moves forward when asked.
+   python hw/real/sim_walking_test.py --bundle <H1 deploy dir> [--out DIR]
+ """
+ from __future__ import annotations
+@@ -23,9 +23,9 @@
+ # (time s, buttons, twist "vx vy wz", band on)
+ SCRIPT = [
+     (0.0, "", "0 0 0", True), (3.0, "L2+up", "0 0 0", True), (3.4, "", "0 0 0", True),
+-    (7.0, "R1+A", "0 0 0", True), (7.4, "", "0 0 0", True), (9.0, "", "0 0 0", False),
++    (7.0, "R2+A", "0 0 0", True), (7.4, "", "0 0 0", True), (9.0, "", "0 0 0", False),
+     (13.0, "", "0.5 0 0", False), (25.0, "", "0.5 0 0.4", False), (33.0, "", "0 0 0.5", False),
+-    (39.0, "", "0 0.25 0", False), (45.0, "", "0 0 0", False), (52.0, None, None, False),
++    (39.0, "", "0 0.25 0", False), (45.0, "", "0 0 0", False), (52.0, "L2+B", "0 0 0", False), (52.5, "", "0 0 0", False), (53.0, None, None, False),
+ ]
+ 
+ 
+@@ -67,7 +67,7 @@
+             elif band.exists():
+                 band.unlink()
+     finally:
+-        trial_end = time.monotonic()
++        trial_end = min(time.monotonic(), t0 + 52.0)
+         runner.send_signal(2)
+         try:
+             runner.wait(timeout=10)
+@@ -95,7 +95,8 @@
+         "active_samples": int(active.sum()),
+     }
+     summary["passed"] = (
+-        "state -> POLICY" in log and "[SAFETY]" not in log and "REFUSED" not in log
++        [line.split("state -> ")[1] for line in states if "state -> " in line] == ["INTERP", "HOLD", "POLICY", "DAMP"]
++        and "[SAFETY] DAMP: operator L2+B" in log and log.count("[SAFETY]") == 1 and "REFUSED" not in log
+         and runner.returncode == 0 and summary["active_min_z_m"] > 0.5
+         and summary["straight_distance_m"] > 1.0
+     )
+--- a/walking/README.md
++++ b/walking/README.md
+@@ -28,13 +28,22 @@
+ 
+ ## Sim2Real
+ 
+-使用原有物理控制器入口，保持其遥控器及保护逻辑；29-DoF 的 mode_machine 必须为 5。将目录传到机器人主机，确认本地依赖和 preflight 均通过，选择实际用于 G1 DDS 的接口。物理实验需由作者现场执行，按原 G1 实验操作单使用吊架，保持急停可用，释放内置运动控制器并确保同一时刻只有一个程序发 rt/lowcmd。
++在直连 G1 的笔记本上，从交接包根目录执行以下只读检查。它打印 DDS 端点、收到的 LowCmd 消息数和固件查询结果，并对 100 帧新鲜 LowState 做推理。策略输出直接丢弃。
+ 
+ ```bash
+-bash sim2real.sh <network-interface>
++source verification/laptop_20261209/env.sh
++WALK_POLICY=model_15999 bash walking/sim2real.sh enp7s0 --read-only
+ ```
+ 
+-L2+↑ 进入站姿插值，稳定吊架承重后 R1+A 接管策略。左摇杆控制平移，右摇杆控制转向。L2+B 停止并进入阻尼。完整保护条件见 g1_walking_runner.py，运行日志存入 logs/。
++现场吊架承重、人员清场、操作者完成正规控制权交接后，用下面的入口启动。程序先验证运动服务已释放，检查同一 G1 的 LowState 写端与 LowCmd 读端，检测静默和活动的竞争写端。操作者输入 H1 后，程序重新查询并检查 CRC、状态新鲜度、机型、PR 模式、温度及遥控器松键状态。创建写端后还须确认 DDS 实际匹配，才开始 PASSIVE 阻尼发布。
++
++```bash
++WALK_POLICY=model_15999 bash walking/sim2real.sh enp7s0
++```
++
++当前固件返回 `ai` 时，缺少可独立证明调试模式已交出底层控制权的接口。程序保持只读，现场操作者可依宇树该固件的正规流程决定是否释放，再重新检查。运行中检测到其他写端或独占监测失效时，程序停止发布并退出，由现场吊架保护机器人。
++
++L2+↑ 进入站姿插值，稳定吊架承重后 R2+A 接管策略。左摇杆控制平移，右摇杆控制转向。L2+B 停止并进入阻尼。完整保护条件见 g1_walking_runner.py，运行日志存入 logs/。
+ 
+ ## 版本来源与离线结果
+ 
+--- a/HANDOFF_LAPTOP_ZH.md
++++ b/HANDOFF_LAPTOP_ZH.md
+@@ -65,7 +65,7 @@
+ ```bash
+ bash sim2real.sh "$G1_NIC"
+ ```
+-遥控：L2+↑ 进入站姿插值，HOLD 稳定后 R1+A 接管策略，L2+B 阻尼停机。左摇杆平移、右摇杆转向。默认前向0.6 m/s、后退0.3、横移0.3、偏航0.6 rad/s限幅。备选 H1 模型为 WALK_POLICY=model_12499（需独立验收）。
++遥控：L2+↑ 进入站姿插值，HOLD 稳定后 R2+A 接管策略，L2+B 阻尼停机。左摇杆平移、右摇杆转向。默认前向0.6 m/s、后退0.3、横移0.3、偏航0.6 rad/s限幅。备选 H1 模型为 WALK_POLICY=model_12499（需独立验收）。
+ 
+ 实验矩阵（先站立，再走）：静站腰部稳定性、10m直行和转向、转弯/航向恢复；外部扰动和低摩擦只在现场安全方案及机械保护下另行执行。实机保持当前已验收指令范围，不直接照搬高速仿真。定位/测力仪器仅用于记录，不进入 actor。建议每速度和方向重复、随机交替实验条件。
+ 
+@@ -81,7 +81,7 @@
+ bash sim2real.sh "$G1_NIC" --family F3 --max-vx 0
+ bash sim2real.sh "$G1_NIC" --family F3 --max-vx 0.5
+ ```
+-上面分别是静站扭腰、摆臂、腰肩联合、前向行走叠加腰肩。可以使用 --sample 0..3 切换参考样本。默认准备4s、参考20s、归位3s；L2+↑、R1+A、L2+B 同 H1。上肢入口的旋转、横移、后退限制为0；高速闭合曲线仍为仿真程序。
++上面分别是静站扭腰、摆臂、腰肩联合、前向行走叠加腰肩。可以使用 --sample 0..3 切换参考样本。默认准备4s、参考20s、归位3s；H2 使用 L2+↑、R1+A、L2+B。上肢入口的旋转、横移、后退限制为0；高速闭合曲线仍为仿真程序。
+ 
+ 记录骨盆/腰反向补偿、实际肩部幅度、双脚相对朝向和位置漂移（足部量需相机或外部仪器）、站立与恢复、推进速度。日志含真实/参考关节、估计力矩、电机温度、IMU加速度与角速度和时间戳。
+ 

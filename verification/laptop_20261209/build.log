@@ -1,0 +1,1232 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Setting build type to 'Release' as none was specified.
+-- Current system architecture: x86_64
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Importing: /home/songchao/laptop_upload/g1_deployment/native/thirdparty/unitree_sdk2/thirdparty/lib/x86_64/libddsc.so
+-- Importing: /home/songchao/laptop_upload/g1_deployment/native/thirdparty/unitree_sdk2/thirdparty/lib/x86_64/libddscxx.so
+-- Unitree SDK library found at: /home/songchao/laptop_upload/g1_deployment/native/thirdparty/unitree_sdk2/lib/x86_64/libunitree_sdk2.a
+-- Importing: /home/songchao/laptop_upload/g1_deployment/native/thirdparty/unitree_sdk2/lib/x86_64/libunitree_sdk2.a
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/songchao/laptop_upload/g1_deployment/native/sdk-build
+-- Install configuration: "Release"
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/r1
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/r1/defines.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/r1/r1.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/r1/r1_pub.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/g1
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/g1/defines.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/g1/g1_pub.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/g1/g1.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/g1/g1_sub.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/go2
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/go2/go2.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/go2/defines.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/go2/go2_sub.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/robots/go2/go2_pub.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/common
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/common/Subscription.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/common/unitree_joystick.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/common/crc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/dds_wrapper/common/Publisher.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Quaternion_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/TwistStamped_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Point_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/PointField_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Odometry_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/PoseWithCovariance_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/TwistWithCovarianceStamped_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/TwistWithCovariance_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Pose_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Vector3_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/PointCloud2_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/String_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/MapMetaData_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/PoseWithCovarianceStamped_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Header_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/PoseStamped_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Pose2D_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/PointStamped_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Point32_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/QuaternionStamped_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Twist_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Time_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/OccupancyGrid_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/ros2/Imu_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg_doubleimu
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg_doubleimu/doubleIMUState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/SportModeCmd_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/WirelessController_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/MotorCmd_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/Error_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/LowState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/IMUState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/Req_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/Go2FrontVideoData_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/PathPoint_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/HeightMap_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/MotorState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/Res_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/ConfigChangeStatus_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/SportModeState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/InterfaceConfig_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/VoxelMapCompressed_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/LowCmd_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/UwbState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/UwbSwitch_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/BmsState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/MotorStates_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/TimeSpec_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/AudioData_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/LidarState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/BmsCmd_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/go2/MotorCmds_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/MotorCmd_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/HandCmd_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/LowState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/HandState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/IMUState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/AgvBmsState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/MainBoardState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/MotorState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/SportModeState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/LowCmd_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/PressSensorState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/BmsState_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/idl/hg/BmsCmd_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/arm
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/arm/h2_arm_action_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/arm/h2_arm_action_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/arm/h2_arm_action_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/loco
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/loco/h2_loco_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/loco/h2_loco_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/loco/h2_loco_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/common
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h2/common/terminations.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1/loco
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1/loco/r1_loco_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1/loco/r1_loco_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1/loco/r1_loco_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1/audio
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1/audio/audio_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1/audio/audio_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/r1/audio/audio_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/future
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/future/request_future.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/client
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/client/lease_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/client/client_stub.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/client/client_base.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/client/client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/sport
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/sport/sport_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/sport/sport_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/sport/sport_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/config
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/config/config_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/config/config_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/config/config_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/front_video
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/front_video/front_video_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/front_video/front_video_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/front_video/front_video_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/back_video
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/back_video/back_video_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/back_video/back_video_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/back_video/back_video_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/robot_state
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/robot_state/robot_state_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/robot_state/robot_state_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/robot_state/robot_state_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/motion_switcher
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/motion_switcher/motion_switcher_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/motion_switcher/motion_switcher_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/b2/motion_switcher/motion_switcher_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h1
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h1/loco
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h1/loco/h1_loco_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h1/loco/h1_loco_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/h1/loco/h1_loco_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/as2
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/as2/sport
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/as2/sport/sport_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/as2/sport/sport_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/as2/sport/sport_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/server
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/server/server.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/server/server_stub.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/server/server_base.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/server/lease_server.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/channel
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/channel/channel_subscriber.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/channel/channel_publisher.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/channel/channel_labor.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/channel/channel_namer.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/channel/channel_factory.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/agv
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/agv/g1_agv_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/agv/g1_agv_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/agv/g1_agv_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/arm
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/arm/g1_arm_action_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/arm/g1_arm_action_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/arm/g1_arm_action_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/loco
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/loco/g1_loco_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/loco/g1_loco_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/loco/g1_loco_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/audio
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/audio/g1_audio_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/audio/g1_audio_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/audio/g1_audio_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/common
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/g1/common/terminations.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/sport
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/sport/sport_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/sport/sport_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/sport/sport_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/config
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/config/config_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/config/config_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/config/config_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/utrack
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/utrack/utrack_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/utrack/utrack_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/vui
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/vui/vui_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/vui/vui_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/vui/vui_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/robot_state
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/robot_state/robot_state_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/robot_state/robot_state_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/robot_state/robot_state_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/public
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/public/jsonize_type.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/obstacles_avoid
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/obstacles_avoid/obstacles_avoid_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/obstacles_avoid/obstacles_avoid_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/video
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/video/video_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/video/video_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/go2/video/video_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/serialize
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/serialize/serialize.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2/sport
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2/sport/sport_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2/sport/sport_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2/sport/sport_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2/audio
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2/audio/audio_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2/audio/audio_client.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/a2/audio/audio_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_request_response.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_api.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl/RequestLease_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl/Request_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl/RequestPolicy_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl/RequestIdentity_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl/RequestHeader_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl/Response_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl/ResponseHeader_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_idl_decl/ResponseStatus_.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/robot/internal/internal_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/time
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/time/sleep.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/time/time_tool.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/service
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/service/dds_service.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/service/base
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/service/base/service_application.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/service/base/service_decl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/service/base/service_base.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/service/base/service_config.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/decl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/json
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/json/jsonize.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/json/json.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/json/json_config.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_qos_parameter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_easy_model.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_entity.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_qos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_qos_realize.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_qos_policy_parameter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_native.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_factory_model.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_topic_channel.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_qos_policy.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_parameter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_traits.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_callback.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/dds/dds_exception.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/os.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/exception.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log_initor.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log_store.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log_policy.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log_keeper.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log_decl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log_writer.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log_buffer.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/log/log_logger.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/error.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/assert.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/string_tool.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/thread
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/thread/thread_pool.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/thread/thread_decl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/thread/thread_task.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/thread/thread.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/thread/recurrent_thread.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/thread/future.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/lock
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/lock/lock.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/filesystem
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/filesystem/directory.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/filesystem/file.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/filesystem/filesystem.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/block_queue.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/unitree/common/any.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/lib/libunitree_sdk2.a
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/lib/cmake/unitree_sdk2/unitree_sdk2Targets.cmake
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/lib/cmake/unitree_sdk2/unitree_sdk2Config.cmake
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/lib/cmake/unitree_sdk2/unitree_sdk2ConfigVersion.cmake
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/lib/libddsc.so
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/lib/libddsc.so.0
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/lib/libddscxx.so
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/lib/libddscxx.so.0
+-- Up-to-date: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/features.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/circlist.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/cdtors.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/netstat.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/misc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/hopscotch.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/static_assert.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/time
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/time/freertos.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/threads
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/threads/freertos.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/threads/windows.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/threads/posix.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/fibheap.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/countargs.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/iovec.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sockets.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/arch.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/process.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/random.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/environ.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/log.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/types.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sync.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/atomics
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/atomics/arm.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/atomics/sun.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/atomics/msvc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/atomics/gcc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/heap.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sync
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sync/freertos.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sync/windows.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sync/posix.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sockets
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sockets/windows.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sockets/posix.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/dynlib.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/mh3.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/attributes.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/md5.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/bswap.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/retcode.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/string.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/filesystem.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/atomics.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/expand_vars.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/avl.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/strtod.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/types
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/types/vxworks.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/types/windows.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/types/posix.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/xmlparser.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/io.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/endian.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/sched.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/filesystem
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/filesystem/windows.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/filesystem/posix.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/align.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/rusage.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/threads.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/strtol.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/time.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsrt/ifaddrs.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/export.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_freelist.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_acknack.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_wraddrset.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_config_impl.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_thread.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_cdrstream.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_sertype.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_radmin.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_tkmap.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_ddsi_discovery.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_xt_typeinfo.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_vnet.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_lease.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_list_genptr.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_bitset.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_handshake.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_cfgunits.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_xt_impl.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_pmd.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_serdata_plist.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_threadmon.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_security_omg.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_xmsg.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_serdata.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_plist.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_feature_check.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_typelookup.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_tcp.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_raweth.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_serdata_pserop.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_inverse_uint32_set.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_keyhash.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_transmit.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_lifespan.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_bswap.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_debmon.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_xt_typeinfo.idl
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_ipaddr.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_time.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_rhc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_udp.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_entity.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_locator.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_endpoint.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_security_util.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_typewrap.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_participant.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_security_msg.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_pcap.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_log.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_config.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_shm_transport.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_serdata_default.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_guid.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_init.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_receive.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_whc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_protocol.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_statistics.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_typelib.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_proxy_endpoint.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/sysdeps.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_security_exchange.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_domaingv.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_xqos.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_hbcontrol.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_gc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_misc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_vendor.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_mcgroup.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_sertopic.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_ownip.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_cfgelems.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_list_tmpl.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_lat_estim.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_xt_typemap.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_xt_typelookup.idl
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_xevent.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_builtin_topic_if.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_qosmatch.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_deadline.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_addrset.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_entity_match.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_topic.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_tran.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_deliver_locally.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_entity_index.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_plist_generic.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_rtps.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_xt_typelookup.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_unused.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_ssl.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/q_sockwaitset.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_xt_typemap.idl
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_portmapping.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_typebuilder.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_iid.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsi/ddsi_proxy_participant.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/version.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/dds.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/config.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_rhc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_data_allocator.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_loan_api.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_basic_types.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_public_alloc.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_public_listener.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_public_status.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_public_impl.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_opcodes.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_public_error.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_public_qos.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_public_qosdefs.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_statistics.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/dds/ddsc/dds_internal_api.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/detail/ddsdomain.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/detail/DomainParticipant.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/detail/TDomainParticipantImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/TDomainParticipant.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/ddsdomain.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/DomainParticipant.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/qos
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/qos/DomainParticipantQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/qos/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/qos/detail/DomainParticipantQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/DomainParticipantListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/find.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/domain/discovery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/dds.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/features.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/LICENSE
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TSampleRef.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TSubscriber.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/SampleInfo.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/GenerationCount.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TSample.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/Rank.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/SharedSamplesImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/Manipulators.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/SampleInfo.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/GenerationCount.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/Rank.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/AnyDataReader.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/DataReader.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/LoanedSamplesImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TSubscriberImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/Sample.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TQueryImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TSampleRefImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TGenerationCountImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/Query.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/CoherentAccess.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TDataReaderImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/SamplesHolder.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/SampleRef.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/find.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/discovery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/ddssub.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TCoherentAccessImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TAnyDataReaderImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TSampleInfoImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/Subscriber.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/SharedSamples.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TRankImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/LoanedSamples.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/detail/TSampleImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/AnyDataReader.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/DataReader.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/DataReaderListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TDataReader.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TCoherentAccess.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/Sample.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/qos
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/qos/SubscriberQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/qos/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/qos/detail/SubscriberQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/qos/detail/DataReaderQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/qos/DataReaderQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/AnyDataReaderListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/SubscriberListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/Query.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/CoherentAccess.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TSampleInfo.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/SampleRef.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/find.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/discovery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/ddssub.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/Subscriber.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TRank.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TQuery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TAnyDataReader.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/status
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/status/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/status/detail/DataStateImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/status/DataState.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/SharedSamples.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/QueryCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/detail/QueryCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/detail/TQueryConditionImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/detail/TReadConditionImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/detail/ReadCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/TReadCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/TQueryCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/cond/ReadCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/TGenerationCount.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/sub/LoanedSamples.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/TInstanceHandle.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TMemberType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/MemberType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TDynamicData.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/StructType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/MemberType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/StructType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/UnionType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/CollectionTypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/UnionCase.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/DynamicType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/Annotation.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/TypeProvider.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/PrimitiveTypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/detail/DynamicData.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TCollectionTypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/UnionType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/Annotations.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/CollectionTypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TDynamicType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/UnionCase.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/DynamicType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TStructType.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TAnnotation.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TypeProvider.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TTypeProvider.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/PrimitiveTypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/DynamicData.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/xtypes/TypeKind.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/Reference.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/old_win_stdint.h
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/TQosProviderImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/ddscore.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/TEntityImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/TInstanceHandleImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/inttypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/ref_traits.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/TEntityQosImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/conformance.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/InstanceHandle.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/BuiltinTopicTypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/export.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/Value.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/ReferenceImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/module_docs.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/QosProvider.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/macros.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/array.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/WeakReferenceImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/detail/Entity.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/TQosProvider.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/LengthUnlimited.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/TEntityQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/WeakReference.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/ddscore.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/detail/CorePolicy.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/detail/QosPolicyCount.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/detail/TQosPolicyCountImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/detail/TCorePolicyImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/CorePolicy.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/PolicyKind.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/QosPolicyCount.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/TQosPolicyCount.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/policy/TCorePolicy.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/ref_traits.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/Time.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/TBuiltinTopicTypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/SafeEnumeration.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/conformance.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/InstanceHandle.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/refmacros.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/BuiltinTopicTypes.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/Value.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/Optional.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/Duration.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/QosProvider.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/macros.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/Exception.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/status
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/status/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/status/detail/TStatusImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/status/detail/Status.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/status/State.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/status/Status.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/status/TStatus.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/array.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/StatusCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail/TWaitSetImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail/StatusCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail/GuardCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail/TStatusConditionImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail/TConditionImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail/Condition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail/TGuardConditionImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/detail/WaitSet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/GuardCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/Condition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/TWaitSet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/TCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/TGuardCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/TStatusCondition.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/cond/WaitSet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/types.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/Entity.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/External.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/core/TEntity.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TBuiltinTopicKey.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TBuiltinTopicKeyImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TAnyTopicImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TContentFilteredTopicImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TTopicDescriptionImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/MultiTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TBuiltinTopicImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TopicInstanceImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/find.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/discovery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TTopicImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/ContentFilteredTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/Filter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/BuiltinTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/AnyTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TopicDescription.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/Topic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/TFilterImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/BuiltinTopicKey.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/detail/ddstopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/MultiTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TopicListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/qos
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/qos/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/qos/detail/TopicQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/qos/TopicQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TopicTraits.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TMultiTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/find.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/discovery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/ContentFilteredTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/Filter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/BuiltinTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/AnyTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TopicInstance.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TFilter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TopicDescription.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TTopicDescription.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/Topic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TAnyTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TBuiltinTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/TContentFilteredTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/BuiltinTopicKey.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/AnyTopicListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/topic/ddstopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/DataWriterListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/AnyDataWriter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/AnyDataWriter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/TPublisherImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/SuspendedPublication.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/TSuspendedPublicationImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/DataWriter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/find.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/discovery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/TCoherentSetImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/Publisher.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/CoherentSet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/DataWriterImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/TAnyDataWriterImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/detail/ddspub.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/AnyDataWriterListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/TAnyDataWriter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/qos
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/qos/detail
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/qos/detail/PublisherQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/qos/detail/DataWriterQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/qos/PublisherQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/qos/DataWriterQos.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/SuspendedPublication.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/DataWriter.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/TCoherentSet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/find.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/discovery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/TSuspendedPublication.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/PublisherListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/Publisher.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/CoherentSet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/TPublisher.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/dds/pub/ddspub.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/domain
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/domain/DomainParticipantRegistry.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/domain/qos
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/domain/qos/DomainParticipantQosDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/domain/DomainParticipantDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/domain/DomainParticipantListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/domain/Domain.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/domain/DomainWrap.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/ForwardDeclarations.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/SubscriberDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/SampleInfoImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/GenerationCountImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/qos
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/qos/SubscriberQosDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/qos/DataReaderQosDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/CoherentAccessDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/RankImpl.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/BuiltinSubscriberDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/QueryDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/cond
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/cond/ReadConditionDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/cond/QueryConditionDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/sub/AnyDataReaderDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/EntityDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/ReportUtils.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/ScopedLock.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/TimeHelper.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/MiscUtils.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/QosProviderDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/InstanceHandleDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/ListenerDispatcher.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/type_helpers.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/policy
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/policy/TPolicy.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/policy/QosPolicyCountDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/policy/Policy.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/policy/ProprietaryPolicyKind.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/policy/PolicyDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/EntityRegistry.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/ObjectDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/Mutex.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/WeakReferenceSet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/Missing.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/config.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cdr
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cdr/extended_cdr_v2_ser.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cdr/entity_properties.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cdr/basic_cdr_ser.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cdr/fragchain.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cdr/extended_cdr_v1_ser.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cdr/cdr_enums.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cdr/cdr_stream.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/DDScObjectDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/status
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/status/StatusDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cond
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cond/FunctorHolder.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cond/GuardConditionDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cond/StatusConditionDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cond/WaitSetDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cond/ConditionDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/cond/ShadowParticipant.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/ObjectSet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/core/EntitySet.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/BuiltinTopicKeyDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/AnyTopicDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/TopicListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/BuiltinTopicDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/qos
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/qos/TopicQosDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/TopicTraits.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/hash.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/CDRBlob.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/TopicDescriptionDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/BuiltinTopicCopy.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/BuiltinTopicTraits.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/find.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/discovery.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/BuiltinTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/FilterDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/datatopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/TBuiltinTopic.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/topic/AnyTopicListener.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/pub
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/pub/qos
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/pub/qos/PublisherQosDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/pub/qos/DataWriterQosDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/pub/SuspendedPublicationDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/pub/PublisherDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/pub/AnyDataWriterDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddscxx/org/eclipse/cyclonedds/pub/CoherentSetDelegate.hpp
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddsc
+-- Installing: /home/songchao/laptop_upload/g1_deployment/native/sdk-local/include/ddsc/dds.h
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: program_options 
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+CMake Warning at CMakeLists.txt:103 (add_executable):
+  Cannot generate a safe runtime search path for target ddc_policy_test
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:104 (add_executable):
+  Cannot generate a safe runtime search path for target
+  ddc_v4_bundle_contract_test because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:108 (add_executable):
+  Cannot generate a safe runtime search path for target
+  ddc_v4_diagnostic_parity_test because files in some directories may
+  conflict with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:127 (add_executable):
+  Cannot generate a safe runtime search path for target
+  nominal_stand_handoff_test because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:130 (add_executable):
+  Cannot generate a safe runtime search path for target
+  ddc_support_observer_test because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:134 (add_executable):
+  Cannot generate a safe runtime search path for target holosoma_policy_test
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:161 (add_executable):
+  Cannot generate a safe runtime search path for target
+  supermimic_tracking_parity because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:162 (add_executable):
+  Cannot generate a safe runtime search path for target
+  supermimic_policy_test because files in some directories may conflict with
+  libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:173 (add_executable):
+  Cannot generate a safe runtime search path for target
+  simulation_start_sequence_test because files in some directories may
+  conflict with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:192 (add_executable):
+  Cannot generate a safe runtime search path for target bundle_integrity_test
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:194 (add_executable):
+  Cannot generate a safe runtime search path for target
+  lowstate_integrity_test because files in some directories may conflict with
+  libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:196 (add_executable):
+  Cannot generate a safe runtime search path for target deploy_safety_test
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:198 (add_executable):
+  Cannot generate a safe runtime search path for target
+  wbo_observation_model_test because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:205 (add_executable):
+  Cannot generate a safe runtime search path for target
+  wbc_tracking_params_wbo_test because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:212 (add_executable):
+  Cannot generate a safe runtime search path for target
+  wbo_observation_runtime_test because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:220 (add_executable):
+  Cannot generate a safe runtime search path for target wbo_v4_runtime_test
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at CMakeLists.txt:226 (add_executable):
+  Cannot generate a safe runtime search path for target
+  wbc_motion_loader_base_test because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at apps/CMakeLists.txt:1 (add_executable):
+  Cannot generate a safe runtime search path for target wbc_g1_ctrl because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at apps/CMakeLists.txt:2 (add_executable):
+  Cannot generate a safe runtime search path for target g1_motor_temperatures
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+    runtime library [libcrypto.so.3] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/songchao/miniconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+
+-- Generating done
+-- Build files have been written to: /home/songchao/laptop_upload/g1_deployment/native/build
+[  4%] Building CXX object CMakeFiles/cnpy_lib.dir/thirdparty/cnpy/cnpy.cpp.o
+[  8%] Linking CXX static library libcnpy_lib.a
+[  8%] Built target cnpy_lib
+[ 13%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/MotionClipLibrary.cpp.o
+[ 17%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/State_DdcNominalReady.cpp.o
+[ 21%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/State_WbcTracking.cpp.o
+[ 26%] Building CXX object CMakeFiles/wbc_g1_deploy_lib.dir/src/WbcMotionLoader.cpp.o
+In file included from /home/songchao/miniconda3/include/spdlog/common.h:45,
+                 from /home/songchao/miniconda3/include/spdlog/spdlog.h:12,
+                 from /home/songchao/laptop_upload/g1_deployment/native/src/MotionClipLibrary.cpp:3:
+/home/songchao/miniconda3/include/spdlog/fmt/fmt.h:27:14: fatal error: spdlog/fmt/bundled/core.h: 没有那个文件或目录
+   27 | #    include <spdlog/fmt/bundled/core.h>
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[3]: *** [CMakeFiles/wbc_g1_deploy_lib.dir/build.make:76：CMakeFiles/wbc_g1_deploy_lib.dir/src/MotionClipLibrary.cpp.o] 错误 1
+gmake[3]: *** 正在等待未完成的任务....
+In file included from /home/songchao/miniconda3/include/spdlog/common.h:45,
+                 from /home/songchao/miniconda3/include/spdlog/spdlog.h:12,
+                 from /home/songchao/laptop_upload/g1_deployment/native/include/param.h:12,
+                 from /home/songchao/laptop_upload/g1_deployment/native/include/FSM/FSMState.h:4,
+                 from /home/songchao/laptop_upload/g1_deployment/native/include/State_HolosomaLoco.h:3,
+                 from /home/songchao/laptop_upload/g1_deployment/native/include/State_DdcNominalReady.h:2,
+                 from /home/songchao/laptop_upload/g1_deployment/native/src/State_DdcNominalReady.cpp:1:
+/home/songchao/miniconda3/include/spdlog/fmt/fmt.h:27:14: fatal error: spdlog/fmt/bundled/core.h: 没有那个文件或目录
+   27 | #    include <spdlog/fmt/bundled/core.h>
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/songchao/miniconda3/include/spdlog/common.h:45,
+                 from /home/songchao/miniconda3/include/spdlog/spdlog.h:12,
+                 from /home/songchao/laptop_upload/g1_deployment/native/include/param.h:12,
+                 from /home/songchao/laptop_upload/g1_deployment/native/include/FSM/FSMState.h:4,
+                 from /home/songchao/laptop_upload/g1_deployment/native/include/State_WbcTracking.h:3,
+                 from /home/songchao/laptop_upload/g1_deployment/native/src/State_WbcTracking.cpp:1:
+/home/songchao/miniconda3/include/spdlog/fmt/fmt.h:27:14: fatal error: spdlog/fmt/bundled/core.h: 没有那个文件或目录
+   27 | #    include <spdlog/fmt/bundled/core.h>
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+compilation terminated.
+gmake[3]: *** [CMakeFiles/wbc_g1_deploy_lib.dir/build.make:104：CMakeFiles/wbc_g1_deploy_lib.dir/src/State_DdcNominalReady.cpp.o] 错误 1
+gmake[3]: *** [CMakeFiles/wbc_g1_deploy_lib.dir/build.make:90：CMakeFiles/wbc_g1_deploy_lib.dir/src/State_WbcTracking.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/Makefile2:920：CMakeFiles/wbc_g1_deploy_lib.dir/all] 错误 2
+gmake[1]: *** [CMakeFiles/Makefile2:1413：apps/CMakeFiles/wbc_g1_ctrl.dir/rule] 错误 2
+gmake: *** [Makefile:745：wbc_g1_ctrl] 错误 2

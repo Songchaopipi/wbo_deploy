@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "walk_01.npz": {
+      "sha256": "05812c93ea9dfb63410111b6de4561093f482a49c9fd12fdc7f03d6a4d495535",
+      "size": 740316
+    },
+    "manifest.yaml": {
+      "sha256": "d86f718e79f5d4dc97b026de99803d3b83a9ced17eb7ad716276bef4c4405dce",
+      "size": 60
+    }
+  }
+}

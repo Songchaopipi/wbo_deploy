@@ -1,0 +1,138 @@
+{
+  "model": "single_support/policies/swinglinks3_24000_all1800_selected10/robot/scene.xml",
+  "model_sha256": "8bd0ba1710cf78741a8359ea3e650c33c7857fab310153a28bab42b021201dae",
+  "clearance_target_m": 0.04,
+  "interpolated_samples_per_interval": 4,
+  "original_bundle_manifest_sha256": "50bc3ac7dd74b81f3d36472cdc0ec1494bab8035cef9616ab210ae34e9a2fa06",
+  "clips": {
+    "dance_basic_cross_turn_360_R_001__A306": {
+      "source_sha256": "9da99372dbc3752ccce29aaa928f715d336c9e0d47decd10b0ebba6e2b94c463",
+      "derived_sha256": "a68e1b2fa11d4d9baebbb1e773b27d85caf450b542a443f5ee899f444d4abe88",
+      "frames": 114,
+      "fps": 50.0,
+      "shoulder_roll_offsets_rad_left_right": [
+        0.26,
+        -0.49
+      ],
+      "source_min_arm_clearance_m_left_right": [
+        -0.07041182006771637,
+        -0.06528140685796766
+      ],
+      "derived_min_arm_clearance_m_left_right": [
+        0.04126835631205361,
+        0.041635649408205605
+      ],
+      "unmodified_non_arm_max_overlap_m": 0.0,
+      "unmodified_non_arm_overlap_frame": null,
+      "unmodified_non_arm_overlap_geoms": []
+    },
+    "dance_basic_cross_turn_full_R_001__A309": {
+      "source_sha256": "1cc15a2d4b6519bd24136f5bd06baf2f818578442bdeea9d6505cad73d643a11",
+      "derived_sha256": "e64fec4caaf8eab23d80f2a64c0b6222a54bd1bfbe17251adafd8f0149e86437",
+      "frames": 162,
+      "fps": 50.0,
+      "shoulder_roll_offsets_rad_left_right": [
+        0.19,
+        -0.15
+      ],
+      "source_min_arm_clearance_m_left_right": [
+        -0.0237989725283285,
+        -0.0158515278540547
+      ],
+      "derived_min_arm_clearance_m_left_right": [
+        0.04104912795646229,
+        0.04045227621634545
+      ],
+      "unmodified_non_arm_max_overlap_m": 0.0030896964983962646,
+      "unmodified_non_arm_overlap_frame": 39.0,
+      "unmodified_non_arm_overlap_geoms": [
+        "left_shin_collision",
+        "right_thigh_collision"
+      ]
+    },
+    "dance_basic_cross_turn_full_R_002__A308": {
+      "source_sha256": "722d6426ac8459253c86b38e47c5ff5dfac643afdf32654b3e57d04cedc29c63",
+      "derived_sha256": "280fd5dc25f8b66fda25b0a1f20422b2a4f59c2727fabda517ee84e06d031252",
+      "frames": 205,
+      "fps": 50.0,
+      "shoulder_roll_offsets_rad_left_right": [
+        0.17,
+        -0.21
+      ],
+      "source_min_arm_clearance_m_left_right": [
+        -0.030384245846471064,
+        -0.046893273096614375
+      ],
+      "derived_min_arm_clearance_m_left_right": [
+        0.04403242834857987,
+        0.04168936459152747
+      ],
+      "unmodified_non_arm_max_overlap_m": 0.0,
+      "unmodified_non_arm_overlap_frame": null,
+      "unmodified_non_arm_overlap_geoms": []
+    },
+    "dance_basic_cross_turn_360_R_002__A308": {
+      "source_sha256": "746e50aaae8ff2421123e08e82dd2d633e524b05337e3c9157345184447d59af",
+      "derived_sha256": "c6aec0755ea8abd8423348e8153f2a5de84244e6da6341a2c0f05805745b8523",
+      "frames": 135,
+      "fps": 50.0,
+      "shoulder_roll_offsets_rad_left_right": [
+        0.17,
+        -0.22
+      ],
+      "source_min_arm_clearance_m_left_right": [
+        -0.02089274909527431,
+        -0.013864764535571727
+      ],
+      "derived_min_arm_clearance_m_left_right": [
+        0.043479791525612044,
+        0.04358712973252668
+      ],
+      "unmodified_non_arm_max_overlap_m": 0.0,
+      "unmodified_non_arm_overlap_frame": null,
+      "unmodified_non_arm_overlap_geoms": []
+    },
+    "hurry_idle_hurry_turn_360_003__A169": {
+      "source_sha256": "373e509554807a5cfe5f62bc6b0a7c548943cb69527b77a604015f770b3dcd31",
+      "derived_sha256": "5f2fd1a3513b408b4231a5984f810b8f748bd74ca4e29806ca68bb847e7d730e",
+      "frames": 153,
+      "fps": 50.0,
+      "shoulder_roll_offsets_rad_left_right": [
+        0.26,
+        -0.26
+      ],
+      "source_min_arm_clearance_m_left_right": [
+        -0.036261511698321494,
+        -0.05798524038960891
+      ],
+      "derived_min_arm_clearance_m_left_right": [
+        0.04122725202813313,
+        0.04109842832921526
+      ],
+      "unmodified_non_arm_max_overlap_m": 0.0,
+      "unmodified_non_arm_overlap_frame": null,
+      "unmodified_non_arm_overlap_geoms": []
+    },
+    "hurry_idle_hurry_turn_360_003__A171": {
+      "source_sha256": "5ed2a3f02d83b664574e532bbbd00783580c4186f75c678a47aad81eed87b109",
+      "derived_sha256": "13b4ede8ddf586cedc5138f48a76f872101a64b024ba3f70d2ce956fab7e6ea2",
+      "frames": 153,
+      "fps": 50.0,
+      "shoulder_roll_offsets_rad_left_right": [
+        0.24,
+        -0.22
+      ],
+      "source_min_arm_clearance_m_left_right": [
+        -0.034615512426070395,
+        -0.0622926764067241
+      ],
+      "derived_min_arm_clearance_m_left_right": [
+        0.0411403633271738,
+        0.043116395036767785
+      ],
+      "unmodified_non_arm_max_overlap_m": 0.0,
+      "unmodified_non_arm_overlap_frame": null,
+      "unmodified_non_arm_overlap_geoms": []
+    }
+  }
+}

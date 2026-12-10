@@ -1,0 +1,98 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting numpy==1.26.0 (from -r walking/requirements.txt (line 1))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c4/36/161e2f8110f8c49e59f6107bd6da4257d30aff9f06373d0471811f73dcc5/numpy-1.26.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
+Collecting mujoco==3.10.0 (from -r walking/requirements.txt (line 2))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b1/07/a37fc7fa55d38e9225884b80c3d241e669357e83f7e23f80b8860a7e14cd/mujoco-3.10.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (20.8 MB)
+Collecting onnxruntime==1.24.4 (from -r walking/requirements.txt (line 3))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/d5/b6/7a4df417cdd01e8f067a509e123ac8b31af450a719fa7ed81787dd6057ec/onnxruntime-1.24.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (17.2 MB)
+Collecting cyclonedds==0.10.2 (from -r walking/requirements.txt (line 4))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/62/88/4b440f5916976234838989c3214222a5abc6fd48009a992c4dc22a86c04f/cyclonedds-0.10.2.tar.gz (156 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting opencv-python==4.11.0.86 (from -r walking/requirements.txt (line 5))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2c/8b/90eb44a40476fa0e71e05a0283947cfd74a5d36121a11d926ad6f3193cc4/opencv_python-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (63.0 MB)
+Collecting PyYAML==6.0.2 (from -r walking/requirements.txt (line 6))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/75/e4/2c27590dfc9992f73aabbeb9241ae20220bd9452df27483b6e56d3975cc5/PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (762 kB)
+Collecting pygame==2.6.1 (from -r walking/requirements.txt (line 7))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/7a/a1/9ae2852ebd3a7cc7d9ae7ff7919ab983e4a5c1b7a14e840732f23b2b48f6/pygame-2.6.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.0/14.0 MB 32.4 MB/s eta 0:00:00
+Collecting absl-py (from mujoco==3.10.0->-r walking/requirements.txt (line 2))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b3/7d/01e62f59e4166af1be6238d9f2b7f3453630c51b8044b412d05b5606532a/absl_py-2.5.1-py3-none-any.whl (137 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 137.7/137.7 kB 35.9 MB/s eta 0:00:00
+Collecting etils[epath] (from mujoco==3.10.0->-r walking/requirements.txt (line 2))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/0f/67/95b34e8557551d01e35005dc3059f13d1380bb46867cd580beed8bf95171/etils-1.15.0-py3-none-any.whl (177 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 177.4/177.4 kB 30.8 MB/s eta 0:00:00
+Collecting glfw (from mujoco==3.10.0->-r walking/requirements.txt (line 2))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/cc/b2/ee7afd7e84bc1a8a490710c3c0a7ad472b57f17909549dc7400d17f19c8b/glfw-2.11.0-py2.py3-none-manylinux_2_28_x86_64.whl (248 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 248.5/248.5 kB 40.0 MB/s eta 0:00:00
+Collecting pyopengl (from mujoco==3.10.0->-r walking/requirements.txt (line 2))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/de/e4/1ba6f44e491c4eece978685230dde56b14d51a0365bc1b774ddaa94d14cd/pyopengl-3.1.10-py3-none-any.whl (3.2 MB)
+Collecting flatbuffers (from onnxruntime==1.24.4->-r walking/requirements.txt (line 3))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/e8/2d/d2a548598be01649e2d46231d151a6c56d10b964d94043a335ae56ea2d92/flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Collecting packaging (from onnxruntime==1.24.4->-r walking/requirements.txt (line 3))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl (140 kB)
+Collecting protobuf (from onnxruntime==1.24.4->-r walking/requirements.txt (line 3))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/db/f3/3996583dd2906297a637af12114deddf7658af6e683fedb83be061983fb5/protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 343.2/343.2 kB 46.7 MB/s eta 0:00:00
+Collecting sympy (from onnxruntime==1.24.4->-r walking/requirements.txt (line 3))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl (6.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 40.9 MB/s eta 0:00:00
+Collecting rich-click (from cyclonedds==0.10.2->-r walking/requirements.txt (line 4))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b5/51/b2b91aec091e86bc961e5164f00207d89f133cc82b5ddad541d2132ea819/rich_click-1.9.9-py3-none-any.whl (71 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71.9/71.9 kB 24.1 MB/s eta 0:00:00
+Collecting fsspec (from etils[epath]->mujoco==3.10.0->-r walking/requirements.txt (line 2))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl (221 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 221.7/221.7 kB 29.7 MB/s eta 0:00:00
+Collecting typing_extensions (from etils[epath]->mujoco==3.10.0->-r walking/requirements.txt (line 2))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting zipp (from etils[epath]->mujoco==3.10.0->-r walking/requirements.txt (line 2))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b8/44/7bd2007260da11cccca29ba2d4c345f1287aa663db38ee7cefeabf6386a5/zipp-4.1.2-py3-none-any.whl (10 kB)
+Collecting click>=8 (from rich-click->cyclonedds==0.10.2->-r walking/requirements.txt (line 4))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl (126 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 25.0 MB/s eta 0:00:00
+Collecting rich>=12 (from rich-click->cyclonedds==0.10.2->-r walking/requirements.txt (line 4))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl (310 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->onnxruntime==1.24.4->-r walking/requirements.txt (line 3))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl (536 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=12->rich-click->cyclonedds==0.10.2->-r walking/requirements.txt (line 4))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 97.0/97.0 kB 26.5 MB/s eta 0:00:00
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=12->rich-click->cyclonedds==0.10.2->-r walking/requirements.txt (line 4))
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 44.9 MB/s eta 0:00:00
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12->rich-click->cyclonedds==0.10.2->-r walking/requirements.txt (line 4))
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Building wheels for collected packages: cyclonedds
+  Building wheel for cyclonedds (pyproject.toml): started
+  Building wheel for cyclonedds (pyproject.toml): finished with status 'done'
+  Created wheel for cyclonedds: filename=cyclonedds-0.10.2-cp311-cp311-linux_x86_64.whl size=183447 sha256=37e154c85aa2c1c58503760d15f5aae98d8ca391d1f4bb19309bade33efbf860
+  Stored in directory: /home/songchao/.cache/pip/wheels/51/c4/52/fa86f7ee77dd605745d5070ac679df89e7e3a5272551f1dc78
+Successfully built cyclonedds
+Installing collected packages: pyopengl, mpmath, glfw, flatbuffers, zipp, typing_extensions, sympy, PyYAML, pygments, pygame, protobuf, packaging, numpy, mdurl, fsspec, etils, click, absl-py, opencv-python, onnxruntime, markdown-it-py, rich, rich-click, mujoco, cyclonedds
+Successfully installed PyYAML-6.0.2 absl-py-2.5.1 click-8.5.1 cyclonedds-0.10.2 etils-1.15.0 flatbuffers-25.12.19 fsspec-2026.9.0 glfw-2.11.0 markdown-it-py-4.3.0 mdurl-0.1.2 mpmath-1.3.0 mujoco-3.10.0 numpy-1.26.0 onnxruntime-1.24.4 opencv-python-4.11.0.86 packaging-26.4 protobuf-7.36.2 pygame-2.6.1 pygments-2.21.0 pyopengl-3.1.10 rich-15.0.0 rich-click-1.9.9 sympy-1.14.0 typing_extensions-4.16.0 zipp-4.1.2
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Processing ./walking/vendor/unitree_sdk2_python
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: unitree_sdk2py
+  Building wheel for unitree_sdk2py (pyproject.toml): started
+  Building wheel for unitree_sdk2py (pyproject.toml): finished with status 'done'
+  Created wheel for unitree_sdk2py: filename=unitree_sdk2py-1.0.1-py3-none-any.whl size=104838 sha256=09c4ac0048fc52d66fe679023aa4d631d2e60441e9710673084fdca40c9ece2b
+  Stored in directory: /tmp/pip-ephem-wheel-cache-h7c3ewj7/wheels/49/f7/6d/e2f887e025da39377d37f927f02377538f7889203fbf02560e
+Successfully built unitree_sdk2py
+Installing collected packages: unitree_sdk2py
+Successfully installed unitree_sdk2py-1.0.1
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: pip install --upgrade pip

@@ -1,0 +1,9 @@
+[DDC] native C++ offline preflight: DDC -> Holosoma, clip=sample_right_6769_mj
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-10 01:23:31] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/r4_8000_group_a
+[2026-12-10 01:23:31] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/r4_8000_group_a
+Holosoma preflight OK: obs=100, actions=29, dt=0.02, default=stand, limits(vx,vy,wz)=(0.3,0.2,0.4), manual switch only (offline, no DDS initialized)
+[2026-12-10 01:23:31] [info] PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=123, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=ddc history=1 goal=363 (offline, no DDS initialized)
+[DDC] offline C++ preflight passed; DDS was not initialized. Log: /home/songchao/laptop_upload/g1_deployment/single_support/logs/ddc_cpp_real/20261210_012331_712506732_sample_right_6769_mj/preflight.log

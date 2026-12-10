@@ -1,0 +1,16 @@
+clip,exit_code,reason,duration_s,min_pelvis_height_m,final_pelvis_height_m,peak_abs_roll_or_pitch_deg,max_forbidden_floor_contact_count,max_arm_torso_contact_count,faults,logs
+idle_vigilance_loop_R_001__A503,0,completed_reference,11.5,0.743941541365,0.781662462909,6.630646512958117,0.0,0.0,,logs/20261209_035922/idle_vigilance_loop_R_001__A503
+big_light_two_hands_hold_long_R_001__A508,0,completed_reference,42.88,0.762986078732,0.783422230642,9.19585791039738,0.0,0.0,,logs/20261209_035922/big_light_two_hands_hold_long_R_001__A508
+pass_beer_R_002__A533_M,0,completed_reference,8.92,0.77401450415,0.783400688852,4.964749227000381,0.0,0.0,,logs/20261209_035922/pass_beer_R_002__A533_M
+walk_01,0,completed_reference,12.54,0.675083896733,0.787791367587,14.664612377838697,0.0,0.0,,logs/20261209_035922/walk_01
+fight_combo_02,0,completed_reference,12.24,0.609440471283,0.787034603318,27.144571823261874,0.0,0.0,,logs/20261209_035933/fight_combo_02
+turn_walk_360_003__A096,1,controller_fault,4.68,0.471906020765,0.473689094669,45.78896117066836,2.0,0.0,[2026-12-09 03:59:42] [error] Safety stop: joint position outside hard range at motor 10,logs/20261209_035936/turn_walk_360_003__A096
+injured_R_leg_idle_turn_360_004__A169,0,completed_reference,8.66,0.722752680317,0.759537904005,13.150513263771602,0.0,0.0,,logs/20261209_035937/injured_R_leg_idle_turn_360_004__A169
+Turn_Start_Walk_0225_001__A019_M,0,completed_reference,11.78,0.708012000602,0.782605659452,8.499291119168268,0.0,0.0,,logs/20261209_035943/Turn_Start_Walk_0225_001__A019_M
+Turn_Start_Jog_0135_001__A017,0,completed_reference,99.6200000001,0.607043933729,0.786497605261,20.989663106854877,0.0,0.0,,logs/20261209_035947/Turn_Start_Jog_0135_001__A017
+turn_start_jog_045_001__A035_M,0,completed_reference,4.76,0.689621847416,0.722730000493,19.60346644577476,0.0,0.0,,logs/20261209_035948/turn_start_jog_045_001__A035_M
+turn_jog_270_001__A182_M,1,controller_fault,4.14,0.307796821636,0.307796821636,69.48696476519838,0.0,0.0,[2026-12-09 04:00:00] [error] Safety stop: joint position outside hard range at motor 10,logs/20261209_035954/turn_jog_270_001__A182_M
+turn_jog_360_R_001__A268,1,controller_fault,3.4,0.620936154271,0.620936154271,17.91223750703605,0.0,0.0,[2026-12-09 04:00:01] [error] Safety stop: joint position outside hard range at motor 10,logs/20261209_035956/turn_jog_360_R_001__A268
+fancy_spin_R_001__A431,0,completed_reference,7.92,0.739859173193,0.78922056327,9.062325383606982,0.0,0.0,,logs/20261209_040001/fancy_spin_R_001__A431
+dance_vouge_pivot_walks_180_R_004__A316_M,0,completed_reference,10.94,0.700364799055,0.789710254812,14.501651132632384,0.0,0.0,,logs/20261209_040002/dance_vouge_pivot_walks_180_R_004__A316_M
+jog_avoid_bump_spin_270_R_013__A184_M,0,completed_reference,9.32,0.657779939015,0.778156537378,20.689194593592546,0.0,0.0,,logs/20261209_040007/jog_avoid_bump_spin_270_R_013__A184_M

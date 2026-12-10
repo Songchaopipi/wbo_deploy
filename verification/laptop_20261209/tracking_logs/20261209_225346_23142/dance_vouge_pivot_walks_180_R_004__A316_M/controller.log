@@ -1,0 +1,40 @@
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-09 22:53:47] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:53:47] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+1796828027.284472 [193] wbc_g1_ctr: selected interface "lo" is not multicast-capable: disabling multicast
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=93, actions=29, dt=0.02, enable=latched, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+[2026-12-09 22:53:47] [info] Waiting for connection to robot...
+[2026-12-09 22:53:47] [info] Connected to robot.
+[2026-12-09 22:53:47] [info] Initializing State_Passive ...
+[2026-12-09 22:53:47] [info] Initializing State_FixStand ...
+[2026-12-09 22:53:47] [info] Initializing State_Wbc_Tracking ...
+[2026-12-09 22:53:47] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:53:47] [info] C++ FSM policy backend: supermimic_tracking, obs=93 history=1 goal=640
+[2026-12-09 22:53:47] [info] Motion clip [1/1] dance_vouge_pivot_walks_180_R_004__A316_M (9.96s)
+[2026-12-09 22:53:48] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:53:48] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:53:48] [info] FSM: Start Passive
+[2026-12-09 22:53:48] [info] supermimic_tracking simulation: one-shot Passive -> FixStand -> Wbc_Tracking auto-entry
+Standing start: [L2 + D-pad Up] FixStand, then [R2 + A] Tracking. R1 is not required.
+Single standing reference starts on WBC entry; no extra A press.
+Latched tracking enable. Press [L2 + B] for Passive.
+[2026-12-09 22:53:48] [info] FSM: FixStand
+[2026-12-09 22:53:48] [info] Motion clip [1/1] dance_vouge_pivot_walks_180_R_004__A316_M (9.96s)
+[2026-12-09 22:53:48] [info] WBC single-reference auto-play armed: dance_vouge_pivot_walks_180_R_004__A316_M (no extra A press)
+[2026-12-09 22:53:48] [info] FSM: Wbc_Tracking
+[2026-12-09 22:53:48] [info] Playing motion clip: dance_vouge_pivot_walks_180_R_004__A316_M (auto-play)
+[2026-12-09 22:53:49] [info] History/goal C++ frame=49 hold=false dq_max=0.25317
+[2026-12-09 22:53:50] [info] History/goal C++ frame=99 hold=false dq_max=0.24980
+[2026-12-09 22:53:51] [info] History/goal C++ frame=149 hold=false dq_max=5.26160
+[2026-12-09 22:53:52] [info] History/goal C++ frame=199 hold=false dq_max=4.93652
+[2026-12-09 22:53:53] [info] History/goal C++ frame=249 hold=false dq_max=4.87482
+[2026-12-09 22:53:54] [info] History/goal C++ frame=299 hold=false dq_max=4.33254
+[2026-12-09 22:53:55] [info] History/goal C++ frame=349 hold=false dq_max=4.25900
+[2026-12-09 22:53:56] [info] History/goal C++ frame=399 hold=false dq_max=1.46167
+[2026-12-09 22:53:57] [info] History/goal C++ frame=449 hold=false dq_max=0.16934
+[2026-12-09 22:53:58] [info] Clip completed: bounded terminal hold, then guarded Passive
+[2026-12-09 22:53:58] [info] History/goal C++ frame=497 hold=true dq_max=0.15585
+[2026-12-09 22:53:58] [info] FSM: Passive

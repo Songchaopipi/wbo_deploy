@@ -1,0 +1,36 @@
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-10 01:40:51.162] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/r4_8000_group_a
+[2026-12-10 01:40:51.257] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/r4_8000_group_a
+Holosoma preflight OK: obs=100, actions=29, dt=0.02, default=stand, limits(vx,vy,wz)=(0.3,0.2,0.4), manual switch only (offline, no DDS initialized)
+[2026-12-10 01:40:51.259] [info] PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+1796838051.276522 [186] wbc_g1_ctr: selected interface "lo" is not multicast-capable: disabling multicast
+PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=123, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=ddc history=1 goal=363 (offline, no DDS initialized)
+[2026-12-10 01:40:51.478] [info] Waiting for connection to robot...
+[2026-12-10 01:40:51.488] [info] Connected to robot.
+[2026-12-10 01:40:51.590] [info] Initializing State_Passive ...
+[2026-12-10 01:40:51.590] [info] Initializing State_FixStand ...
+[2026-12-10 01:40:51.596] [info] Initializing State_Wbc_Tracking ...
+[2026-12-10 01:40:51.596] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/r4_8000_group_a
+[2026-12-10 01:40:51.672] [info] C++ FSM policy backend: ddc, obs=123 history=1 goal=363
+[2026-12-10 01:40:51.683] [info] Motion clip [1/1] sample_left_5924_mj (18.98s)
+[2026-12-10 01:40:51.784] [info] PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+[2026-12-10 01:40:51.784] [info] Initializing State_HolosomaLoco ...
+[2026-12-10 01:40:51.789] [info] PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+[2026-12-10 01:40:51.789] [info] FSM: Start Passive
+DDC: [L2 + D-pad Up] starts Holosoma zero-speed standing.
+Wait for settled standing and verify physical support with the operator.
+Release buttons, then [R2 + A] starts one guarded DDC reference.
+On reference completion: automatic handoff to zero-speed Holosoma standing.
+Single standing reference starts on WBC entry; no extra A press.
+DDC standing: walking disabled. [R2 + Left] requests a guarded return to standing.
+Latched tracking enable. Press [L2 + B] for Passive.
+[2026-12-10 01:40:52.125] [info] DDC: supported pose preparation; retain hoist protection until zero-speed standing is settled
+[2026-12-10 01:40:52.125] [info] FSM: FixStand
+[2026-12-10 01:40:54.626] [info] Holosoma PPO: standing (zero command). Zero-speed standing only; walking disabled.
+[2026-12-10 01:40:54.626] [info] DDC: supported preparation complete; original Holosoma entry guard passed
+[2026-12-10 01:40:55.126] [info] FixStand: zero-speed stand settled; fresh R2+A permits guarded tracking entry (operator controls hoist)
+[2026-12-10 01:40:55.140] [error] Safety stop: Process shutdown requested
+[2026-12-10 01:40:55.140] [info] FSM: Passive

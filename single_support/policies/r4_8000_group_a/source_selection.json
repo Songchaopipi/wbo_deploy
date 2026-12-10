@@ -1,0 +1,147 @@
+{
+  "clips": [
+    {
+      "clip": "sample_left_5924_mj",
+      "file": "sample_left_5924_mj.npz",
+      "reference_sha256": "d5dabb79001f1e489854f42f81b035a1ff200bdecc1b510e41d44cf1f75a883d",
+      "scene": "robot/scene_85d3786abc47.xml",
+      "scene_sha256": "85d3786abc47e44760f16d697fc4602b669a672f21cd378220245b120ed726fd",
+      "source_bundle": "r4_8000_extra_original_l",
+      "source_motion": {
+        "path": "sample_left_5924_mj.npz",
+        "split": "train",
+        "sha256": "4047828f75dff3b26777ad590177bcc08b9401c060aac63f2c4da93b2fbbe47d"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040119_994255895_sample_left_5924_mj"
+    },
+    {
+      "clip": "sample_left_5948_mj",
+      "file": "sample_left_5948_mj.npz",
+      "reference_sha256": "8f0996a398b4b7f723fa64a183a0d453c1ca97fd24b085a64c065ac6c004fdbe",
+      "scene": "robot/scene_85d3786abc47.xml",
+      "scene_sha256": "85d3786abc47e44760f16d697fc4602b669a672f21cd378220245b120ed726fd",
+      "source_bundle": "r4_8000_extra_original_l",
+      "source_motion": {
+        "path": "sample_left_5948_mj.npz",
+        "split": "train",
+        "sha256": "fbe30c57fab7f1c7884e3e0911fa2891379a71551ac99fae8490996a98372df9"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040050_320472420_sample_left_5948_mj"
+    },
+    {
+      "clip": "sample_left_328_mj",
+      "file": "sample_left_328_mj.npz",
+      "reference_sha256": "dc25698fef1f0d9502adb4d7e25c606bf6996f875b84db091587a7382b9e3278",
+      "scene": "robot/scene_85d3786abc47.xml",
+      "scene_sha256": "85d3786abc47e44760f16d697fc4602b669a672f21cd378220245b120ed726fd",
+      "source_bundle": "r4_8000_extra_original_l",
+      "source_motion": {
+        "path": "sample_left_328_mj.npz",
+        "split": "train",
+        "sha256": "f0284c051987273a27d6b4a1bd846c730529e14e2d9df38323fd8b17114f0032"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040050_320231146_sample_left_328_mj"
+    },
+    {
+      "clip": "sample_left_8852_mj",
+      "file": "sample_left_8852_mj.npz",
+      "reference_sha256": "4032c0660cef5173cda9549d4575ec4e3394f9f76dd6579f3509126c28381c73",
+      "scene": "robot/scene_85d3786abc47.xml",
+      "scene_sha256": "85d3786abc47e44760f16d697fc4602b669a672f21cd378220245b120ed726fd",
+      "source_bundle": "r4_8000_extra_original_l",
+      "source_motion": {
+        "path": "sample_left_8852_mj.npz",
+        "split": "train",
+        "sha256": "a092f4da4bccc1af5d67f9555d0d57fdbc87cdd93ffb638be6432c4383e64e9b"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040050_318053722_sample_left_8852_mj"
+    },
+    {
+      "clip": "sample_left_9714_mj",
+      "file": "sample_left_9714_mj.npz",
+      "reference_sha256": "f0c619e6fbda144b9f8e59cadbd19d9e209e077699da1e90cb1f6b0f44ab0420",
+      "scene": "robot/scene_85d3786abc47.xml",
+      "scene_sha256": "85d3786abc47e44760f16d697fc4602b669a672f21cd378220245b120ed726fd",
+      "source_bundle": "r4_8000_extra_original_l",
+      "source_motion": {
+        "path": "sample_left_9714_mj.npz",
+        "split": "train",
+        "sha256": "96dee48d787cb8015ab00185150fb5b6643b3d2a247fb7fb3ad6c1a62bde4cb5"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040050_319133746_sample_left_9714_mj"
+    },
+    {
+      "clip": "sample_right_4471_mj",
+      "file": "sample_right_4471_mj.npz",
+      "reference_sha256": "5e335264c5b2a79281c55394113a0431de72a8e986619c3d680e633994288382",
+      "scene": "robot/scene_52c2d0b0b5e4.xml",
+      "scene_sha256": "52c2d0b0b5e45c4371816cfbdec3cfcd72530e9b84d2ccafd707fd9c398fe78f",
+      "source_bundle": "r4_8000_extra_original_r",
+      "source_motion": {
+        "path": "sample_right_4471_mj.npz",
+        "split": "train",
+        "sha256": "533646a70a6e24839aaebc3b6bdfaee5320b8a658de469747b9605a1d5eed296"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040149_584849804_sample_right_4471_mj"
+    },
+    {
+      "clip": "sample_right_6769_mj",
+      "file": "sample_right_6769_mj.npz",
+      "reference_sha256": "c979f46a4fe91211f15e09c424d26b258b171acd275e753aae5ef393a5c639e7",
+      "scene": "robot/scene_52c2d0b0b5e4.xml",
+      "scene_sha256": "52c2d0b0b5e45c4371816cfbdec3cfcd72530e9b84d2ccafd707fd9c398fe78f",
+      "source_bundle": "r4_8000_extra_original_r",
+      "source_motion": {
+        "path": "sample_right_6769_mj.npz",
+        "split": "train",
+        "sha256": "0c1ba00408cc7edab0d257f4e18fb20e398740ceeeb507482d7627937f862904"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040149_594256337_sample_right_6769_mj"
+    },
+    {
+      "clip": "sample_right_7311_mj",
+      "file": "sample_right_7311_mj.npz",
+      "reference_sha256": "e3f6ce81a1d55418d7ea8b75b4f5581c837319b8dddf8939e33f6fd598bd38a1",
+      "scene": "robot/scene_52c2d0b0b5e4.xml",
+      "scene_sha256": "52c2d0b0b5e45c4371816cfbdec3cfcd72530e9b84d2ccafd707fd9c398fe78f",
+      "source_bundle": "r4_8000_extra_original_r",
+      "source_motion": {
+        "path": "sample_right_7311_mj.npz",
+        "split": "train",
+        "sha256": "1fb2703fa6eab763ac59c3e9440983a61d5033e1dec8e8367917cd61c6646a7d"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040219_172606581_sample_right_7311_mj"
+    },
+    {
+      "clip": "sample_right_3507_mj",
+      "file": "sample_right_3507_mj.npz",
+      "reference_sha256": "ca341d377fe2e127a57cd0d47341d07bdeca1d7442639b99199137559f9ee622",
+      "scene": "robot/scene_52c2d0b0b5e4.xml",
+      "scene_sha256": "52c2d0b0b5e45c4371816cfbdec3cfcd72530e9b84d2ccafd707fd9c398fe78f",
+      "source_bundle": "r4_8000_extra_original_r",
+      "source_motion": {
+        "path": "sample_right_3507_mj.npz",
+        "split": "test",
+        "sha256": "b4823e400e27889279378a3725c8f9c850585f41a29cb4ab16598e09ee3038bb"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040121_064503009_sample_right_3507_mj"
+    },
+    {
+      "clip": "sample_right_3633_mj",
+      "file": "sample_right_3633_mj.npz",
+      "reference_sha256": "13bbe98674a35595b52d9aacd9ba8f023332fe8c4feed2a5498a05f1f5848e29",
+      "scene": "robot/scene_52c2d0b0b5e4.xml",
+      "scene_sha256": "52c2d0b0b5e45c4371816cfbdec3cfcd72530e9b84d2ccafd707fd9c398fe78f",
+      "source_bundle": "r4_8000_extra_original_r",
+      "source_motion": {
+        "path": "sample_right_3633_mj.npz",
+        "split": "val",
+        "sha256": "5986f480ae7c19b0c1c0766138c385121d5b6596875a2d32a51b774c8884de6a"
+      },
+      "measured_log_dir": "logs/ddc_cpp_sim2sim/20261209_040119_995000725_sample_right_3633_mj"
+    }
+  ],
+  "purpose": "selected completed native simulation trials; not hardware authorization",
+  "checkpoint_sha256": "7e2c2396355cc8ae5de51d3e17f68d8cfbb968abb88b211374d111fbd442803e",
+  "policy_sha256": "492ca0fb2ba2d174d30a062a779051b30eefae1f3eeb3ca5510122bc04dcbf83"
+}

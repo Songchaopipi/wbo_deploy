@@ -1,0 +1,11 @@
+index	clip	bundle	stance	formal_coverage	formal_support_fraction	scuff_fraction	full_lifecycle_accepted
+1	sample_left_mirror_7232_mj	swinglinks3_24000_all1800_selected10	left	0.9709302325581395	1.0	0.0	False
+2	sample_left_4994_mj	swinglinks3_24000_all1800_selected10	left	0.9702380952380952	1.0	0.0	False
+3	sample_left_mirror_9126_mj	swinglinks3_24000_all1800_selected10	left	0.9651162790697675	1.0	0.0	False
+4	sample_left_8770_mj	swinglinks3_24000_all1800_selected10	left	0.9636363636363636	1.0	0.0	False
+5	sample_left_mirror_7443_mj	swinglinks3_24000_all1800_selected10	left	0.9634146341463414	1.0	0.0	False
+6	sample_right_4442_mj	swinglinks3_24000_all1800_selected10	right	0.9805194805194806	1.0	0.0	False
+7	sample_right_mirror_1104_mj	swinglinks3_24000_all1800_selected10	right	0.9698795180722891	0.9875776397515528	0.012422360248447204	False
+8	sample_right_mirror_2090_mj	swinglinks3_24000_all1800_selected10	right	0.9693251533742331	1.0	0.0	False
+9	sample_right_483_mj	swinglinks3_24000_all1800_selected10	right	0.9691358024691358	1.0	0.0	False
+10	sample_right_3377_mj	swinglinks3_24000_all1800_selected10	right	0.9634146341463414	1.0	0.0	False

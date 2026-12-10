@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/songchao/laptop_upload/g1_deployment/.venv/lib/python3.11/site-packages/unitree_sdk2py/utils/crc.py", line 32, in __init__
+    self.crc_lib = ctypes.CDLL(script_dir + '/lib/crc_amd64.so')
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/songchao/miniconda3/envs/ame/lib/python3.11/ctypes/__init__.py", line 376, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: /home/songchao/laptop_upload/g1_deployment/.venv/lib/python3.11/site-packages/unitree_sdk2py/utils/lib/crc_amd64.so: cannot open shared object file: No such file or directory

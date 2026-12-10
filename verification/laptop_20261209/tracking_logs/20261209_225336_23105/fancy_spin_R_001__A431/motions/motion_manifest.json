@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "fancy_spin_R_001__A431.npz": {
+      "sha256": "3623201f9f4e5438ff4ea6f3a6fccb8178247981b0289f13a18f1fc9d346a6a0",
+      "size": 618460
+    },
+    "manifest.yaml": {
+      "sha256": "eaafd25e0e4066a2ac60c6bff7459aa53e9d9db25e52a7c9af84f2521035dd5b",
+      "size": 105
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "policy_sha256": "d6a709e62b2d9b18a1834a0f4219ee631c3f30bdf3a100064085a9c367208795",
+  "samples": 18,
+  "max_action_abs_error": 3.337860107421875e-06,
+  "hardware_validated": false,
+  "wbo_model_family": "nwbo_v4",
+  "wbo_model_sha256": "9ebca2b41d595339c4e4524ee3df720023dd18d17c8f4460ef94827d94ab3db1",
+  "wbo_source_sha256": "41eb30bc8e29807ca4f37b3a889038a868d367c3101a5e1951a9cf9d6eab3f02"
+}

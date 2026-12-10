@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "idle_vigilance_loop_R_001__A503.npz": {
+      "sha256": "bdc2d88249289a8ad96b22606a32d53c6df881f3b38be864411f38c629d173b8",
+      "size": 668636
+    },
+    "manifest.yaml": {
+      "sha256": "da8855f951b3eda695736537db5a8ebcc02094c801fd83d7489ef5464b52ac62",
+      "size": 132
+    }
+  }
+}

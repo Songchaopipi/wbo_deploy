@@ -1,0 +1,34 @@
+test_bad_crc (__main__.HandoffTest.test_bad_crc) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_changes_during_confirmation (__main__.HandoffTest.test_changes_during_confirmation) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_failed_discovery (__main__.HandoffTest.test_failed_discovery) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_loss_of_ownership_stops_damping_too (__main__.HandoffTest.test_loss_of_ownership_stops_damping_too) ... ok
+test_policy_debounce (__main__.HandoffTest.test_policy_debounce) ... ok
+test_pr_buttons_and_temperature (__main__.HandoffTest.test_pr_buttons_and_temperature) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_real_dds_readers_and_competitors (__main__.HandoffTest.test_real_dds_readers_and_competitors) ... 1796830325.078557 [188]     python: selected interface "lo" is not multicast-capable: disabling multicast
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_single_instance (__main__.HandoffTest.test_single_instance) ... ok
+test_stale (__main__.HandoffTest.test_stale) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_unknown_rpc_and_ai (__main__.HandoffTest.test_unknown_rpc_and_ai) ... [handoff] CheckMode=(3102, None, None)
+[handoff] CheckMode=(0, '', {})
+[handoff] CheckMode=(0, '', {'form': '?', 'name': ''})
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.711s
+
+OK

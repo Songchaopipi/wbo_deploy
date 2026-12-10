@@ -1,0 +1,64 @@
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-09 22:50:44] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:50:44] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+1796827844.948966 [186] wbc_g1_ctr: selected interface "lo" is not multicast-capable: disabling multicast
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=93, actions=29, dt=0.02, enable=latched, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+[2026-12-09 22:50:45] [info] Waiting for connection to robot...
+[2026-12-09 22:50:45] [info] Connected to robot.
+[2026-12-09 22:50:45] [info] Initializing State_Passive ...
+[2026-12-09 22:50:45] [info] Initializing State_FixStand ...
+[2026-12-09 22:50:45] [info] Initializing State_Wbc_Tracking ...
+[2026-12-09 22:50:45] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:50:45] [info] C++ FSM policy backend: supermimic_tracking, obs=93 history=1 goal=640
+[2026-12-09 22:50:45] [info] Motion clip [1/1] big_light_two_hands_hold_long_R_001__A508 (34.26s)
+[2026-12-09 22:50:45] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:50:45] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:50:45] [info] FSM: Start Passive
+[2026-12-09 22:50:45] [info] supermimic_tracking simulation: one-shot Passive -> FixStand -> Wbc_Tracking auto-entry
+Standing start: [L2 + D-pad Up] FixStand, then [R2 + A] Tracking. R1 is not required.
+Single standing reference starts on WBC entry; no extra A press.
+Latched tracking enable. Press [L2 + B] for Passive.
+[2026-12-09 22:50:45] [info] FSM: FixStand
+[2026-12-09 22:50:45] [info] Motion clip [1/1] big_light_two_hands_hold_long_R_001__A508 (34.26s)
+[2026-12-09 22:50:45] [info] WBC single-reference auto-play armed: big_light_two_hands_hold_long_R_001__A508 (no extra A press)
+[2026-12-09 22:50:45] [info] FSM: Wbc_Tracking
+[2026-12-09 22:50:45] [info] Playing motion clip: big_light_two_hands_hold_long_R_001__A508 (auto-play)
+[2026-12-09 22:50:46] [info] History/goal C++ frame=49 hold=false dq_max=0.15789
+[2026-12-09 22:50:47] [info] History/goal C++ frame=99 hold=false dq_max=0.12728
+[2026-12-09 22:50:48] [info] History/goal C++ frame=149 hold=false dq_max=0.22698
+[2026-12-09 22:50:49] [info] History/goal C++ frame=199 hold=false dq_max=0.11827
+[2026-12-09 22:50:50] [info] History/goal C++ frame=249 hold=false dq_max=0.23284
+[2026-12-09 22:50:51] [info] History/goal C++ frame=299 hold=false dq_max=0.56573
+[2026-12-09 22:50:52] [info] History/goal C++ frame=349 hold=false dq_max=0.47076
+[2026-12-09 22:50:53] [info] History/goal C++ frame=399 hold=false dq_max=0.26649
+[2026-12-09 22:50:54] [info] History/goal C++ frame=449 hold=false dq_max=0.58267
+[2026-12-09 22:50:55] [info] History/goal C++ frame=499 hold=false dq_max=0.52182
+[2026-12-09 22:50:56] [info] History/goal C++ frame=549 hold=false dq_max=3.14438
+[2026-12-09 22:50:57] [info] History/goal C++ frame=599 hold=false dq_max=0.27070
+[2026-12-09 22:50:58] [info] History/goal C++ frame=649 hold=false dq_max=0.25600
+[2026-12-09 22:50:59] [info] History/goal C++ frame=699 hold=false dq_max=0.57430
+[2026-12-09 22:51:00] [info] History/goal C++ frame=749 hold=false dq_max=0.07649
+[2026-12-09 22:51:01] [info] History/goal C++ frame=799 hold=false dq_max=0.67799
+[2026-12-09 22:51:02] [info] History/goal C++ frame=849 hold=false dq_max=0.12232
+[2026-12-09 22:51:03] [info] History/goal C++ frame=899 hold=false dq_max=0.87720
+[2026-12-09 22:51:04] [info] History/goal C++ frame=949 hold=false dq_max=0.81056
+[2026-12-09 22:51:05] [info] History/goal C++ frame=999 hold=false dq_max=0.45176
+[2026-12-09 22:51:06] [info] History/goal C++ frame=1049 hold=false dq_max=0.28466
+[2026-12-09 22:51:07] [info] History/goal C++ frame=1099 hold=false dq_max=0.08867
+[2026-12-09 22:51:08] [info] History/goal C++ frame=1149 hold=false dq_max=0.11255
+[2026-12-09 22:51:09] [info] History/goal C++ frame=1199 hold=false dq_max=0.04350
+[2026-12-09 22:51:10] [info] History/goal C++ frame=1249 hold=false dq_max=0.22864
+[2026-12-09 22:51:11] [info] History/goal C++ frame=1299 hold=false dq_max=0.05361
+[2026-12-09 22:51:12] [info] History/goal C++ frame=1349 hold=false dq_max=0.21545
+[2026-12-09 22:51:13] [info] History/goal C++ frame=1399 hold=false dq_max=0.31387
+[2026-12-09 22:51:14] [info] History/goal C++ frame=1449 hold=false dq_max=0.47113
+[2026-12-09 22:51:15] [info] History/goal C++ frame=1499 hold=false dq_max=0.18102
+[2026-12-09 22:51:16] [info] History/goal C++ frame=1549 hold=false dq_max=0.06049
+[2026-12-09 22:51:17] [info] History/goal C++ frame=1599 hold=false dq_max=0.08074
+[2026-12-09 22:51:18] [info] History/goal C++ frame=1649 hold=false dq_max=0.18837
+[2026-12-09 22:51:19] [info] History/goal C++ frame=1699 hold=false dq_max=0.07601
+[2026-12-09 22:51:20] [info] Clip completed: bounded terminal hold, then guarded Passive
+[2026-12-09 22:51:20] [info] FSM: Passive

@@ -1,0 +1,9 @@
+Emergency stop participant DcpsParticipant(key=UUID('01103471-7c26-8344-5f25-9e08000001c1'), qos=Qos(Policy.Liveliness.Automatic(lease_duration=10000000000), Property(key="__Hostname", value="Unitree"), Property(key="__NetworkAddresses", value="udp/239.255.0.1:7400@2,udp/192.168.123.161:51710@2"), Property(key="__Pid", value="1503"), Property(key="__ProcessName", value="emergency_stop")))
+publish rt/api/basic_demarcate/request
+publish rt/api/sport/request
+publish rt/lf/emergency_stop
+publish rt/lowcmd
+subscribe rt/lowstate
+subscribe rt/api/basic_demarcate/response
+subscribe rt/api/sport/response
+Observed 0 lowcmd frames and 0 emergency-stop reports

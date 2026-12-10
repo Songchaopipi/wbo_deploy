@@ -1,0 +1,8 @@
+Consolidate compiler generated dependencies of target cnpy_lib
+[  8%] Built target cnpy_lib
+Consolidate compiler generated dependencies of target wbc_g1_deploy_lib
+[ 87%] Built target wbc_g1_deploy_lib
+[ 91%] Building CXX object apps/CMakeFiles/ddc_g1_ctrl.dir/wbc_g1_ctrl/main.cpp.o
+[ 95%] Building CXX object apps/CMakeFiles/ddc_g1_ctrl.dir/home/songchao/laptop_upload/g1_deployment/single_support/ddc_terminal_stand.cpp.o
+[100%] Linking CXX executable ../ddc_g1_ctrl
+[100%] Built target ddc_g1_ctrl

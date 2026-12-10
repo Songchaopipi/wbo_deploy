@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "turn_start_jog_045_001__A035_M.npz": {
+      "sha256": "62fe897998549c11c285db4b0a2e56a73e0a9fc9a36ac13dfa12b81e0509a596",
+      "size": 310236
+    },
+    "manifest.yaml": {
+      "sha256": "79aa6d491cef45a5e226e9d2741862929fe399dfc30bec11c07e8a74bb618e50",
+      "size": 129
+    }
+  }
+}

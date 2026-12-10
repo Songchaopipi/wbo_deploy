@@ -1,0 +1,4 @@
+clips:
+- file: fancy_spin_R_001__A431.npz
+  name: fancy_spin_R_001__A431
+default: fancy_spin_R_001__A431

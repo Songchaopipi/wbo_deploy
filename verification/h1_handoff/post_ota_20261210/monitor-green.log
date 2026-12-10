@@ -1,0 +1,44 @@
+test_bad_crc (__main__.HandoffTest.test_bad_crc) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_changes_during_confirmation (__main__.HandoffTest.test_changes_during_confirmation) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_discovery_cache_retains_live_and_removes_disposed (__main__.HandoffTest.test_discovery_cache_retains_live_and_removes_disposed) ... ok
+test_estop_service_state_validation (__main__.HandoffTest.test_estop_service_state_validation) ... ok
+test_failed_discovery (__main__.HandoffTest.test_failed_discovery) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_firmware_safety_writer_and_stop_event_loopback (__main__.HandoffTest.test_firmware_safety_writer_and_stop_event_loopback) ... 1796835499.714020 [189]     python: selected interface "lo" is not multicast-capable: disabling multicast
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_loss_of_ownership_stops_damping_too (__main__.HandoffTest.test_loss_of_ownership_stops_damping_too) ... ok
+test_official_mode_release_requires_confirmation (__main__.HandoffTest.test_official_mode_release_requires_confirmation) ... [handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+ok
+test_policy_debounce (__main__.HandoffTest.test_policy_debounce) ... ok
+test_pr_buttons_and_temperature (__main__.HandoffTest.test_pr_buttons_and_temperature) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_python_sdk_release_result (__main__.HandoffTest.test_python_sdk_release_result) ... ok
+test_real_dds_readers_and_competitors (__main__.HandoffTest.test_real_dds_readers_and_competitors) ... 1796835500.425874 [188]     python: selected interface "lo" is not multicast-capable: disabling multicast
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_single_instance (__main__.HandoffTest.test_single_instance) ... ok
+test_stale (__main__.HandoffTest.test_stale) ... [handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+ok
+test_unknown_rpc_and_ai (__main__.HandoffTest.test_unknown_rpc_and_ai) ... [handoff] CheckMode=(3102, None, None)
+[handoff] CheckMode=(0, '', {})
+[handoff] CheckMode=(0, '', {'form': '?', 'name': ''})
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.388s
+
+OK

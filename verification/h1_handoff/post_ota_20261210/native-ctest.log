@@ -1,0 +1,435 @@
+Internal ctest changing into directory: /home/songchao/laptop_upload/g1_deployment/native/build
+Test project /home/songchao/laptop_upload/g1_deployment/native/build
+      Start  1: ddc_v4_bundle_contract_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_bundle_contract_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_v4_bundle_contract_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_v4_bundle_contract_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_v4_bundle_contract_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_bundle_contract_test
+ 1/22 Test  #1: ddc_v4_bundle_contract_test ...........***Not Run   0.00 sec
+      Start  2: ddc_v4_diagnostic_parity_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_diagnostic_parity_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_v4_diagnostic_parity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_v4_diagnostic_parity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_v4_diagnostic_parity_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/ddc_v4_diagnostic_parity_test
+ 2/22 Test  #2: ddc_v4_diagnostic_parity_test .........***Not Run   0.00 sec
+      Start  3: ddc_policy_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/ddc_policy_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_policy_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/ddc_policy_test
+ 3/22 Test  #3: ddc_policy_test .......................***Not Run   0.00 sec
+      Start  4: preflight_legacy_ddc_sim_rejected
+ 4/22 Test  #4: preflight_legacy_ddc_sim_rejected .....***Failed    0.08 sec
+Traceback (most recent call last):
+  File "/home/songchao/laptop_upload/g1_deployment/native/tests/run_legacy_ddc_preflight.py", line 43, in <module>
+    main()
+  File "/home/songchao/laptop_upload/g1_deployment/native/tests/run_legacy_ddc_preflight.py", line 20, in main
+    shutil.copytree(args.baseline / "params", root / "params")
+  File "/usr/lib/python3.10/shutil.py", line 557, in copytree
+    with os.scandir(src) as itr:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/songchao/laptop_upload/g1_deployment/native/config/policy/ddc_latest_cpp/params'
+
+      Start  5: preflight_legacy_ddc_real_rejected
+ 5/22 Test  #5: preflight_legacy_ddc_real_rejected ....***Failed    0.06 sec
+Traceback (most recent call last):
+  File "/home/songchao/laptop_upload/g1_deployment/native/tests/run_legacy_ddc_preflight.py", line 43, in <module>
+    main()
+  File "/home/songchao/laptop_upload/g1_deployment/native/tests/run_legacy_ddc_preflight.py", line 20, in main
+    shutil.copytree(args.baseline / "params", root / "params")
+  File "/usr/lib/python3.10/shutil.py", line 557, in copytree
+    with os.scandir(src) as itr:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/songchao/laptop_upload/g1_deployment/native/config/policy/ddc_latest_cpp/params'
+
+      Start  6: preflight_ddc_retained_baseline
+ 6/22 Test  #6: preflight_ddc_retained_baseline .......***Failed  Required regular expression not found. Regex=[Preflight OK.*backend=ddc
+]  0.01 sec
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-10 01:11:13.102] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/native/config/policy/ddc_latest_cpp
+[2026-12-10 01:11:13.102] [critical] Controller stopped: bad file: /home/songchao/laptop_upload/g1_deployment/native/config/policy/ddc_latest_cpp/bundle_manifest.json
+
+      Start  7: nominal_stand_handoff_test
+ 7/22 Test  #7: nominal_stand_handoff_test ............   Passed    0.00 sec
+      Start  8: ddc_support_observer_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/ddc_support_observer_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_support_observer_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_support_observer_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/ddc_support_observer_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/ddc_support_observer_test
+ 8/22 Test  #8: ddc_support_observer_test .............***Not Run   0.00 sec
+      Start  9: holosoma_policy_test
+ 9/22 Test  #9: holosoma_policy_test ..................   Passed    0.02 sec
+      Start 10: motor_temperatures_help
+10/22 Test #10: motor_temperatures_help ...............   Passed    0.00 sec
+      Start 11: motor_temperatures_invalid_duration
+11/22 Test #11: motor_temperatures_invalid_duration ...   Passed    0.00 sec
+      Start 12: supermimic_policy_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/supermimic_policy_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/supermimic_policy_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/supermimic_policy_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/supermimic_policy_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/supermimic_policy_test
+12/22 Test #12: supermimic_policy_test ................***Not Run   0.00 sec
+      Start 13: preflight_supermimic_cpp
+13/22 Test #13: preflight_supermimic_cpp ..............***Failed  Required regular expression not found. Regex=[Preflight OK.*backend=supermimic history=10 goal=730
+]  0.01 sec
+[2026-12-10 01:11:13.140] [critical] Controller stopped: bad file: /home/songchao/laptop_upload/g1_deployment/native/config/supermimic_wbo_recovery_12000/controller.yaml
+
+      Start 14: simulation_start_sequence_test
+14/22 Test #14: simulation_start_sequence_test ........   Passed    0.00 sec
+      Start 15: bundle_integrity_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/bundle_integrity_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/bundle_integrity_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/bundle_integrity_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/bundle_integrity_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/bundle_integrity_test
+15/22 Test #15: bundle_integrity_test .................***Not Run   0.00 sec
+      Start 16: lowstate_integrity_test
+16/22 Test #16: lowstate_integrity_test ...............   Passed    0.01 sec
+      Start 17: deploy_safety_test
+17/22 Test #17: deploy_safety_test ....................   Passed    0.00 sec
+      Start 18: wbo_observation_model_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_model_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_observation_model_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_observation_model_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_observation_model_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_model_test
+18/22 Test #18: wbo_observation_model_test ............***Not Run   0.00 sec
+      Start 19: wbc_tracking_params_wbo_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/wbc_tracking_params_wbo_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbc_tracking_params_wbo_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbc_tracking_params_wbo_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbc_tracking_params_wbo_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/wbc_tracking_params_wbo_test
+19/22 Test #19: wbc_tracking_params_wbo_test ..........***Not Run   0.00 sec
+      Start 20: wbo_observation_runtime_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_runtime_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_observation_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_observation_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_observation_runtime_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/wbo_observation_runtime_test
+20/22 Test #20: wbo_observation_runtime_test ..........***Not Run   0.00 sec
+      Start 21: wbo_v4_runtime_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/wbo_v4_runtime_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_v4_runtime_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_v4_runtime_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbo_v4_runtime_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/wbo_v4_runtime_test
+21/22 Test #21: wbo_v4_runtime_test ...................***Not Run   0.00 sec
+      Start 22: wbc_motion_loader_base_test
+Could not find executable /home/songchao/laptop_upload/g1_deployment/native/build/wbc_motion_loader_base_test
+Looked in the following places:
+/home/songchao/laptop_upload/g1_deployment/native/build/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Release/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbc_motion_loader_base_test
+/home/songchao/laptop_upload/g1_deployment/native/build/Development/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/Release/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/Debug/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/MinSizeRel/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/RelWithDebInfo/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/Deployment/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbc_motion_loader_base_test
+home/songchao/laptop_upload/g1_deployment/native/build/Development/wbc_motion_loader_base_test
+Unable to find executable: /home/songchao/laptop_upload/g1_deployment/native/build/wbc_motion_loader_base_test
+22/22 Test #22: wbc_motion_loader_base_test ...........***Not Run   0.00 sec
+
+32% tests passed, 15 tests failed out of 22
+
+Total Test time (real) =   0.19 sec
+
+The following tests FAILED:
+	  1 - ddc_v4_bundle_contract_test (Not Run)
+	  2 - ddc_v4_diagnostic_parity_test (Not Run)
+	  3 - ddc_policy_test (Not Run)
+	  4 - preflight_legacy_ddc_sim_rejected (Failed)
+	  5 - preflight_legacy_ddc_real_rejected (Failed)
+	  6 - preflight_ddc_retained_baseline (Failed)
+	  8 - ddc_support_observer_test (Not Run)
+	 12 - supermimic_policy_test (Not Run)
+	 13 - preflight_supermimic_cpp (Failed)
+	 15 - bundle_integrity_test (Not Run)
+	 18 - wbo_observation_model_test (Not Run)
+	 19 - wbc_tracking_params_wbo_test (Not Run)
+	 20 - wbo_observation_runtime_test (Not Run)
+	 21 - wbo_v4_runtime_test (Not Run)
+	 22 - wbc_motion_loader_base_test (Not Run)
+Errors while running CTest

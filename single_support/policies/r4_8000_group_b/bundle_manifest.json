@@ -1,0 +1,255 @@
+{
+  "schema": "ddc_deploy_bundle_v1",
+  "hardware_validated": false,
+  "files": {
+    "motions/manifest.yaml": {
+      "sha256": "25d9f6553fb699f3e28f4c1e0a042d725aa8b70e6727268eb8c25b17315b79b3",
+      "size": 642
+    },
+    "motions/motion_manifest.json": {
+      "sha256": "503eebc196d6b1c5397ff1cd7386d38c7d349edcaf0b6ea3c826b52eb1e44c79",
+      "size": 1790
+    },
+    "motions/sample_left_2907_mj.npz": {
+      "sha256": "fd1077a0686bcf32d8869754cfcc37ef88c03215f3135fb4ab4097a66d365176",
+      "size": 1065630
+    },
+    "motions/sample_left_30_mj.npz": {
+      "sha256": "57b8d07394438a594010c803a5fe3ca6f6329975c22f467bcf84a9f505bf375e",
+      "size": 1058832
+    },
+    "motions/sample_left_4284_mj.npz": {
+      "sha256": "8ba9be6f10a777bc9d1a6cfc2a143cf3414fb8606eb3d4a83f0b682f37c61a8c",
+      "size": 1061778
+    },
+    "motions/sample_left_7193_mj.npz": {
+      "sha256": "fcbefdd5a353a6b97cf93e348d51cdd3cbcc56fba688ac6cfef88085cc6e2114",
+      "size": 1062877
+    },
+    "motions/sample_left_7962_mj.npz": {
+      "sha256": "cf07307adabb2e962c62a7167d4f2417232cddd5fa6c5b1005c90093d6dc473e",
+      "size": 1097435
+    },
+    "motions/sample_right_3547_mj.npz": {
+      "sha256": "71209a5b291c2820adb0926504b0d7617cb8ab8eb96810e1c31fd828e7ee8c31",
+      "size": 1063954
+    },
+    "motions/sample_right_6620_mj.npz": {
+      "sha256": "a2ef682009d8a3bfb9a488a74f6486ab32f568f9c026705e35a5b4d297bbe7de",
+      "size": 1061313
+    },
+    "motions/sample_right_7716_mj.npz": {
+      "sha256": "996cb06a7b6f56591d60e67af78bbdc9956634828833050ce95bdbeeb9f9f220",
+      "size": 1064924
+    },
+    "motions/sample_right_8470_mj.npz": {
+      "sha256": "0242266b3b8d6e07393eb0a52fed730725e56d5cbbe1b418e1f35464a4417110",
+      "size": 1062416
+    },
+    "motions/sample_right_8511_mj.npz": {
+      "sha256": "5567d2d7bea53f41e2f858497bf88fe73edb300971c32c0214948c0e7a53e579",
+      "size": 1064356
+    },
+    "motions/scenes.tsv": {
+      "sha256": "c8d80d79e19ae10c737fa2af32865d64e30d3b81a812bfd3d11d707fa9fd3e73",
+      "size": 1167
+    },
+    "params/config.json": {
+      "sha256": "b11c0f9c9df87630e84ae1aff2f8aa5a89824717ad81a2172b3d99f67cf4be5d",
+      "size": 10579
+    },
+    "params/export_report.json": {
+      "sha256": "fba46df63cc48e266feacdaa9703727b879d1ab00b899c5ac86413bcc087beca",
+      "size": 418
+    },
+    "params/feature_parity.npz": {
+      "sha256": "dc16a412154413f7a08c40f73b563b28af05829f0767dfea4d92f55b115a4fdf",
+      "size": 9399
+    },
+    "params/fk.json": {
+      "sha256": "1de0ac654e2437fefc9fcc198480a7d703bcabbbc3c64a3a368da1e3903c6105",
+      "size": 11325
+    },
+    "params/policy.onnx": {
+      "sha256": "492ca0fb2ba2d174d30a062a779051b30eefae1f3eeb3ca5510122bc04dcbf83",
+      "size": 26364843
+    },
+    "params/wbo_model.pt": {
+      "sha256": "41eb30bc8e29807ca4f37b3a889038a868d367c3101a5e1951a9cf9d6eab3f02",
+      "size": 2149405
+    },
+    "params/wbo_v4.onnx": {
+      "sha256": "9ebca2b41d595339c4e4524ee3df720023dd18d17c8f4460ef94827d94ab3db1",
+      "size": 4299366
+    },
+    "params/wbo_v4_export_report.json": {
+      "sha256": "530fa0d34e1a2417700167250e45155a4574d8f8e05e0e4953a1dff351704eb2",
+      "size": 1401
+    },
+    "params/wbo_v4_parity.json": {
+      "sha256": "9536f1c92b18e75dcd28dd341f348a6751f593bfc6e50bb305a849bfadd1be13",
+      "size": 87287
+    },
+    "robot/assets/head_link.STL": {
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+      "size": 932784
+    },
+    "robot/assets/left_ankle_pitch_link.STL": {
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "size": 71184
+    },
+    "robot/assets/left_ankle_roll_link.STL": {
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "size": 653384
+    },
+    "robot/assets/left_elbow_link.STL": {
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "size": 88784
+    },
+    "robot/assets/left_hip_pitch_link.STL": {
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "size": 181684
+    },
+    "robot/assets/left_hip_roll_link.STL": {
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "size": 192184
+    },
+    "robot/assets/left_hip_yaw_link.STL": {
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "size": 296284
+    },
+    "robot/assets/left_knee_link.STL": {
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "size": 854884
+    },
+    "robot/assets/left_rubber_hand.STL": {
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "size": 2287484
+    },
+    "robot/assets/left_shoulder_pitch_link.STL": {
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "size": 176784
+    },
+    "robot/assets/left_shoulder_roll_link.STL": {
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "size": 400284
+    },
+    "robot/assets/left_shoulder_yaw_link.STL": {
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "size": 249184
+    },
+    "robot/assets/left_wrist_pitch_link.STL": {
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "size": 85984
+    },
+    "robot/assets/left_wrist_roll_link.STL": {
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "size": 356184
+    },
+    "robot/assets/left_wrist_yaw_link.STL": {
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "size": 318684
+    },
+    "robot/assets/logo_link.STL": {
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "size": 243384
+    },
+    "robot/assets/pelvis.STL": {
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "size": 1060884
+    },
+    "robot/assets/pelvis_contour_link.STL": {
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "size": 1805184
+    },
+    "robot/assets/right_ankle_pitch_link.STL": {
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "size": 71184
+    },
+    "robot/assets/right_ankle_roll_link.STL": {
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "size": 653784
+    },
+    "robot/assets/right_elbow_link.STL": {
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "size": 88784
+    },
+    "robot/assets/right_hip_pitch_link.STL": {
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "size": 181284
+    },
+    "robot/assets/right_hip_roll_link.STL": {
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "size": 192684
+    },
+    "robot/assets/right_hip_yaw_link.STL": {
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "size": 296284
+    },
+    "robot/assets/right_knee_link.STL": {
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "size": 852284
+    },
+    "robot/assets/right_rubber_hand.STL": {
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "size": 2192684
+    },
+    "robot/assets/right_shoulder_pitch_link.STL": {
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "size": 176784
+    },
+    "robot/assets/right_shoulder_roll_link.STL": {
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "size": 401884
+    },
+    "robot/assets/right_shoulder_yaw_link.STL": {
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "size": 249984
+    },
+    "robot/assets/right_wrist_pitch_link.STL": {
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "size": 79584
+    },
+    "robot/assets/right_wrist_roll_link.STL": {
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "size": 356084
+    },
+    "robot/assets/right_wrist_yaw_link.STL": {
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "size": 341484
+    },
+    "robot/assets/torso_link_rev_1_0.STL": {
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+      "size": 2570584
+    },
+    "robot/assets/waist_roll_link_rev_1_0.STL": {
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+      "size": 85884
+    },
+    "robot/assets/waist_yaw_link_rev_1_0.STL": {
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+      "size": 619984
+    },
+    "robot/scene.xml": {
+      "sha256": "85d3786abc47e44760f16d697fc4602b669a672f21cd378220245b120ed726fd",
+      "size": 27272
+    },
+    "robot/scene_52c2d0b0b5e4.xml": {
+      "sha256": "52c2d0b0b5e45c4371816cfbdec3cfcd72530e9b84d2ccafd707fd9c398fe78f",
+      "size": 27272
+    },
+    "robot/scene_85d3786abc47.xml": {
+      "sha256": "85d3786abc47e44760f16d697fc4602b669a672f21cd378220245b120ed726fd",
+      "size": 27272
+    },
+    "robot/scene_8aae87182708.xml": {
+      "sha256": "8aae871827088de30e97a9c02f1f190b91b2b072c925929295272a223d364f1d",
+      "size": 27272
+    },
+    "source_selection.json": {
+      "sha256": "c1330d6e9afdf175cfaaf64fd404d6848fa22b9ffbd50305e230996b99a0b70c",
+      "size": 6838
+    }
+  },
+  "simulator_sha256": "4ec923aaf62b137cb100d711f202126cae31099478f6278b9574e7436ff04616"
+}

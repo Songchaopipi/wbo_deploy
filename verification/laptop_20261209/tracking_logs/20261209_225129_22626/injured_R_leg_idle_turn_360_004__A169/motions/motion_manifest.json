@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "injured_R_leg_idle_turn_360_004__A169.npz": {
+      "sha256": "09eae2ee8370733341857729d8534db773438d7829949d9474039a33f1699ccf",
+      "size": 579036
+    },
+    "manifest.yaml": {
+      "sha256": "f30a1d5b967ba2902a12da6cc318f7077786cbb842a5a5272311a2d22c5ebbf9",
+      "size": 150
+    }
+  }
+}

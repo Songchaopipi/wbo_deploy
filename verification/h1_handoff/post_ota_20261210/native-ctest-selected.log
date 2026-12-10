@@ -1,0 +1,16 @@
+Internal ctest changing into directory: /home/songchao/laptop_upload/g1_deployment/native/build
+Test project /home/songchao/laptop_upload/g1_deployment/native/build
+    Start  7: nominal_stand_handoff_test
+1/5 Test  #7: nominal_stand_handoff_test .......   Passed    0.00 sec
+    Start  9: holosoma_policy_test
+2/5 Test  #9: holosoma_policy_test .............   Passed    0.03 sec
+    Start 14: simulation_start_sequence_test
+3/5 Test #14: simulation_start_sequence_test ...   Passed    0.00 sec
+    Start 16: lowstate_integrity_test
+4/5 Test #16: lowstate_integrity_test ..........   Passed    0.00 sec
+    Start 17: deploy_safety_test
+5/5 Test #17: deploy_safety_test ...............   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   0.05 sec

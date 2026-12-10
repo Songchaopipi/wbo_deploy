@@ -1,0 +1,12 @@
+{
+  "parity": {
+    "frames": 200,
+    "max_observation_error": 1.430511474609375e-06,
+    "max_action_error": 2.678483724594116e-06,
+    "max_target_error_rad": 1.4677643775939941e-06,
+    "max_reference_error_rad": 1.956339631181691e-06,
+    "passed": true
+  },
+  "conditions": [],
+  "go": false
+}

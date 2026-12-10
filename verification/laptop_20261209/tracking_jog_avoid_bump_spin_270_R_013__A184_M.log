@@ -1,0 +1,7 @@
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-09 22:53:59.310] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:53:59.410] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=93, actions=29, dt=0.02, enable=latched, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+Loopback simulation, logs: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225359_23191/jog_avoid_bump_spin_270_R_013__A184_M
+Simulation ended: completed_reference; logs: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225359_23191/jog_avoid_bump_spin_270_R_013__A184_M

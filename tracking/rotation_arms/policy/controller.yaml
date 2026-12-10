@@ -1,0 +1,209 @@
+policy_dir: /home/songchao/paper_template/tase_WBO_RL_round5/checkpoints/hw1/v3/tracking/cpp_selected
+clips_dir: /home/songchao/paper_template/tase_WBO_RL_round5/checkpoints/hw1/v3/tracking/cpp_selected/motions
+clips_manifest: manifest.yaml
+safety:
+  require_held_deadman: true
+  state_timeout_s: 0.1
+  policy_timeout_s: 0.1
+  policy_startup_timeout_s: 0.5
+  require_tick_progress: true
+  max_joint_velocity: 35.0
+  max_base_angular_velocity: 20.0
+  max_temperature: 80.0
+  max_target_velocity: 8.0
+  damping_kd: 3.0
+FSM:
+  _:
+    Passive:
+      id: 1
+    FixStand:
+      id: 2
+    Wbc_Tracking:
+      id: 3
+      type: WbcTracking
+  Passive:
+    transitions:
+      FixStand: LT + up
+    kd:
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+  FixStand:
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + A
+    kp:
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 200
+    - 200
+    - 200
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    kd:
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 5
+    - 5
+    - 5
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    ts:
+    - 0
+    - 2
+    qs:
+    - []
+    - - 0.03257718309760094
+      - 0.14331519603729248
+      - 0.13632889091968536
+      - 0.14628618955612183
+      - -0.1773727536201477
+      - -0.12443342059850693
+      - 0.02845265343785286
+      - -0.0796869695186615
+      - -0.1666630506515503
+      - 0.14354845881462097
+      - -0.13334675133228302
+      - 0.0834643691778183
+      - -0.040429454296827316
+      - -0.010147923603653908
+      - 0.1392049342393875
+      - -0.07065068185329437
+      - 0.21690863370895386
+      - -0.6244620084762573
+      - 1.11235511302948
+      - -0.21471689641475677
+      - 0.22089198231697083
+      - 0.07055510580539703
+      - -0.10148616135120392
+      - -0.16852569580078125
+      - 0.7927087545394897
+      - 1.1031183004379272
+      - 0.05511271208524704
+      - -0.002529756398871541
+      - -0.09886086732149124
+  Wbc_Tracking:
+    auto_play_on_entry: false
+    transitions:
+      Passive: LT + B.on_pressed
+    clip_next: RT + right.on_pressed
+    clip_prev: RT + left.on_pressed
+    clip_play: A.on_pressed
+    clip_stop: X.on_pressed
+    deadman: RT
+    clip_getup: ''
+    clip_liedown: ''
+    pose_clips: {}
+    time_start: 0.0
+    end_state: Passive
+    terminal_hold_s: 0.5
+    terminal_timeout_s: 3.0
+    initial_pose_tolerance: 0.6
+    max_reference_tilt_error: 0.9
+    policy_dir: /home/songchao/paper_template/tase_WBO_RL_round5/checkpoints/hw1/v3/tracking/cpp_selected
+    clips_dir: /home/songchao/paper_template/tase_WBO_RL_round5/checkpoints/hw1/v3/tracking/cpp_selected/motions
+    clips_manifest: manifest.yaml
+    policy_backend: supermimic_tracking
+    pd_torque_clipping:
+      enabled: true
+      fraction: 1.0
+      joint_max_torque:
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 50.0
+      - 50.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0

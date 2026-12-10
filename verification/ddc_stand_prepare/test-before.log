@@ -1,0 +1,13 @@
+[  8%] Built target cnpy_lib
+Consolidate compiler generated dependencies of target wbc_g1_deploy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target holosoma_policy_test
+[ 95%] Building CXX object CMakeFiles/holosoma_policy_test.dir/tests/holosoma_policy_test.cpp.o
+/home/songchao/laptop_upload/g1_deployment/native/tests/holosoma_policy_test.cpp:8:10: fatal error: ddc_stand_prepare.h: 没有那个文件或目录
+    8 | #include "ddc_stand_prepare.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[3]: *** [CMakeFiles/holosoma_policy_test.dir/build.make:76：CMakeFiles/holosoma_policy_test.dir/tests/holosoma_policy_test.cpp.o] 错误 1
+gmake[2]: *** [CMakeFiles/Makefile2:1082：CMakeFiles/holosoma_policy_test.dir/all] 错误 2
+gmake[1]: *** [CMakeFiles/Makefile2:1089：CMakeFiles/holosoma_policy_test.dir/rule] 错误 2
+gmake: *** [Makefile:589：holosoma_policy_test] 错误 2

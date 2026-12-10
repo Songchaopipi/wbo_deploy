@@ -1,0 +1,43 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/songchao/tase_WBO_RL_quiet_arms/g1_deployment/native/build
+Consolidate compiler generated dependencies of target cnpy_lib
+[  8%] Built target cnpy_lib
+Consolidate compiler generated dependencies of target wbc_g1_deploy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target wbc_g1_ctrl
+[100%] Built target wbc_g1_ctrl
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target g1_motor_temperatures
+[100%] Built target g1_motor_temperatures
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target supermimic_tracking_parity
+[100%] Built target supermimic_tracking_parity
+[  8%] Built target cnpy_lib
+[ 87%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target deploy_safety_test
+[100%] Built target deploy_safety_test
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target nominal_stand_handoff_test
+[100%] Built target nominal_stand_handoff_test
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target simulation_start_sequence_test
+[100%] Built target simulation_start_sequence_test
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target lowstate_integrity_test
+[100%] Built target lowstate_integrity_test
+[  8%] Built target cnpy_lib
+[ 91%] Built target wbc_g1_deploy_lib
+Consolidate compiler generated dependencies of target holosoma_policy_test
+[100%] Built target holosoma_policy_test
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/songchao/tase_WBO_RL_quiet_arms/g1_deployment/native/build-plant
+Consolidate compiler generated dependencies of target unitree_mujoco_wbc
+[100%] Built target unitree_mujoco_wbc
+Runtime dependencies OK 3.10.0 1.24.4

@@ -1,0 +1,4 @@
+Writer 01103471-7c26-8344-5f25-9e0800000e03 participant 01103471-7c26-8344-5f25-9e08000001c1
+DcpsParticipant(key=UUID('01103471-7c26-8344-5f25-9e08000001c1'), qos=Qos(Policy.Liveliness.Automatic(lease_duration=10000000000), Property(key="__Hostname", value="Unitree"), Property(key="__NetworkAddresses", value="udp/239.255.0.1:7400@2,udp/192.168.123.161:51710@2"), Property(key="__Pid", value="1503"), Property(key="__ProcessName", value="emergency_stop")))
+observed frames 0
+ServiceList 0 [('ai_sport', 1), ('emergency_stop', 0), ('motion_switcher', 0)]

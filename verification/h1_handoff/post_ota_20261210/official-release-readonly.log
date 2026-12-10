@@ -1,0 +1,10 @@
+[read-only] before {'state_writers': ['0110ba33-6ed4-d974-7f6f-30ac00000203'], 'command_readers': ['0110ba33-6ed4-d974-7f6f-30ac00000a04'], 'foreign_writers': ['01103471-7c26-8344-5f25-9e0800000e03'], 'estop_writers': ['01103471-7c26-8344-5f25-9e0800000e03'], 'unknown_writers': [], 'estop_participant': {'writer': '01103471-7c26-8344-5f25-9e0800000e03', 'handle': 7445712917198361579, 'participant': '01103471-7c26-8344-5f25-9e08000001c1', 'report': '01103471-7c26-8344-5f25-9e0800000c03', 'report_handle': 10222757650211688829, 'addresses': ['192.168.123.161']}, 'observed_messages': 0, 'emergency_stop_reports': 0, 'matched_foreign_writer': True, 'matched_handles': [7445712917198361579]}
+[read-only] LowState frames 3047 CRC errors 0
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+[operator] onsite confirmation received, release authorized once
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+Traceback (most recent call last):
+  File "<stdin>", line 19, in <module>
+  File "/home/songchao/laptop_upload/g1_deployment/walking/handoff.py", line 308, in authorize
+    raise RuntimeError(f"MotionSwitcher ReleaseMode failed: {code}")
+RuntimeError: MotionSwitcher ReleaseMode failed: (0, None)

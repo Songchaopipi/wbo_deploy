@@ -1,0 +1,13 @@
+[DDC] C++ preflight: iteration/bundle/obs123/goal363/action29
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-10 13:08:01] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/swinglinks3_24000_all1800_selected10
+[2026-12-10 13:08:02] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/swinglinks3_24000_all1800_selected10
+Holosoma preflight OK: obs=100, actions=29, dt=0.02, default=stand, limits(vx,vy,wz)=(0.3,0.2,0.4), manual switch only (offline, no DDS initialized)
+[2026-12-10 13:08:02] [info] PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=123, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=ddc history=1 goal=363 (offline, no DDS initialized)
+[DDC] starting native MuJoCo C++ plant; log: /home/songchao/laptop_upload/g1_deployment/single_support/logs/ddc_cpp_sim2sim/20261210_130801_939813793_sample_left_mirror_7443_mj/plant.log
+[DDC] starting wbc_g1_ctrl C++ FSM; log: /home/songchao/laptop_upload/g1_deployment/single_support/logs/ddc_cpp_sim2sim/20261210_130801_939813793_sample_left_mirror_7443_mj/controller.log
+[DDC] requested duration reached: 32s
+[DDC] Native telemetry validation passed: tracking_rows=953 nominal_stand_rows=503; rows=1552 min_z=0.599 final_z=0.768 final_tilt=(0.009,0.035) final_forces=(161.6,165.5) forbidden=0 arm_torso=1
+[DDC] native C++ sim2sim stopped cleanly. Logs: /home/songchao/laptop_upload/g1_deployment/single_support/logs/ddc_cpp_sim2sim/20261210_130801_939813793_sample_left_mirror_7443_mj

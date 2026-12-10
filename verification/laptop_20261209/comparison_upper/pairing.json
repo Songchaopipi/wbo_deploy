@@ -1,0 +1,10 @@
+{
+  "trials": 48,
+  "exact_pairs": 16,
+  "policies": [
+    "BASE-H",
+    "NWBO",
+    "H2-NWBO"
+  ],
+  "command_initial_script_hash_equal": true
+}

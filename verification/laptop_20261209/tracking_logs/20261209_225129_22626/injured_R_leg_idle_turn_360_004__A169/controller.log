@@ -1,0 +1,36 @@
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-09 22:51:29] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:51:30] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+1796827890.046068 [188] wbc_g1_ctr: selected interface "lo" is not multicast-capable: disabling multicast
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=93, actions=29, dt=0.02, enable=latched, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+[2026-12-09 22:51:30] [info] Waiting for connection to robot...
+[2026-12-09 22:51:30] [info] Connected to robot.
+[2026-12-09 22:51:30] [info] Initializing State_Passive ...
+[2026-12-09 22:51:30] [info] Initializing State_FixStand ...
+[2026-12-09 22:51:30] [info] Initializing State_Wbc_Tracking ...
+[2026-12-09 22:51:30] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:51:30] [info] C++ FSM policy backend: supermimic_tracking, obs=93 history=1 goal=640
+[2026-12-09 22:51:30] [info] Motion clip [1/1] injured_R_leg_idle_turn_360_004__A169 (6.42s)
+[2026-12-09 22:51:30] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:51:30] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-09 22:51:30] [info] FSM: Start Passive
+[2026-12-09 22:51:30] [info] supermimic_tracking simulation: one-shot Passive -> FixStand -> Wbc_Tracking auto-entry
+Standing start: [L2 + D-pad Up] FixStand, then [R2 + A] Tracking. R1 is not required.
+Single standing reference starts on WBC entry; no extra A press.
+Latched tracking enable. Press [L2 + B] for Passive.
+[2026-12-09 22:51:30] [info] FSM: FixStand
+[2026-12-09 22:51:30] [info] Motion clip [1/1] injured_R_leg_idle_turn_360_004__A169 (6.42s)
+[2026-12-09 22:51:30] [info] WBC single-reference auto-play armed: injured_R_leg_idle_turn_360_004__A169 (no extra A press)
+[2026-12-09 22:51:30] [info] FSM: Wbc_Tracking
+[2026-12-09 22:51:30] [info] Playing motion clip: injured_R_leg_idle_turn_360_004__A169 (auto-play)
+[2026-12-09 22:51:31] [info] History/goal C++ frame=49 hold=false dq_max=1.10192
+[2026-12-09 22:51:32] [info] History/goal C++ frame=99 hold=false dq_max=1.85987
+[2026-12-09 22:51:33] [info] History/goal C++ frame=149 hold=false dq_max=6.31245
+[2026-12-09 22:51:34] [info] History/goal C++ frame=199 hold=false dq_max=2.06872
+[2026-12-09 22:51:35] [info] History/goal C++ frame=249 hold=false dq_max=0.99335
+[2026-12-09 22:51:36] [info] History/goal C++ frame=299 hold=false dq_max=2.46818
+[2026-12-09 22:51:37] [info] Clip completed: bounded terminal hold, then guarded Passive
+[2026-12-09 22:51:37] [info] FSM: Passive

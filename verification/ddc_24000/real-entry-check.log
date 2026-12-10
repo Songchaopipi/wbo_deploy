@@ -1,0 +1,2 @@
+[DDC 24k] index/clip=1/sample_left_mirror_7232_mj actor=d6a709e62b2d9b18a1834a0f4219ee631c3f30bdf3a100064085a9c367208795
+DDC hardware validation failed: Physical DDC execution requires the exact checkpoint to pass all ten actual C++/DDS lifecycle trials; attach the validation report before --real-robot

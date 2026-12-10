@@ -1,0 +1,154 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "policy_step_dt": 0.02,
+  "joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint"
+  ],
+  "body_names": [
+    "pelvis",
+    "left_hip_pitch_link",
+    "left_hip_roll_link",
+    "left_hip_yaw_link",
+    "left_knee_link",
+    "left_ankle_pitch_link",
+    "left_ankle_roll_link",
+    "right_hip_pitch_link",
+    "right_hip_roll_link",
+    "right_hip_yaw_link",
+    "right_knee_link",
+    "right_ankle_pitch_link",
+    "right_ankle_roll_link",
+    "waist_yaw_link",
+    "waist_roll_link",
+    "torso_link",
+    "left_shoulder_pitch_link",
+    "left_shoulder_roll_link",
+    "left_shoulder_yaw_link",
+    "left_elbow_link",
+    "left_wrist_roll_link",
+    "left_wrist_pitch_link",
+    "left_wrist_yaw_link",
+    "right_shoulder_pitch_link",
+    "right_shoulder_roll_link",
+    "right_shoulder_yaw_link",
+    "right_elbow_link",
+    "right_wrist_roll_link",
+    "right_wrist_pitch_link",
+    "right_wrist_yaw_link"
+  ],
+  "default": "dance_basic_cross_turn_360_R_001__A306",
+  "motion_values_changed": true,
+  "joint_order_handling": "reject_noncanonical",
+  "clips": [
+    {
+      "name": "dance_basic_cross_turn_360_R_001__A306",
+      "file": "dance_basic_cross_turn_360_R_001__A306.npz",
+      "frames": 114,
+      "fps": 50.0,
+      "sha256": "a68e1b2fa11d4d9baebbb1e773b27d85caf450b542a443f5ee899f444d4abe88",
+      "source_sha256": "9da99372dbc3752ccce29aaa928f715d336c9e0d47decd10b0ebba6e2b94c463"
+    },
+    {
+      "name": "dance_basic_cross_turn_full_R_001__A309",
+      "file": "dance_basic_cross_turn_full_R_001__A309.npz",
+      "frames": 162,
+      "fps": 50.0,
+      "sha256": "e64fec4caaf8eab23d80f2a64c0b6222a54bd1bfbe17251adafd8f0149e86437",
+      "source_sha256": "1cc15a2d4b6519bd24136f5bd06baf2f818578442bdeea9d6505cad73d643a11"
+    },
+    {
+      "name": "dance_basic_cross_turn_full_R_002__A308",
+      "file": "dance_basic_cross_turn_full_R_002__A308.npz",
+      "frames": 205,
+      "fps": 50.0,
+      "sha256": "280fd5dc25f8b66fda25b0a1f20422b2a4f59c2727fabda517ee84e06d031252",
+      "source_sha256": "722d6426ac8459253c86b38e47c5ff5dfac643afdf32654b3e57d04cedc29c63"
+    },
+    {
+      "name": "dance_basic_cross_turn_360_R_002__A308",
+      "file": "dance_basic_cross_turn_360_R_002__A308.npz",
+      "frames": 135,
+      "fps": 50.0,
+      "sha256": "c6aec0755ea8abd8423348e8153f2a5de84244e6da6341a2c0f05805745b8523",
+      "source_sha256": "746e50aaae8ff2421123e08e82dd2d633e524b05337e3c9157345184447d59af"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_360_003__A169",
+      "file": "hurry_idle_hurry_turn_360_003__A169.npz",
+      "frames": 153,
+      "fps": 50.0,
+      "sha256": "5f2fd1a3513b408b4231a5984f810b8f748bd74ca4e29806ca68bb847e7d730e",
+      "source_sha256": "373e509554807a5cfe5f62bc6b0a7c548943cb69527b77a604015f770b3dcd31"
+    },
+    {
+      "name": "hurry_idle_hurry_turn_360_003__A171",
+      "file": "hurry_idle_hurry_turn_360_003__A171.npz",
+      "frames": 153,
+      "fps": 50.0,
+      "sha256": "13b4ede8ddf586cedc5138f48a76f872101a64b024ba3f70d2ce956fab7e6ea2",
+      "source_sha256": "5ed2a3f02d83b664574e532bbbd00783580c4186f75c678a47aad81eed87b109"
+    }
+  ],
+  "files": {
+    "Turn_Start_Jog_0135_001__A017.npz": {
+      "size": 8623324,
+      "sha256": "87e6b3e8ba83de6619dda76eb902e1fc6a7dd8f18f377a3fea95d9948b1fff57"
+    },
+    "dance_basic_cross_turn_360_R_001__A306.npz": {
+      "size": 208092,
+      "sha256": "a68e1b2fa11d4d9baebbb1e773b27d85caf450b542a443f5ee899f444d4abe88"
+    },
+    "dance_basic_cross_turn_360_R_002__A308.npz": {
+      "size": 245724,
+      "sha256": "c6aec0755ea8abd8423348e8153f2a5de84244e6da6341a2c0f05805745b8523"
+    },
+    "dance_basic_cross_turn_full_R_001__A309.npz": {
+      "size": 294108,
+      "sha256": "e64fec4caaf8eab23d80f2a64c0b6222a54bd1bfbe17251adafd8f0149e86437"
+    },
+    "dance_basic_cross_turn_full_R_002__A308.npz": {
+      "size": 371164,
+      "sha256": "280fd5dc25f8b66fda25b0a1f20422b2a4f59c2727fabda517ee84e06d031252"
+    },
+    "hurry_idle_hurry_turn_360_003__A169.npz": {
+      "size": 277980,
+      "sha256": "5f2fd1a3513b408b4231a5984f810b8f748bd74ca4e29806ca68bb847e7d730e"
+    },
+    "hurry_idle_hurry_turn_360_003__A171.npz": {
+      "size": 277980,
+      "sha256": "13b4ede8ddf586cedc5138f48a76f872101a64b024ba3f70d2ce956fab7e6ea2"
+    },
+    "manifest.yaml": {
+      "size": 635,
+      "sha256": "e836d769fc6621e890da4b04b190fdad63abc4ce0191e794962a4f88a5bca062"
+    }
+  }
+}

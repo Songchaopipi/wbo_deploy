@@ -1,0 +1,53 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "manifest.yaml": {
+      "sha256": "35c0db6fc503eee54521779b35e9a5b3ce01880a3c5bb2f20aaf74c355b03891",
+      "size": 668
+    },
+    "reference.npz": {
+      "sha256": "e0cddb5d6bd3b9b0bbc0b6430c7e60acf5aecf002923027fabbe1d8d1bf90994",
+      "size": 947401
+    },
+    "sample_left_4994_mj.npz": {
+      "sha256": "fe5b97d2638afb5efb5457dd5d5ea6a1de294bb6d124a316753aed7d2c283ab5",
+      "size": 943040
+    },
+    "sample_left_mirror_9126_mj.npz": {
+      "sha256": "099247f9a0c564212f5315b1d15ad20917018b5e07f9bf5cbae7c50157c6d69b",
+      "size": 946405
+    },
+    "sample_left_8770_mj.npz": {
+      "sha256": "1c3eb79bceac38c4d9b719ae24eb3bf33e5d5c92c437f6b7ba54531650c242e9",
+      "size": 945371
+    },
+    "sample_left_mirror_7443_mj.npz": {
+      "sha256": "3ac7c6aae1fc42fe754aed8285b18cd4c7288ee094efeeb9d514be0334968522",
+      "size": 945638
+    },
+    "sample_right_4442_mj.npz": {
+      "sha256": "83efc77b1fa8b511fcd6b8440203f612ba4b6f9c9f544fde6296b36e90add744",
+      "size": 945915
+    },
+    "sample_right_mirror_1104_mj.npz": {
+      "sha256": "f5287a32ef26ff54bdf506eb40800611d782bdb7faa198a6631897fd47b5acf1",
+      "size": 949611
+    },
+    "sample_right_mirror_2090_mj.npz": {
+      "sha256": "c2ebf6ae44373244de7a6e7680e5de25e7a77204facf571c1a6cc753950817d3",
+      "size": 949528
+    },
+    "sample_right_483_mj.npz": {
+      "sha256": "338650cfd5c519d679817414d70a4cd54a9dcd97caf15c5bfb5937915728eb8e",
+      "size": 947138
+    },
+    "sample_right_3377_mj.npz": {
+      "sha256": "987487f3d4e9278e07cd917cf28b9682862bc63e12d0e929c91d40a40c5bbc76",
+      "size": 945933
+    },
+    "scenes.tsv": {
+      "sha256": "84aff305064150c1b2c1ae5c2069cf0aa7a48b1446cf42b7e650a012e7111b47",
+      "size": 1203
+    }
+  }
+}

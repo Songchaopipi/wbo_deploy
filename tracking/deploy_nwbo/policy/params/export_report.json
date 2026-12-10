@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "frames": 256,
+  "actor_checkpoint_sha256": "272e0a27eaf2a73f768d49d8d931af7bb2e3292d90d8b571aa9def736b172ab5",
+  "policy_sha256": "b6b21b9bb8ba5fe055e64ea203142736d9e6a99ec17e9c91b4e77f9a4cb7ffb4",
+  "wbo_model_sha256": "573e8ee8695d277eec977f4ad1d7fcd05645857eac63d3d8918d237856a8461d",
+  "parity_fixture_sha256": "a91ad84c3dd8072f3995ec87cde6a70511a87f551b5f6eedfb8f7aaaf3d02173",
+  "replay": {
+    "case": "Turn_Start_Jog_0135_001__A017",
+    "source_actor_sha256": "4211c7ed4e298df092386cc4213394fc75e141f4d171d735143c0ad9d1242816",
+    "source_replay_sha256": "c9d135fce43e2c0b02bbde022e287d371e1ae180ff152cc49056042c37d0f740",
+    "source_reference_sha256": "b89e110fd665e863ed94a2e11e353d3e5ffcc015d4a2fab4f42fa89badf3c1cd",
+    "condition": "nominal",
+    "repeat": 0
+  },
+  "cpp_parity": {
+    "frames": 256,
+    "max_observation_error": 1.40666962e-05,
+    "max_goal_error": 7.74860382e-07,
+    "max_action_error": 1.40666962e-05,
+    "max_target_error": 6.16908073e-06
+  },
+  "cpp_parity_binary_sha256": "2bd738b79765af1ca4ed535fa6013404ebf91c1bdf5d4667956a2caea771b3f5",
+  "offline_preflight": "Preflight OK: mode=wbo, clips=136, obs=93, actions=29, dt=0.02, enable=held, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)"
+}

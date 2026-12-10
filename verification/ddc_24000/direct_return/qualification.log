@@ -1,0 +1,18 @@
+sample_left_mirror_7232_mj PASS
+sample_left_4994_mj ['arm/torso contact (peak count 1)']
+sample_left_mirror_9126_mj ['raised swing foot loaded or missing sustained raised-foot evidence']
+sample_left_8770_mj ['arm/torso contact (peak count 1)']
+sample_left_mirror_7443_mj ['arm/torso contact (peak count 1)']
+sample_right_4442_mj PASS
+sample_right_mirror_1104_mj ['arm/torso contact (peak count 1)']
+sample_right_mirror_2090_mj ['arm/torso contact (peak count 1)']
+sample_right_483_mj ['arm/torso contact (peak count 1)']
+sample_right_3377_mj ['arm/torso contact (peak count 1)']
+Traceback (most recent call last):
+  File "/home/songchao/laptop_upload/g1_deployment/single_support/qualify_holosoma.py", line 273, in <module>
+    main()
+  File "/home/songchao/laptop_upload/g1_deployment/single_support/qualify_holosoma.py", line 259, in main
+    require(report["success_count"]==10,"not all ten measured lifecycles qualified")
+  File "/home/songchao/laptop_upload/g1_deployment/single_support/qualify_holosoma.py", line 39, in require
+    raise ValueError(message)
+ValueError: not all ten measured lifecycles qualified

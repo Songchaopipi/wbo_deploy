@@ -1,0 +1,1 @@
+date_time,task,policy,checkpoint_sha256,clip,trial,command_vx,command_wz,direction,upper_family,network_interface,finish,safety_stop_reason,ground_distance_m,endpoint_offset_m,terminal_heading_deg,time_s,observed_waist_shake,notes,controller_log,instrument_log,video

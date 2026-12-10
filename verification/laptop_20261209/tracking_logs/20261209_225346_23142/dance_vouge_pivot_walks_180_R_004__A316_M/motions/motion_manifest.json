@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "manifest.yaml": {
+      "sha256": "45a3899e4cfb6a63de659bc1063896705f0ccbada3cfb59baa0bf71910e286da",
+      "size": 162
+    },
+    "dance_vouge_pivot_walks_180_R_004__A316_M.npz": {
+      "sha256": "96c6388dadfdfaa2bf7819726430a2180570b9d1ffefbc5c304ecd19a1ee5cd2",
+      "size": 896220
+    }
+  }
+}

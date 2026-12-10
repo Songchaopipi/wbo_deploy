@@ -1,0 +1,24 @@
+FF.
+======================================================================
+FAIL: test_operator_starts_only_from_standing (__main__.StandingFlowTest.test_operator_starts_only_from_standing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/songchao/laptop_upload/g1_deployment/single_support/test_standing_flow.py", line 26, in test_operator_starts_only_from_standing
+    self.assertNotIn('HolosomaLoco', self.fsm['FixStand']['transitions'])
+AssertionError: 'HolosomaLoco' unexpectedly found in {'Passive': 'LT + B.on_pressed', 'Wbc_Tracking': 'RT + A', 'HolosomaLoco': 'RT + left'}
+
+======================================================================
+FAIL: test_same_zero_speed_policy_at_both_ends (__main__.StandingFlowTest.test_same_zero_speed_policy_at_both_ends)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/songchao/laptop_upload/g1_deployment/single_support/test_standing_flow.py", line 16, in test_same_zero_speed_policy_at_both_ends
+    self.assertEqual(self.fsm['_']['HolosomaLoco']['type'], 'DdcNominalReady')
+AssertionError: 'HolosomaLoco' != 'DdcNominalReady'
+- HolosomaLoco
++ DdcNominalReady
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.018s
+
+FAILED (failures=2)

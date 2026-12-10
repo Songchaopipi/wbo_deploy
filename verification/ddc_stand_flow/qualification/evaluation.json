@@ -1,0 +1,591 @@
+{
+  "schema": "ddc_cpp_lifecycle_validation_v1",
+  "backend": "cpp_loopback_dds",
+  "telemetry_schema": "ddc_lifecycle_telemetry_v1",
+  "acceptance_revision": "holosoma_stable_stand_v1",
+  "profile_sha256": "3ad69487c07f16434a4111608744a242bc11d74c10b037c8aad5230ed33a44fe",
+  "standing_policy_sha256": "c9d310f479c2da1e86f468de24f64e102a2a275c14eed0fa341473612d942294",
+  "num_clips": 10,
+  "success_count": 10,
+  "command_guards_enabled": true,
+  "reference_pose_freeze_used": false,
+  "hardware_used": false,
+  "clips": [
+    {
+      "clip": "sample_left_5924_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.5,
+      "min_z_m": 0.683968783468,
+      "final_z_m": 0.757197663165,
+      "final_roll_rad": 0.00968281172467,
+      "final_pitch_rad": 0.0301506969408,
+      "left_force_n": 129.399485936,
+      "right_force_n": 197.68659823,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.185176978533,
+      "physical_stand_hold_s": 3.0799999999999983,
+      "support_max_slip_m_s": 0.00356975970851,
+      "preparatory_swing_force_max_n": 0.0,
+      "plateau_arm_speed_rms_rad_s": 0.07624204126915327,
+      "plateau_arm_joint_drift_max_rad": 0.07903421793600002,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012707_013397046_sample_left_5924_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "20ba3191bc22cbae21e69eced39440521462495796b9a8e50593864f8cf45abc",
+          "size": 3219017
+        },
+        "plant.csv": {
+          "sha256": "27d7369dd57cafeba2f576d3619e8956bd974ad895f888e7ed16286c721af1a2",
+          "size": 4718479
+        },
+        "controller.log": {
+          "sha256": "cca0ea83703f85c38d9a23f49403e87d3fdf7d83771287200b4087d1d92de0f0",
+          "size": 5299
+        },
+        "plant.log": {
+          "sha256": "3ec79c6cd91cb698da2cd671dda9bd295df26f5ef77d162226833a3c73782fce",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "1afaa5808dcdfeba02997f859e6450dcb9089abe634fedf9d71f2cbe0a3d1a28",
+          "size": 4425
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "ec4eb20dc37597a1adaab54c51c6a3402e23f9f51bee2684cdbac13e1732ca30",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "58782e332b4a92298c0cf2faf308e3f2514ba1f4060c40163cf41bff5413d4bf",
+        "size": 1674
+      }
+    },
+    {
+      "clip": "sample_left_5948_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.540000000000001,
+      "min_z_m": 0.683974518432,
+      "final_z_m": 0.757121797262,
+      "final_roll_rad": 0.00998112740988,
+      "final_pitch_rad": 0.0301545957208,
+      "left_force_n": 129.278189289,
+      "right_force_n": 197.773604743,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.18274583440199998,
+      "physical_stand_hold_s": 3.0799999999999983,
+      "support_max_slip_m_s": 0.0055445242389,
+      "preparatory_swing_force_max_n": 0.0,
+      "plateau_arm_speed_rms_rad_s": 0.10013832330479844,
+      "plateau_arm_joint_drift_max_rad": 0.10643358490300014,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012707_013668118_sample_left_5948_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "f54765a8be1063a55712e0b5b1d67b1227cf162bf1334fd2a4e1413c6e991644",
+          "size": 3220788
+        },
+        "plant.csv": {
+          "sha256": "4e537f53fba21272842764e9e7cee49db6b75b5806e2f8905ebf8ce2b7a21a31",
+          "size": 4715249
+        },
+        "controller.log": {
+          "sha256": "afc4f3dc184b9bb4170bdcf80c5fb7d0f9fa94c3978bac43bca323db0dee3afc",
+          "size": 5299
+        },
+        "plant.log": {
+          "sha256": "1fe7c8b36d27e59b524efe0dc9762f8fef6eab31f9e89cce22692550f72ab8b4",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "bc6196437dc9bbdc0cdfa067dbec06745103afcc390a8dd984f6c1b60ec4ef21",
+          "size": 4425
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "863878e77e9ae451401ae328dedee965ca4b151df22e81216ba804d2fc20e643",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "0e1cdf89520dda09024f15fcc1ae3fe762aea415e57c412b78bf768f1edaead9",
+        "size": 1674
+      }
+    },
+    {
+      "clip": "sample_left_328_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.620000000000001,
+      "min_z_m": 0.683736861771,
+      "final_z_m": 0.757974601579,
+      "final_roll_rad": 0.00864813620026,
+      "final_pitch_rad": 0.0305801518908,
+      "left_force_n": 131.902123408,
+      "right_force_n": 195.141152075,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.186816283313,
+      "physical_stand_hold_s": 3.0599999999999987,
+      "support_max_slip_m_s": 0.00410552336939,
+      "preparatory_swing_force_max_n": 0.0,
+      "plateau_arm_speed_rms_rad_s": 0.06885431430124507,
+      "plateau_arm_joint_drift_max_rad": 0.07208580264999997,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012850_792450606_sample_left_328_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "f4a33db55a0c0df44bedef128f2bf6cb15336d02e15aec77f027f3abfe9bee94",
+          "size": 3228855
+        },
+        "plant.csv": {
+          "sha256": "6d7c82b8648a4f0f7a88974402ecdeae14d74c14c8e3bff232384c11a9c67a2d",
+          "size": 4727506
+        },
+        "controller.log": {
+          "sha256": "c10844204aebca1bcfab0829c1789cde04ee973b1b57c22e0a6d8d86ed87c123",
+          "size": 5295
+        },
+        "plant.log": {
+          "sha256": "15f47480f94007dad1433b457236ed1db0b8a59b1fa14b193638f0bc5a0d985c",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "ac3fc31f241cfd7f7d75dcfa7087bfa6d5c53fdf4c9d0e68f7ef99fd52bb2e57",
+          "size": 4422
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "186ad75460e58cdff088a82595ab5a743ec5a514f068c5d3cbbe320fd07c5334",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "2e64e798911a35f4590ff25cd163bdca8e3e05ca39727bdac1f16e28f599dcce",
+        "size": 1671
+      }
+    },
+    {
+      "clip": "sample_left_8852_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.52,
+      "min_z_m": 0.682883101377,
+      "final_z_m": 0.757011905698,
+      "final_roll_rad": 0.0101169830371,
+      "final_pitch_rad": 0.0300741602152,
+      "left_force_n": 128.947775939,
+      "right_force_n": 198.150635605,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.18258082877499998,
+      "physical_stand_hold_s": 3.0799999999999983,
+      "support_max_slip_m_s": 0.00539096191086,
+      "preparatory_swing_force_max_n": 0.0,
+      "plateau_arm_speed_rms_rad_s": 0.1461882611622463,
+      "plateau_arm_joint_drift_max_rad": 0.20573332708999992,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012707_014202443_sample_left_8852_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "8b17d9490897f5f6fc3f9d79e2619ef181ad0442a9672ac1a224dc03da389140",
+          "size": 3218884
+        },
+        "plant.csv": {
+          "sha256": "8f18fc7f58d9e9453d04fbec066f2fa8210b22194c8605c51949a2fedabe034a",
+          "size": 4714684
+        },
+        "controller.log": {
+          "sha256": "cb86dd5553fe124618e423d41d2c469c3632789cd0b6247c0b1a88cd3debca4f",
+          "size": 5299
+        },
+        "plant.log": {
+          "sha256": "3c0fa894d123a439467b2b41a7510646c7c96c2095e69fe59cf55963e1205429",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "79f6668d2f31f5f4ee6880fe5e16855acd236d9b41fee932ad211f21e5591b08",
+          "size": 4425
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "c92e5ed947b91b66f25a798481f0d87b4ac6fbfdc765f707958e5ad0bdd4b68b",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "f41ca4e120bf17c31bcac85a42858e106270b27cd66c376e73ffd7b72a34d2c7",
+        "size": 1674
+      }
+    },
+    {
+      "clip": "sample_left_9714_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.6,
+      "min_z_m": 0.682111081589,
+      "final_z_m": 0.757376343696,
+      "final_roll_rad": 0.00941767521238,
+      "final_pitch_rad": 0.0302721412638,
+      "left_force_n": 129.985064704,
+      "right_force_n": 197.108204813,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.185903167051,
+      "physical_stand_hold_s": 3.0799999999999983,
+      "support_max_slip_m_s": 0.00355525210112,
+      "preparatory_swing_force_max_n": 0.0,
+      "plateau_arm_speed_rms_rad_s": 0.11245190492531208,
+      "plateau_arm_joint_drift_max_rad": 0.13340274597000001,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012740_197570655_sample_left_9714_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "f0314fee8da3777d424addab73910d08b77408cd0ee0e56411a444e6f2f95bc6",
+          "size": 3225194
+        },
+        "plant.csv": {
+          "sha256": "d9fc93e6e6c26cf2a11f68c7c886ab19a7d4bcf94c0b2da93ce3a53b9dddadc2",
+          "size": 4724589
+        },
+        "controller.log": {
+          "sha256": "b4e4a9c067a736619d3a45d26e24a0a63fdac9a6f3278507ee28fac7516f55c2",
+          "size": 5299
+        },
+        "plant.log": {
+          "sha256": "b0fa619b309624abfb369b03bdfcbf865567bbba6650467fd54e01824cbea5c2",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "78f68255381cb7a904e2d71d00409ece2698bfcf60996c4107b293e8ad85e2bf",
+          "size": 4425
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "d1fd5552f5e53c098436a4c97cbfbedde859a75b609c37e4d453a1019edbe356",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "29f1363d9b7d7a88543fab16cd1d3b4a4c0da96a4763679703dd5c826eecba51",
+        "size": 1674
+      }
+    },
+    {
+      "clip": "sample_right_4471_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.620000000000001,
+      "min_z_m": 0.708964752211,
+      "final_z_m": 0.753782013357,
+      "final_roll_rad": 0.0141868918556,
+      "final_pitch_rad": 0.0247373597813,
+      "left_force_n": 120.473023536,
+      "right_force_n": 206.600516205,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.167893099784,
+      "physical_stand_hold_s": 3.0799999999999983,
+      "support_max_slip_m_s": 0.0032400469918,
+      "preparatory_swing_force_max_n": 18.3982080195,
+      "plateau_arm_speed_rms_rad_s": 0.07121630767862544,
+      "plateau_arm_joint_drift_max_rad": 0.08898478564000012,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012740_212356185_sample_right_4471_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "784186d8b5b4d465cfa321cdbed4e16ab12387c4244dc3a45e4fa04a0548109c",
+          "size": 3226138
+        },
+        "plant.csv": {
+          "sha256": "04e1b537f9d852539b2b26d0d2c760d9b07557b198cc49fe26a9ccad96e3e4ed",
+          "size": 4725430
+        },
+        "controller.log": {
+          "sha256": "09ea5a8c8ad746af061cd3983f097a096bf3027a55374163a2729d436809ade4",
+          "size": 5303
+        },
+        "plant.log": {
+          "sha256": "2527ae6760c847a889cf288646f406d088903ea6961ebed8ff2bca6b3b0d3cfc",
+          "size": 294
+        },
+        "controller.yaml": {
+          "sha256": "f94820327af8755499ed01aa57b88ffb7676f33d02fdd90364e73b6f924703e6",
+          "size": 4428
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "9f14b438f1dba57e8c8d08ca2193621c52f76fd634b12d222f4c9ce4978e6b93",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "48610782c911b53f60791e3ba39492fa21a17daaed0a5507c9b42a53bacc8374",
+        "size": 1677
+      }
+    },
+    {
+      "clip": "sample_right_6769_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.6,
+      "min_z_m": 0.708348461605,
+      "final_z_m": 0.754935561355,
+      "final_roll_rad": 0.0128864457035,
+      "final_pitch_rad": 0.027307908693,
+      "left_force_n": 122.716375445,
+      "right_force_n": 204.351028752,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.173947508417,
+      "physical_stand_hold_s": 3.0799999999999983,
+      "support_max_slip_m_s": 0.00300935860889,
+      "preparatory_swing_force_max_n": 12.7889354038,
+      "plateau_arm_speed_rms_rad_s": 0.07254233573219983,
+      "plateau_arm_joint_drift_max_rad": 0.07769218380999998,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012740_229024824_sample_right_6769_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "16e169544523ec537d7cc236aa76edece87ec716ee5f4c78a6de548c690398ed",
+          "size": 3222561
+        },
+        "plant.csv": {
+          "sha256": "55bec2438333001f94a4f365074ec59a606491942504d556951e8496e30dde0e",
+          "size": 4724589
+        },
+        "controller.log": {
+          "sha256": "d94d0bf7c1ec81f69791acf4507b332b22ed469b5b88031c237c3caad386f6ee",
+          "size": 5303
+        },
+        "plant.log": {
+          "sha256": "7e594a5988795c43116c39fb993f39e76f56ffad0aa72ec8ed5a52db0ef890b0",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "49dc481cce7ae709e7c02f99c8b56190b1310fe3597c21af1d5d49df440b6688",
+          "size": 4428
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "186ad75460e58cdff088a82595ab5a743ec5a514f068c5d3cbbe320fd07c5334",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "990d1555c12b76cd5871982cdfdd217a318be2d3da62b1e639cc9352e2d31523",
+        "size": 1677
+      }
+    },
+    {
+      "clip": "sample_right_7311_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.56,
+      "min_z_m": 0.704770870372,
+      "final_z_m": 0.754569487439,
+      "final_roll_rad": 0.0133234310534,
+      "final_pitch_rad": 0.0266847693639,
+      "left_force_n": 122.003250765,
+      "right_force_n": 205.093298371,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.17140822464799998,
+      "physical_stand_hold_s": 3.0599999999999987,
+      "support_max_slip_m_s": 0.00242881244415,
+      "preparatory_swing_force_max_n": 20.0211252302,
+      "plateau_arm_speed_rms_rad_s": 0.14546048712103057,
+      "plateau_arm_joint_drift_max_rad": 0.1993389070532,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012740_235701627_sample_right_7311_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "6981ed7f34b0bc0b90131b41d5b9c05d95cffc552a20cf96da7028248e932118",
+          "size": 3218106
+        },
+        "plant.csv": {
+          "sha256": "65677d179ed36c1181ba427d8bac56db24ed754a1becc3b474f75f7c02e5a438",
+          "size": 4719542
+        },
+        "controller.log": {
+          "sha256": "1f96d65f787efd2dff90a1ea821092ee2d6ecc9cfd2e681a9196bdd0fb796d7a",
+          "size": 5303
+        },
+        "plant.log": {
+          "sha256": "b038df59a368d3132a0b6837a8613acc1fe34c80822411d2dab98f16bd9182b7",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "6208de82e5cfc0e52da699993c455d2e16120504be8a0a0381f30bb7a4b44819",
+          "size": 4428
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "d5fe581f40c1dd24835aee2344111ebcae5c9a9b6c01b11451f214d1246131a6",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "e20a76eab5a673dd7c0856f749e141707127685666aa207cd6ee2247548eeefe",
+        "size": 1677
+      }
+    },
+    {
+      "clip": "sample_right_3507_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.56,
+      "min_z_m": 0.703642263633,
+      "final_z_m": 0.753682803949,
+      "final_roll_rad": 0.0143117181485,
+      "final_pitch_rad": 0.0245230742423,
+      "left_force_n": 120.343083885,
+      "right_force_n": 206.701291024,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.167101470418,
+      "physical_stand_hold_s": 3.0599999999999987,
+      "support_max_slip_m_s": 0.00320877735573,
+      "preparatory_swing_force_max_n": 12.2313070763,
+      "plateau_arm_speed_rms_rad_s": 0.06306759991367591,
+      "plateau_arm_joint_drift_max_rad": 0.06835197267784,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012813_395247609_sample_right_3507_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "b5847c39269bea1437ea7fac287b7a5e733a9ba8457f93f9bd5af241fbe41eaa",
+          "size": 3220949
+        },
+        "plant.csv": {
+          "sha256": "211c3144079acfe9618e157e468729488efb94f8212e9413c684a6c2423493a8",
+          "size": 4716787
+        },
+        "controller.log": {
+          "sha256": "b0b42c0f66c4b8d8f2b389f5a7c4450dcd251bb655fc8cb37f292190e08f57c4",
+          "size": 5303
+        },
+        "plant.log": {
+          "sha256": "76a7b36536fa1357b7336040a97b16dacb5264c509b0a769dd9fbdeb66e73fa3",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "c7f57a5bc8ed2654ef1c785abe29e203208873b7a722e6e3ceb597e89a5e698d",
+          "size": 4428
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "ec98559f06c0756c7525541bd50883e4781592acffc099d4ba67bcff29319982",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "ea7ab5085316600e5bc272dbf94c0664b744138a09d3ba27025b56868622cff3",
+        "size": 1677
+      }
+    },
+    {
+      "clip": "sample_right_3633_mj",
+      "success": true,
+      "failures": [],
+      "completed": true,
+      "no_fall": true,
+      "stand_end": true,
+      "nominal_stand_s": 9.6,
+      "min_z_m": 0.695002707865,
+      "final_z_m": 0.754524173645,
+      "final_roll_rad": 0.0135941819086,
+      "final_pitch_rad": 0.0269926701933,
+      "left_force_n": 122.376631196,
+      "right_force_n": 204.69906853,
+      "forbidden_floor": 0.0,
+      "arm_torso": 0.0,
+      "faults": "",
+      "accepted": true,
+      "terminal_rule": "holosoma_stable_stand_v1",
+      "final_joint_error_max_rad": 0.16701071618399999,
+      "physical_stand_hold_s": 3.0599999999999987,
+      "support_max_slip_m_s": 0.00305092301316,
+      "preparatory_swing_force_max_n": 12.5245670408,
+      "plateau_arm_speed_rms_rad_s": 0.0654860679640459,
+      "plateau_arm_joint_drift_max_rad": 0.089060577107,
+      "evidence_dir": "single_support/logs/ddc_cpp_sim2sim/20261210_012813_438509355_sample_right_3633_mj",
+      "evidence": {
+        "controller.csv": {
+          "sha256": "022db46b4a36f7620e8669991e1290914a723b568894939f98caa9dab627a0f9",
+          "size": 3223739
+        },
+        "plant.csv": {
+          "sha256": "00282cf07eaff8a0550c2982e50ef047ebc7aa0a2bdae78b7887f9abb28e88b9",
+          "size": 4723378
+        },
+        "controller.log": {
+          "sha256": "02c3a5707134a790dfc77ab9c6c73c9d8d7c3fd1f405b6dfbeee28dc81028217",
+          "size": 5303
+        },
+        "plant.log": {
+          "sha256": "58f5844cdd84e9842d0f3ce250306d42c2b36e9ee352f2ec87352f0ca5c5620d",
+          "size": 295
+        },
+        "controller.yaml": {
+          "sha256": "992e3b539203d3ff50bac7276baad87dfb1b7f36065b6567f7355d3afb9f1595",
+          "size": 4428
+        },
+        "measurement_cutoff.tsv": {
+          "sha256": "a04de8426baa997552f454ccf57d795fb8aad868578ce896c1a6f48102bbe9cc",
+          "size": 37
+        }
+      },
+      "launcher_log": {
+        "sha256": "4b6444eff1d71d6715f689b1a2f75e78a61e8fa83953bdd40aa202863a278ff4",
+        "size": 1677
+      }
+    }
+  ],
+  "checkpoint_sha256": "7e2c2396355cc8ae5de51d3e17f68d8cfbb968abb88b211374d111fbd442803e",
+  "policy_sha256": "492ca0fb2ba2d174d30a062a779051b30eefae1f3eeb3ca5510122bc04dcbf83",
+  "motion_manifest_sha256": "96049156f972fc087f7740e485447ac8f95ddf92cda7d6d3284336ba5bd18f2b",
+  "selection_sha256": "0fda894c2f0465156788f71932c0aa625bf9489080a4d130235e125a41d2aa70",
+  "controller_sha256": "319f3baff1a2328fdb1cdf29fc18f38a48c37b1634b2c00cde252d7e2d4f8805",
+  "simulator_sha256": "acb476c32340f37058130950a77a1803e4bae9197f841394dda450bb99365707"
+}

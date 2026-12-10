@@ -1,0 +1,30 @@
+ServiceList 0
+ai_sport 0 0
+audio_player_service 0 0
+auto_test_arm 1 0
+auto_test_low 1 0
+bashrunner 0 0
+basic_service 0 1
+battery_guard 0 0
+chat_go 0 0
+dex3_service_l 0 0
+dex3_service_r 0 0
+emergency_stop 0 0
+g1_arm_example 0 0
+lidar_driver 1 0
+log_system 0 0
+motion_switcher 0 0
+net_switcher 0 0
+ota_box 1 0
+ota_pipe 0 0
+robot_state 0 1
+robot_type_service 0 0
+state_estimator 0 0
+unistore 0 0
+unitree_slam 1 0
+video_hub_pc4 0 0
+vui_service 0 0
+webrtc_bridge 0 1
+webrtc_multicast_responder 0 0
+webrtc_signal_server 0 1
+CheckMode (0, {'form': '0', 'name': 'ai'})

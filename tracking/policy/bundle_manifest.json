@@ -1,0 +1,583 @@
+{
+  "schema": "supermimic_tracking_deploy_bundle_v1",
+  "hardware_validated": false,
+  "controller_sha256": "6d1e9643d791565c2f160f927faaa59b7707df58784b96d2acf42d4143f30b78",
+  "files": {
+    "controller.yaml": {
+      "sha256": "a7a5e9c6e06a8125bf8a21070562dc8a314abe6ea678d0bee539be51b1ae6c7f",
+      "size": 3626
+    },
+    "params/config.json": {
+      "sha256": "81990dda4feca60cae681f4232bea7c10a126376661168ea63045db6f9f16ac9",
+      "size": 4740
+    },
+    "params/export_report.json": {
+      "size": 1337,
+      "sha256": "b770862b69be6a999d1dad0d716514ba8a0d59a6fbfaeee77d833f55cb1d163c"
+    },
+    "params/policy.onnx": {
+      "sha256": "b6b21b9bb8ba5fe055e64ea203142736d9e6a99ec17e9c91b4e77f9a4cb7ffb4",
+      "size": 28461174
+    },
+    "params/wbo_evaluation.onnx": {
+      "sha256": "573e8ee8695d277eec977f4ad1d7fcd05645857eac63d3d8918d237856a8461d",
+      "size": 4303104
+    },
+    "validation/native_replay.npz": {
+      "sha256": "a91ad84c3dd8072f3995ec87cde6a70511a87f551b5f6eedfb8f7aaaf3d02173",
+      "size": 877690
+    },
+    "motions/turn_jump_270_003__A059.npz": {
+      "sha256": "3dbbf6d1b62f4c6a10bcfd9ec181f31b0401e4186b6168b30b6121496d2cef9e",
+      "size": 181212
+    },
+    "motions/turn_start_jog_045_001__A035_M.npz": {
+      "sha256": "62fe897998549c11c285db4b0a2e56a73e0a9fc9a36ac13dfa12b81e0509a596",
+      "size": 310236
+    },
+    "motions/dance_basic_turn_v1_270_R_fast_002__A309.npz": {
+      "sha256": "900749de0c90e4b7077dc75ca6afdaf50fc9fb4c1b46bb68cbbb5c7c9290264f",
+      "size": 249308
+    },
+    "motions/dance_basic_turn_v1_180_R_002__A308.npz": {
+      "sha256": "29028aae9811cead121302ba82bd99c03b801c44acf1ae358e6313500d2450c4",
+      "size": 344284
+    },
+    "motions/turn_jump_0000_003__A028.npz": {
+      "sha256": "d0b3b9093e345a5f0e4ec2a39de604f9af01f20dfb0b8519bcf492f71307fbe4",
+      "size": 270812
+    },
+    "motions/dance_basic_turn_v2_360_R_fast_002__A310.npz": {
+      "sha256": "ba8e9507e02b2ad127b0b9cf0bcbbe3ede0baca207f2dda647944bb7429dc050",
+      "size": 290524
+    },
+    "motions/turn_start_jog_090_002__A036.npz": {
+      "sha256": "e6fa6aba0ea853fdb625976e5d985d4c6112640683ec4e5118cc6295ae04953a",
+      "size": 304860
+    },
+    "motions/turn_jump_000_004__A030.npz": {
+      "sha256": "68e04b45853a330886f1a41c8bc7c4d99a132743108ca91056d4c9031a2a03da",
+      "size": 272604
+    },
+    "motions/hurry_idle_hurry_turn_360_001__A170.npz": {
+      "sha256": "86e83f2a11b144c3160591a038132d0a785c3fd8f83bc862cc26cdd433b467b6",
+      "size": 292316
+    },
+    "motions/dance_basic_turn_v2_180_R_002__A310.npz": {
+      "sha256": "63837a0ab13009fd62d2262464364d2ea202aacfad851fb6ef20d36ece8ef041",
+      "size": 301276
+    },
+    "motions/dance_basic_turn_v2_270_R_003__A308.npz": {
+      "sha256": "84895d61ea5120bdee684b570b71de3cc53a012792210ff648758a9f3ec79bea",
+      "size": 335324
+    },
+    "motions/dance_basic_turn_v1_180_R_fast_001__A308.npz": {
+      "sha256": "4355837d4c20f028b92861502da784235c3d6e4187fcbf263999aaf88f5cc1bb",
+      "size": 313820
+    },
+    "motions/injured_R_leg_turn_jog_270_001__A173.npz": {
+      "sha256": "edee1e031b53233f83bb81c19c788f8bc1477c959bfa02a3b8740e258e0cbb89",
+      "size": 356828
+    },
+    "motions/turn_jump_0000_003__A024.npz": {
+      "sha256": "e76a58601190a63a3a9cb816528ed87c4c05894edf8cad2e600bd40414bdf981",
+      "size": 213468
+    },
+    "motions/turn_jump_270_002__A059.npz": {
+      "sha256": "0c13bd7b8276d87cf85c8cbc18706fe7e5942f6a56a61165802ee5768da693bb",
+      "size": 197340
+    },
+    "motions/turn_jump_360_002__A063.npz": {
+      "sha256": "419f59ff84a6377a85b2430853df680e6034695ba60b4938e8d0f971cf20a4d2",
+      "size": 157916
+    },
+    "motions/Turn_Start_Jog_0135_001__A017.npz": {
+      "sha256": "87e6b3e8ba83de6619dda76eb902e1fc6a7dd8f18f377a3fea95d9948b1fff57",
+      "size": 8623324
+    },
+    "motions/turn_high_jump_270_R_opt_2_001__A478.npz": {
+      "sha256": "a16818e6a113d7bdbd5970b69bd57b988ddc5c0ae3b01229c71d960c194050cb",
+      "size": 392668
+    },
+    "motions/turn_jump_270_R_005__A237.npz": {
+      "sha256": "4ec3023b7118110171fae7a6bac784bfc93999e4e28cb2a65a66ae1f68131e91",
+      "size": 174044
+    },
+    "motions/dance_basic_turn_v2_360_R_001__A310.npz": {
+      "sha256": "5c50127e2eff0cc9875ad1984a22938633cc7e6afb128ac905b87760160efc84",
+      "size": 376540
+    },
+    "motions/turn_high_jump_360_R_opt_1_004__A478.npz": {
+      "sha256": "59a32f446fcd0e79a46f963b1acbff2138ef910e73e054483a332262be33d8ec",
+      "size": 286940
+    },
+    "motions/dance_basic_turn_v2_180_R_loop_001__A322.npz": {
+      "sha256": "d2c8c9e8be661939444112ac0e0a5a60ca9c84281610ada4d44edb1f63d39073",
+      "size": 761820
+    },
+    "motions/idle_vigilance_loop_R_001__A503.npz": {
+      "sha256": "bdc2d88249289a8ad96b22606a32d53c6df881f3b38be864411f38c629d173b8",
+      "size": 668636
+    },
+    "motions/turn_jump_360_002__A094.npz": {
+      "sha256": "a119b5cff127b6dd4f6cde915ef13c755a17b857b4d77bcc770fb2d1cc8af49e",
+      "size": 236764
+    },
+    "motions/turn_jump_360_R_003__A235.npz": {
+      "sha256": "38211ed813307514c47966cdbdb27f8f75df4f0ec67619b873897045a439c623",
+      "size": 163292
+    },
+    "motions/walk_ff_loop_270_R_turn_walk_360_R_point_dir_vertical_right_hand_head_180_head_front_R_003__A476.npz": {
+      "sha256": "8834291e4897dbee42759ab86fdef2bf354dea9c0b215bdc2f902fd84dbe931f",
+      "size": 704476
+    },
+    "motions/jog_avoid_bump_spin_270_R_013__A184_M.npz": {
+      "sha256": "b3c341f583e46f3ab0e0ff4c91bb840b8dd77a6d3a5361bbc385d74811aff8e4",
+      "size": 779740
+    },
+    "motions/turn_jump_000_003__A029.npz": {
+      "sha256": "068955381d40e51f6d81d065ca76c49b3da5f15e917ec36fa568e13263b81b94",
+      "size": 236764
+    },
+    "motions/hurry_idle_hurry_turn_360_003__A169.npz": {
+      "sha256": "373e509554807a5cfe5f62bc6b0a7c548943cb69527b77a604015f770b3dcd31",
+      "size": 277980
+    },
+    "motions/turn_jump_360_R_003__A218.npz": {
+      "sha256": "73961669397ca6b522ec03173c522052b8e65a16fb6c70747417030f28c46502",
+      "size": 202716
+    },
+    "motions/turn_jump_360_R_002__A235.npz": {
+      "sha256": "7801a63bec5ee6d587b01484562c33e04c82fb1c39bdd7d7274dc70979ff36bf",
+      "size": 183004
+    },
+    "motions/jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A478.npz": {
+      "sha256": "516afd1c1416f02c497123758a4ace2f837d550e119347c38e291d08c22c4424",
+      "size": 623836
+    },
+    "motions/turn_jump_360_001__A063.npz": {
+      "sha256": "77169fe7c9e34827f888e3c94ca3d7706483c02f4573fe585ed30f9e02430c9e",
+      "size": 193756
+    },
+    "motions/dance_basic_turn_v2_180_R_fast_001__A310.npz": {
+      "sha256": "3cbd217eccd981d2cbcd492a7fd1894209f08f305c61893624f7ccee6c8f3c3e",
+      "size": 385500
+    },
+    "motions/dance_latino_chase_mambo_pivot_R_fast_001__A313.npz": {
+      "sha256": "4f459db42ee1c4b106f66a755632dc837b225ee91ff73ed9c8cff1ea711b3e77",
+      "size": 731356
+    },
+    "motions/turn_start_jog_0090_002__A028.npz": {
+      "sha256": "028367b8367f1e987f1dd000011d421e30e6e4b673bb323c2e13da1d9994554a",
+      "size": 301276
+    },
+    "motions/turn_jump_360_003__A093.npz": {
+      "sha256": "b82aaea65e238e1ab31416d58232d2f88d9b3c21e03443e69258df9345430415",
+      "size": 229596
+    },
+    "motions/turn_jump_045_002__A036.npz": {
+      "sha256": "17558c16c60ee7b288c043afb12bf6d60306cf968230469f0c3389c43e60cf5c",
+      "size": 181212
+    },
+    "motions/injured_R_leg_turn_jump_360_R_002__A349.npz": {
+      "sha256": "5df1232e49e55797f2d2633af2fa586918c4f8dc4dcdaf873682604a21eab1d8",
+      "size": 217052
+    },
+    "motions/turn_jump_0045_005__A024.npz": {
+      "sha256": "838a754c8c712804eb2ea78463d389ebe7240d01cdcd18876b842cd26dba0828",
+      "size": 238556
+    },
+    "motions/turn_jump_360_R_004__A255.npz": {
+      "sha256": "60ad911f5a1868f1f2c833035d6299fc45697efd62cf6255c87a0a261698c8f6",
+      "size": 245724
+    },
+    "motions/injured_R_leg_turn_jump_360_R_001__A230.npz": {
+      "sha256": "73d51844bc1dd30cab411d8039e753a2b4a7ae378332fab6afc3ebd22a868b6e",
+      "size": 263644
+    },
+    "motions/dance_basic_turn_v2_270_R_loop_001__A324.npz": {
+      "sha256": "cfdd21c3e9c776be1166fb2acb3caf021f13aa2269c2c3138ba60bfbb167c6dc",
+      "size": 627420
+    },
+    "motions/turn_jog_270_001__A094.npz": {
+      "sha256": "eb81771f7f751dad2b3f3f575f11406e478db5559fb61bc450c28e7d109163e4",
+      "size": 236764
+    },
+    "motions/turn_jump_270_002__A096.npz": {
+      "sha256": "66395fea433d8948961a9ef97a4d6347f6e3b4857bb103aea266929165440ec1",
+      "size": 209884
+    },
+    "motions/turn_jump_000_005__A030.npz": {
+      "sha256": "1c9294f8b1fecb0bcedc0dfeb1449301541a5858ba6cef48f7ee5dda2029170b",
+      "size": 260060
+    },
+    "motions/turn_jump_045_003__A036.npz": {
+      "sha256": "90a9df5198527f2018ec1f9d53ed319a09a3dd22b31bd36361ed27315ee94e0d",
+      "size": 163292
+    },
+    "motions/dance_vouge_pivot_walks_180_R_fast_002__A316.npz": {
+      "sha256": "8dec1b35b14ce969842813e9e071aab58e82eab8b0e8619ac322dfadd54042dd",
+      "size": 790492
+    },
+    "motions/turn_jump_0045_004__A022.npz": {
+      "sha256": "e49a8447cc22a898c25916a7097c075a1841e9f6724b82272450d79a2a03b193",
+      "size": 355036
+    },
+    "motions/turn_jump_360_R_002__A266.npz": {
+      "sha256": "2f660f45018cd3e1e4f88a0dc012ec896498e6c35c2904be85b6059a6eaf9863",
+      "size": 224220
+    },
+    "motions/turn_jump_360_003__A059.npz": {
+      "sha256": "3015586a2449a75f6170c8663b5c12dcebf25fe993d84fa2c9c4c6081ffbc206",
+      "size": 179420
+    },
+    "motions/turn_jump_360_R_002__A214.npz": {
+      "sha256": "05cabc8d54f3a75194d235130fafe711f432c214c4e7de215e3789f75f96e106",
+      "size": 226012
+    },
+    "motions/injured_R_leg_idle_turn_360_004__A169.npz": {
+      "sha256": "09eae2ee8370733341857729d8534db773438d7829949d9474039a33f1699ccf",
+      "size": 579036
+    },
+    "motions/turn_walk_270_R_jog_ff_loop_225_R_point_dir_vertical_right_hand_360_head_front_R_001__A485.npz": {
+      "sha256": "e27014cd34d25fe9912461807d17332e3ce2e4fd4923b8cb035c17f217d2b053",
+      "size": 632796
+    },
+    "motions/dance_basic_turn_v2_180_R_002__A309.npz": {
+      "sha256": "2ee56e4343dce7a75bddf1e243073788fe2881e962ab9c66ce00cc7677e76eee",
+      "size": 326364
+    },
+    "motions/fancy_spin_R_001__A431.npz": {
+      "sha256": "3623201f9f4e5438ff4ea6f3a6fccb8178247981b0289f13a18f1fc9d346a6a0",
+      "size": 618460
+    },
+    "motions/hurry_idle_turn_360_R_004__A281.npz": {
+      "sha256": "aa884f80fb5ba276aaae806ebed6323b99c2c5e98435ec5e7574db03b4691f8b",
+      "size": 475100
+    },
+    "motions/turn_jump_360_002__A066.npz": {
+      "sha256": "b005688ef6da60ff0f9ed136f2e8e3513b75a389aab06cbd6bb4964c6d1ef52a",
+      "size": 179420
+    },
+    "motions/dance_basic_cross_turn_full_R_002__A308.npz": {
+      "sha256": "722d6426ac8459253c86b38e47c5ff5dfac643afdf32654b3e57d04cedc29c63",
+      "size": 371164
+    },
+    "motions/high_jump_full_turn_R_opt_1_002__A478.npz": {
+      "sha256": "bdbf9d4b37e2cb07b048f749365db126eb4140eb94142ea99a4e9e1bfc1ff27c",
+      "size": 299484
+    },
+    "motions/Turn_Start_Walk_0225_001__A017.npz": {
+      "sha256": "35962d74400abb01b1709fbc7b5d5ed88bc0c2b96ca31311ab4609319f0f13f5",
+      "size": 709852
+    },
+    "motions/jog_avoid_bump_spin_270_R_003__A413.npz": {
+      "sha256": "fb0efc31f4bbc55d0e10d0ae5a3b7559bbd68d20329bd0b7874058b306b66219",
+      "size": 478684
+    },
+    "motions/turn_jump_045_001__A034.npz": {
+      "sha256": "00e2a89a9deef9dab6e59f45181a2e8d33425ca6eb0bd3a6b34cc2e2d56c5d5f",
+      "size": 252892
+    },
+    "motions/turn_jump_045_004__A033.npz": {
+      "sha256": "60e9b21cca71171377f57d66d97d911ff17c99bd122bb85d662c1e0f75a9ab62",
+      "size": 181212
+    },
+    "motions/turn_jump_000_002__A033.npz": {
+      "sha256": "37470b525782c10b3cb8216509594a66f4d62b69635747f57ad69c707914730e",
+      "size": 233180
+    },
+    "motions/turn_start_walk_0000_003__A022.npz": {
+      "sha256": "ca4bb9774df47fa735406b12fdaa4f05521667d9c223addd43ae48a47e0ab73f",
+      "size": 304860
+    },
+    "motions/dance_basic_turn_v2_270_R_loop_fast__A324.npz": {
+      "sha256": "ae0b56f5fe8dd049befec3b88a45273d86d56c6302971e24a8ceda6f17869750",
+      "size": 415964
+    },
+    "motions/turn_jump_360_R_003__A234.npz": {
+      "sha256": "bd7e1cfff8381f0689e32587012ea08791be0a1739c0ffeed1b3607f210d4d39",
+      "size": 163292
+    },
+    "motions/turn_jump_045_001__A036.npz": {
+      "sha256": "b2f7a9cdc52b3c3fc5ce88d988873570401f5c52a573ce47261828606f0232c7",
+      "size": 156124
+    },
+    "motions/turn_start_jog_000_003__A041.npz": {
+      "sha256": "d0d4eb65395b97f9f077ee45c93062400e2a527ddf2f236db08e403127b20a84",
+      "size": 333532
+    },
+    "motions/Turn_Start_Walk_0315_001__A020.npz": {
+      "sha256": "d05ca1a422181f1884046e6b845ce231389e75e7e599f44a631630f42177d204",
+      "size": 616668
+    },
+    "motions/big_light_two_hands_hold_long_R_001__A508.npz": {
+      "sha256": "d50596dce2327403855b00bfc49f1f481f87a15932163861057c20b39f495977",
+      "size": 3073500
+    },
+    "motions/dance_basic_turn_v1_270_R_002__A307.npz": {
+      "sha256": "645610b6a2a0243a16f413ec7790e9c4e25d57e9c4ce98b2a24982b0cd7d6a45",
+      "size": 335324
+    },
+    "motions/injured_R_leg_turn_jump_360_R_003__A230.npz": {
+      "sha256": "49082fd78b1bc56d05ecf1a1e8452c595a2e13dc639e129742a2cfcd2f86652a",
+      "size": 175836
+    },
+    "motions/manifest.yaml": {
+      "sha256": "8090dba3aeaea98ecb8d29547aa59e154c21d637af810fdf6e65aae7669e61bc",
+      "size": 11982
+    },
+    "motions/turn_jump_270_003__A183.npz": {
+      "sha256": "e0896ae1148c6259980156c4136abf12967ccdc156e04c84dabf860b0e136c10",
+      "size": 175836
+    },
+    "motions/dance_basic_turn_v2_270_R_fast_001__A308.npz": {
+      "sha256": "356324c8a61baf2cf4241e9c7491a25bcb06dbfe1e7105279c4754b4c78ab20d",
+      "size": 317404
+    },
+    "motions/turn_jump_0000_003__A026.npz": {
+      "sha256": "a1c2624a4090e3bc3047dd024cbf7efd95b9bc32e79c54d946cb29824456d715",
+      "size": 202716
+    },
+    "motions/dance_basic_turn_v2_270_R_loop_fast__A323.npz": {
+      "sha256": "02f45eebbba20134a5af14b2b00a55484ce98e675c32a2cd093299bdea2bdce4",
+      "size": 711644
+    },
+    "motions/injured_torso_turn_jump_360_R_002__A229.npz": {
+      "sha256": "dc489c415497f8327a1c1da55508744834dd49727d7f92d9f670b801da481424",
+      "size": 204508
+    },
+    "motions/walk_01.npz": {
+      "sha256": "05812c93ea9dfb63410111b6de4561093f482a49c9fd12fdc7f03d6a4d495535",
+      "size": 740316
+    },
+    "motions/dance_basic_turn_v1_180_R_loop_fast_003__A325.npz": {
+      "sha256": "aff8f0f542469a9879cd027643f606baf4f542db6a1a9c48083210b648fca03a",
+      "size": 641756
+    },
+    "motions/turn_jump_045_002__A033.npz": {
+      "sha256": "4eecf7a3572a958bece593228d39263683c504c9fa19e309b9806f2cfa3ea110",
+      "size": 186588
+    },
+    "motions/turn_walk_360_003__A094.npz": {
+      "sha256": "6150dda5eeb10791aa101931acddcc4a10b5d8d1d33c88d4b0c23e77d1cac4df",
+      "size": 328156
+    },
+    "motions/motion_manifest.json": {
+      "sha256": "aef5c8a4a2cc43817fc47ca97f146b3c401098dad288399d18b8f351d0a78bf4",
+      "size": 103882
+    },
+    "motions/turn_jump_0000_002__A028.npz": {
+      "sha256": "d9b9745b31b6fbd4a194b8fc5892437b3b36177d6e50fc53411a099e5a34587c",
+      "size": 281564
+    },
+    "motions/turn_jump_270_R_002__A218.npz": {
+      "sha256": "670e176f93d73b594cd98907cc2485fdf3a14dccac948e3c377fb062d38992ef",
+      "size": 154332
+    },
+    "motions/neutral_turning_around_R_001__A119.npz": {
+      "sha256": "6711715d2086afd60b14412228369003045b92551c15c89c15f53eb6bcb383c6",
+      "size": 276188
+    },
+    "motions/dance_basic_cross_turn_full_R_001__A309.npz": {
+      "sha256": "1cc15a2d4b6519bd24136f5bd06baf2f818578442bdeea9d6505cad73d643a11",
+      "size": 294108
+    },
+    "motions/dance_basic_turn_v2_360_R_001__A308.npz": {
+      "sha256": "5eec5e2acec6292f2473e1d9531cb2b1ebe67905b94c7738ec6d1b8922095e07",
+      "size": 335324
+    },
+    "motions/turn_jump_360_R_003__A236.npz": {
+      "sha256": "9d329118a164e45f442ffdf201639489a6e99cab8d41d3be25d03bb9f82ae7a2",
+      "size": 163292
+    },
+    "motions/injured_torso_turn_jog_360_R_001__A218.npz": {
+      "sha256": "ce6e1188cf7af9ebff855e852cddebf3d2bae55b7731b70013b41cf3e65934c5",
+      "size": 432092
+    },
+    "motions/turn_high_jump_360_R_opt_1_003__A478.npz": {
+      "sha256": "ab87d5aed051e8b320defa612d111c0881df3bf87392cc1e237d7b3155ff26c0",
+      "size": 249308
+    },
+    "motions/turn_start_walk_0000_003__A021.npz": {
+      "sha256": "64d9d9e327bc272578ac0770e9b12b5f032a5c297598ae66feba9270202afc25",
+      "size": 310236
+    },
+    "motions/jog_ff_start_360_R_wave_right_hand_000_R_turn_jump_360_R_002__A479.npz": {
+      "sha256": "6a13f9412ebd60ca4ed5097bff6c4f3ea251557bfb730a7a10d45b1d472053cd",
+      "size": 783324
+    },
+    "motions/turn_jump_045_003__A042.npz": {
+      "sha256": "1343ff230d68b6910f26bfb68db24506c43961146f2435d05bb88bbd46a78298",
+      "size": 215260
+    },
+    "motions/injured_torso_turn_jump_360_R_003__A231.npz": {
+      "sha256": "72beefc650a01b67755786c2bec549c3c66f5c2bdd3c8dbb7ad783261148a6ba",
+      "size": 272604
+    },
+    "motions/injured_R_leg_turn_jump_360_R_002__A233.npz": {
+      "sha256": "723fc4594bb56e39f8632c08fce75954d60bc43d6b3395662135a5476a99280d",
+      "size": 209884
+    },
+    "motions/hurry_idle_hurry_turn_360_R_003__A189.npz": {
+      "sha256": "ebdf4a6cc7263b90d54d5c4787d340318303340d5aed437c1bc3efc3af2d655c",
+      "size": 478684
+    },
+    "motions/dance_basic_turn_v2_180_R_fast_002__A310.npz": {
+      "sha256": "bd1eedf03be22a7030d1407846f573cf9c0e05cb1ffe773c15e4415bf3867589",
+      "size": 263644
+    },
+    "motions/hurry_idle_turn_360_R_003__A281.npz": {
+      "sha256": "eba7f385d89ee4ef7ecdd1a5aa929e7982b9ac7578ec985ad59688e87117bdd5",
+      "size": 421340
+    },
+    "motions/hurry_idle_hurry_turn_270_002__A171.npz": {
+      "sha256": "ed7ede36a5675dd28045ff9672c9645599fe6954d9ab23d30375bf0d7b666808",
+      "size": 258268
+    },
+    "motions/injured_R_leg_turn_jump_360_R_001__A229.npz": {
+      "sha256": "65aae45064c0cde1fa1c3d1435eb6a74d0b05b30e448910fc79b42f327ab2dc1",
+      "size": 261852
+    },
+    "motions/injured_R_leg_turn_jog_360_002__A173.npz": {
+      "sha256": "c95bed1816aa89642724f07920f015b057ab7600b0d47eed716d238b0a357554",
+      "size": 310236
+    },
+    "motions/turn_jump_360_002__A059.npz": {
+      "sha256": "3ef65a68ce2ca7f5541b0fccbbb523068b1c27fc5b5286d9274edf533cd9a713",
+      "size": 200924
+    },
+    "motions/hurry_idle_hurry_turn_270_003__A171.npz": {
+      "sha256": "fd9c0c32890de349f424e889d202ac3306d00c1501156a26acbe8182ce168483",
+      "size": 247516
+    },
+    "motions/hurry_idle_hurry_turn_270_003__A170.npz": {
+      "sha256": "0984b64e82466c034c7ba68e0a4c9058f5297f9f3f6594d21a36dc955214ef32",
+      "size": 247516
+    },
+    "motions/dance_basic_turn_v1_270_R_002__A308.npz": {
+      "sha256": "75c320cacba201c51f03e2856f14b98f7959e9df427bd4d74c68563de60aecb0",
+      "size": 333532
+    },
+    "motions/jog_avoid_bump_spin_270_R_001__A413.npz": {
+      "sha256": "39d861176582cfd16c3c5f0c44a69d5e047b10dd392a097b51add63f44c0cbcf",
+      "size": 392668
+    },
+    "motions/neutral_turning_around_R_003__A097.npz": {
+      "sha256": "0d53f168c2e3f92ba23419af40736cc095484070014ac6bb3db9ee79ae4dd2cf",
+      "size": 317404
+    },
+    "motions/turn_walk_360_003__A095.npz": {
+      "sha256": "01e79cd6bb2f02ef98e06688aacdfc00c3a03c8c803a3a97e8286e9ac57db238",
+      "size": 322780
+    },
+    "motions/dance_basic_turn_v1_180_R_fast_002__A310.npz": {
+      "sha256": "00e4b419b3c7d9877b7fc2470d5b25148f5ad57a8db2f2b867717152443e6519",
+      "size": 290524
+    },
+    "motions/hurry_idle_hurry_turn_270_003__A169.npz": {
+      "sha256": "4cf906dd56b6e72da3832d4f649a4c95900bc1c5b43cc76f57a30ca5d9597df0",
+      "size": 247516
+    },
+    "motions/dance_basic_turn_v1_180_R_001__A308.npz": {
+      "sha256": "a85292122106670d280c83ca679a084132d517c5435a4040dc66e86b2d22c047",
+      "size": 317404
+    },
+    "motions/pass_beer_R_002__A533_M.npz": {
+      "sha256": "77e7893e98a8109c19b0294db302afdc3d4c719da5ea7e6af8e2692237ed0dd7",
+      "size": 469724
+    },
+    "motions/turn_jump_270_R_005__A238.npz": {
+      "sha256": "531312d60b443b24ad19284d10e91ae0829def383ba585cde28259ca6620062a",
+      "size": 197340
+    },
+    "motions/turn_jump_0045_004__A021.npz": {
+      "sha256": "05f53ce2ccdbd91137a9c29050bf78c18295b7ca568008ec83d0c85e8f44d4f4",
+      "size": 308444
+    },
+    "motions/Turn_Start_Walk_0225_001__A019_M.npz": {
+      "sha256": "92fc4f2e7645c30b0e6c47e29ac948a2f75c058a4300fb338305ad2dc4c7caed",
+      "size": 903388
+    },
+    "motions/dance_basic_turn_v1_360_R_004__A309.npz": {
+      "sha256": "64e98ff3821d2789de32e5c084c3946f15d3868f5d34f1370527f833f69de81c",
+      "size": 308444
+    },
+    "motions/injured_torso_turn_jump_360_R_002__A231.npz": {
+      "sha256": "15f397ced8d6b6e902ecc26aad8fdd3cc3452120a36e9e035b4d460475730780",
+      "size": 421340
+    },
+    "motions/dance_vouge_pivot_walks_180_R_004__A316_M.npz": {
+      "sha256": "96c6388dadfdfaa2bf7819726430a2180570b9d1ffefbc5c304ecd19a1ee5cd2",
+      "size": 896220
+    },
+    "motions/dance_basic_turn_v2_360_R_fast_002__A308.npz": {
+      "sha256": "f79d64aba51b01941ac0505e74a073174bff49afe62223349bc8f98ee076ab72",
+      "size": 276188
+    },
+    "motions/turn_start_jog_0045_003__A022.npz": {
+      "sha256": "afe996e44b08fed283f2f88914ea1942cf5a8226abe066ffe3a5e789d112d16b",
+      "size": 297692
+    },
+    "motions/hurry_idle_hurry_turn_360_R_002__A190.npz": {
+      "sha256": "7ba4807a8f8ff32c2b61477046ade7bdc88cfe32060269ad4c77845526659134",
+      "size": 485852
+    },
+    "motions/dance_basic_cross_turn_360_R_002__A308.npz": {
+      "sha256": "746e50aaae8ff2421123e08e82dd2d633e524b05337e3c9157345184447d59af",
+      "size": 245724
+    },
+    "motions/turn_jump_360_001__A065.npz": {
+      "sha256": "80e7ce0109c54f84d3d3b7b515d3a8cba6167a80b068c82f64673b9864c2cbeb",
+      "size": 240348
+    },
+    "motions/dance_basic_cross_turn_360_R_001__A306.npz": {
+      "sha256": "9da99372dbc3752ccce29aaa928f715d336c9e0d47decd10b0ebba6e2b94c463",
+      "size": 208092
+    },
+    "motions/dance_basic_turn_v2_270_R_fast_002__A308.npz": {
+      "sha256": "7aedd5a476f6273fb05fa8b65a754acf879bae9c3fb7cd58a66adbbbd99ad2a8",
+      "size": 320988
+    },
+    "motions/dance_basic_turn_v1_180_R_001__A310.npz": {
+      "sha256": "763525ce7bada0f27b8239d395f90fa487d943d2578643872e13b6f01edf27a1",
+      "size": 312028
+    },
+    "motions/dance_vouge_pivot_walks_180_R_fast_002__A319.npz": {
+      "sha256": "273a8c535ae3ba65a17358cc59ada0dce63e4bf4c2d38e3ec421cce635346a2d",
+      "size": 428508
+    },
+    "motions/injured_torso_turn_jump_270_R_002__A231.npz": {
+      "sha256": "040e34bfb78de2c48ed9be7a23e2d4f22a4432e8f3190d7c07499724ba75f538",
+      "size": 344284
+    },
+    "motions/turn_jump_360_R_002__A419.npz": {
+      "sha256": "973679e477e4a0a16c0b5eb26a3c20abb2827d3e9381f159f5679a721d87fb71",
+      "size": 202716
+    },
+    "motions/turn_jump_0000_004__A024.npz": {
+      "sha256": "2d3260f3c31ae1860f1d824efec7efba57c1569e5f59e35942fe39424a14ed70",
+      "size": 261852
+    },
+    "motions/hurry_idle_hurry_turn_360_002__A171.npz": {
+      "sha256": "5c1c8db7dac7022161d406924cd7ad87dbee7cce62c1d9762ff23367f3c39d56",
+      "size": 292316
+    },
+    "motions/injured_R_leg_turn_jump_270_R_003__A231.npz": {
+      "sha256": "feaf06b7655e4cd2ed3404421f333c2feb33d2bbe0b5a4524b983f6fdbc6494c",
+      "size": 304860
+    },
+    "motions/turn_start_jog_0000_002__A036.npz": {
+      "sha256": "edfb8eb210a6581a987bbb5cfcedae0f44d11055cae802d09e603c5e946bc062",
+      "size": 281564
+    },
+    "motions/dance_basic_cross_turn_360_R_fast_001__A308.npz": {
+      "sha256": "139fb4ea09677fa6e223dbbc4517bfa4dc0f3f0f057d4663ad56f9b71487f95f",
+      "size": 211676
+    },
+    "motions/hurry_idle_hurry_turn_360_003__A171.npz": {
+      "sha256": "5ed2a3f02d83b664574e532bbbd00783580c4186f75c678a47aad81eed87b109",
+      "size": 277980
+    }
+  }
+}

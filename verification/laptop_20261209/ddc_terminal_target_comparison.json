@@ -1,0 +1,21 @@
+{
+  "nominal_q_equal": true,
+  "clip_results": [
+    {
+      "clip": "sample_left_5924_mj",
+      "worst_joint": "left_ankle_pitch_joint",
+      "nominal_rad": -0.363,
+      "measured_rad": -0.184017433616,
+      "command_target_rad": -0.165954232216,
+      "pvt_target_rad": -0.165954232216
+    },
+    {
+      "clip": "sample_right_8511_mj",
+      "worst_joint": "left_ankle_pitch_joint",
+      "nominal_rad": -0.363,
+      "measured_rad": -0.207062360042,
+      "command_target_rad": -0.19089859724,
+      "pvt_target_rad": -0.19089859724
+    }
+  ]
+}

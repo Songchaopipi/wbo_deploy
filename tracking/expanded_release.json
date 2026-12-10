@@ -1,0 +1,31 @@
+{
+  "candidate_evaluations": 241,
+  "candidate_prepared": 313,
+  "novel_dynamic_passes": 125,
+  "original_passes_included": 11,
+  "playable_clips": 136,
+  "high_dynamic_reference_wz_rms_min": 1.274230593895995,
+  "high_dynamic_reference_wz_rms_median": 2.1129010789295624,
+  "high_dynamic_reference_wz_rms_max": 5.107089704312124,
+  "physical_min_pelvis_height": 0.506898865162,
+  "max_abs_roll_pitch_deg": 48.78138474268614,
+  "families": 58,
+  "pass_by_class": {
+    "jump/hop/leap": 59,
+    "other turn": 61,
+    "spin/pivot": 5
+  },
+  "pass_by_source_category": {
+    "dances/dancing": 33,
+    "locomotion/advanced_locomotion": 6,
+    "locomotion/basic_locomotion_neutral": 57,
+    "locomotion/basic_locomotion_styles": 25,
+    "locomotion/complex_actions": 4
+  },
+  "pass_by_simulator_sha256": {
+    "4ec923aaf62b137cb100d711f202126cae31099478f6278b9574e7436ff04616": 57,
+    "d41068510f351a7433784de8f653a04e333e618105e3e8ec01ddf3f7fa181719": 68
+  },
+  "controller_sha256": "fc14fade67330a299a1bdb03331dca3c8ff9bb65e9f5ee6d3d72eea303b2912e",
+  "hardware_validated": false
+}

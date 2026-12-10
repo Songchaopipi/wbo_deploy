@@ -1,0 +1,54 @@
+{
+  "clips": [
+    {
+      "clip": "sample_left_mirror_3633_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/val/sample_left_mirror_3633_mj.npz",
+      "file_sha256": "cc1485766773e43a01862d0962eb82e2343df778fc742fec1193d8ef0fd73e07"
+    },
+    {
+      "clip": "sample_left_mirror_735_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/train/sample_left_mirror_735_mj.npz",
+      "file_sha256": "6504b8055a86728ab0b9e31096346fae198aa38907e8b541d69ac3f0523efe93"
+    },
+    {
+      "clip": "sample_left_mirror_3507_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/test/sample_left_mirror_3507_mj.npz",
+      "file_sha256": "09a51a74e7d32c9e9bedcebdfef7afeb089e410ae3920a29163b9d2527131859"
+    },
+    {
+      "clip": "sample_left_mirror_6542_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/train/sample_left_mirror_6542_mj.npz",
+      "file_sha256": "d7909842726e4a7ffb410b0c508ba6b24c914e9d6992ba729b41f556bcce08b4"
+    },
+    {
+      "clip": "sample_left_mirror_8470_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/train/sample_left_mirror_8470_mj.npz",
+      "file_sha256": "f0e69b9578e64fe0be7f6436b4a39333f0aa811dfd96dc7daba2f890ba6e69a7"
+    },
+    {
+      "clip": "sample_left_mirror_723_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/test/sample_left_mirror_723_mj.npz",
+      "file_sha256": "f75cc1a993a1c87b2f49744801799a702bc6b55d7a65905dd64ceaf95ab5a1d3"
+    },
+    {
+      "clip": "sample_left_mirror_4471_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/train/sample_left_mirror_4471_mj.npz",
+      "file_sha256": "6bfabc01021a33e3253d0906ecafd2f99654d281ca1be12855861564a4a1f99e"
+    },
+    {
+      "clip": "sample_left_mirror_6769_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/train/sample_left_mirror_6769_mj.npz",
+      "file_sha256": "84e48acbd274f5e8128e43b9bc9c09ee340d5dfa33a9ecb25e9ddd9e76fc78b3"
+    },
+    {
+      "clip": "sample_left_mirror_6620_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/train/sample_left_mirror_6620_mj.npz",
+      "file_sha256": "f0ff28efcebfa8a16b62fcfd60ac8a5ef9b2592a9d5b81ea447d9294a42f025f"
+    },
+    {
+      "clip": "sample_left_mirror_7311_mj",
+      "source": "/home/songchao/tase_WBO_RL_round5/checkpoints/hw1/single_support/mirrored_references/train/sample_left_mirror_7311_mj.npz",
+      "file_sha256": "31be5d5ad24b76aa5dae78c4334044895b82db8eb56bb64018c6f954929cff12"
+    }
+  ]
+}

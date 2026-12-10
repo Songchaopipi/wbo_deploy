@@ -1,0 +1,209 @@
+policy_dir: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+clips_dir: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225336_23105/fancy_spin_R_001__A431/motions
+clips_manifest: manifest.yaml
+safety:
+  require_held_deadman: false
+  state_timeout_s: 0.1
+  policy_timeout_s: 0.1
+  policy_startup_timeout_s: 0.5
+  require_tick_progress: true
+  max_joint_velocity: 35.0
+  max_base_angular_velocity: 20.0
+  max_temperature: 80.0
+  max_target_velocity: 8.0
+  damping_kd: 3.0
+FSM:
+  _:
+    Passive:
+      id: 1
+    FixStand:
+      id: 2
+    Wbc_Tracking:
+      id: 3
+      type: WbcTracking
+  Passive:
+    transitions:
+      FixStand: LT + up
+    kd:
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+  FixStand:
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + A
+    kp:
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 200
+    - 200
+    - 200
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    kd:
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 5
+    - 5
+    - 5
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    ts:
+    - 0.0
+    - 0.02
+    qs:
+    - []
+    - - -0.08587142825126648
+      - 0.11942574381828308
+      - 0.23398838937282562
+      - 0.2929481863975525
+      - -0.23029789328575134
+      - -0.09398166835308075
+      - -0.09374576807022095
+      - -0.12801310420036316
+      - -0.32282373309135437
+      - 0.2828991413116455
+      - -0.19876046478748322
+      - 0.06494731456041336
+      - 0.03019501455128193
+      - 0.003826155560091138
+      - 0.1312611699104309
+      - -0.0915067121386528
+      - 0.41077113151550293
+      - -0.7417492270469666
+      - 0.9141190648078918
+      - 0.41943761706352234
+      - -0.12040593475103378
+      - -0.0043371254578232765
+      - -0.22956930100917816
+      - -0.41492921113967896
+      - 0.9573802351951599
+      - 0.9267862439155579
+      - -0.23279492557048798
+      - -0.014624261297285557
+      - 0.05676892027258873
+  Wbc_Tracking:
+    auto_play_on_entry: true
+    transitions:
+      Passive: LT + B.on_pressed
+    clip_next: RT + right.on_pressed
+    clip_prev: RT + left.on_pressed
+    clip_play: A.on_pressed
+    clip_stop: X.on_pressed
+    deadman: ''
+    clip_getup: ''
+    clip_liedown: ''
+    pose_clips: {}
+    time_start: 0.0
+    end_state: Passive
+    terminal_hold_s: 0.5
+    terminal_timeout_s: 3.0
+    initial_pose_tolerance: 0.6
+    max_reference_tilt_error: 0.9
+    policy_dir: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+    clips_dir: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225336_23105/fancy_spin_R_001__A431/motions
+    clips_manifest: manifest.yaml
+    policy_backend: supermimic_tracking
+    pd_torque_clipping:
+      enabled: true
+      fraction: 1.0
+      joint_max_torque:
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 50.0
+      - 50.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0

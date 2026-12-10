@@ -1,0 +1,28 @@
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+1796836497.270863 [189]     python: selected interface "lo" is not multicast-capable: disabling multicast
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+1796836497.985412 [188]     python: selected interface "lo" is not multicast-capable: disabling multicast
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(0, '', {'form': '0', 'name': ''})
+[handoff] CheckMode=(3102, None, None)
+[handoff] CheckMode=(0, '', {})
+[handoff] CheckMode=(0, '', {'form': '?', 'name': ''})
+[handoff] CheckMode=(0, 'ai', {'form': '0', 'name': 'ai'})
+----------------------------------------------------------------------
+Ran 15 tests in 1.391s
+
+OK

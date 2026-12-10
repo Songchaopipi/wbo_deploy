@@ -1,0 +1,209 @@
+policy_dir: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+clips_dir: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225346_23142/dance_vouge_pivot_walks_180_R_004__A316_M/motions
+clips_manifest: manifest.yaml
+safety:
+  require_held_deadman: false
+  state_timeout_s: 0.1
+  policy_timeout_s: 0.1
+  policy_startup_timeout_s: 0.5
+  require_tick_progress: true
+  max_joint_velocity: 35.0
+  max_base_angular_velocity: 20.0
+  max_temperature: 80.0
+  max_target_velocity: 8.0
+  damping_kd: 3.0
+FSM:
+  _:
+    Passive:
+      id: 1
+    FixStand:
+      id: 2
+    Wbc_Tracking:
+      id: 3
+      type: WbcTracking
+  Passive:
+    transitions:
+      FixStand: LT + up
+    kd:
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+  FixStand:
+    transitions:
+      Passive: LT + B.on_pressed
+      Wbc_Tracking: RT + A
+    kp:
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 100
+    - 100
+    - 100
+    - 150
+    - 40
+    - 40
+    - 200
+    - 200
+    - 200
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    kd:
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 2
+    - 2
+    - 2
+    - 4
+    - 2
+    - 2
+    - 5
+    - 5
+    - 5
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    - 10
+    ts:
+    - 0.0
+    - 0.02
+    qs:
+    - []
+    - - 0.0033670286647975445
+      - 0.05825205147266388
+      - 0.054509807378053665
+      - 0.12752817571163177
+      - -0.16950064897537231
+      - -0.08071332424879074
+      - -0.023913869634270668
+      - -0.03773314505815506
+      - -0.055348675698041916
+      - 0.16317284107208252
+      - -0.1486513912677765
+      - 0.02900678478181362
+      - -0.003192824311554432
+      - 0.007495242636650801
+      - 0.10931166261434555
+      - -0.07323727756738663
+      - 0.2785980999469757
+      - -0.7722311019897461
+      - 1.1075268983840942
+      - 0.1296459138393402
+      - -0.06078343093395233
+      - 0.11659122258424759
+      - -0.16680379211902618
+      - -0.237242192029953
+      - 1.0044734477996826
+      - 1.1696934700012207
+      - 0.0767212063074112
+      - -0.05294627323746681
+      - -0.15184539556503296
+  Wbc_Tracking:
+    auto_play_on_entry: true
+    transitions:
+      Passive: LT + B.on_pressed
+    clip_next: RT + right.on_pressed
+    clip_prev: RT + left.on_pressed
+    clip_play: A.on_pressed
+    clip_stop: X.on_pressed
+    deadman: ''
+    clip_getup: ''
+    clip_liedown: ''
+    pose_clips: {}
+    time_start: 0.0
+    end_state: Passive
+    terminal_hold_s: 0.5
+    terminal_timeout_s: 3.0
+    initial_pose_tolerance: 0.6
+    max_reference_tilt_error: 0.9
+    policy_dir: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+    clips_dir: /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/tracking_logs/20261209_225346_23142/dance_vouge_pivot_walks_180_R_004__A316_M/motions
+    clips_manifest: manifest.yaml
+    policy_backend: supermimic_tracking
+    pd_torque_clipping:
+      enabled: true
+      fraction: 1.0
+      joint_max_torque:
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 139.0
+      - 88.0
+      - 139.0
+      - 50.0
+      - 50.0
+      - 88.0
+      - 50.0
+      - 50.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 25.0
+      - 5.0
+      - 5.0

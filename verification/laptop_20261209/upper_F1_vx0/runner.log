@@ -1,0 +1,56 @@
+[bundle] /home/songchao/laptop_upload/g1_deployment/upper_body/policy
+[bundle] checkpoint sha256 9715928531f8e550956d249692b0b5ad5c4e2ef4107b8bb05a252f722be9f389
+[bundle] actor.onnx       9ea29a96da909c3f3a6324431f0345bc78df3de07887352185b2cfef4ee510f9
+[bundle] nwbo.onnx        c31ac85847036523e3cd6537dae9c15e39319af2138d9abeec63f53531b27e6b
+[bundle] controller.json  211e61d97c784e54b66a745834b0a84092ca17b65bf23cde759c95a0e46df074
+[bundle] deploy.py        2d6b941809e33f2b2c86f2aa4ffc121082f6c705352b609eeb95253c349e3021
+[bundle] scene.mjb        7a7e3ec4aed7b4b911d7937877f57bf57a3c644fa4055efd12b0cf117f7b45d0
+[bundle] routines.npz     6d5d21826db938bcf69c212f8804b60face1685906cfcb7c05e21db9122979e7
+[gains] kp 40.2 99.1 40.2 99.1 28.5 28.5 40.2 99.1 40.2 99.1 28.5 28.5 40.2 28.5 28.5 14.3 14.3 14.3 14.3 14.3 16.8 16.8 14.3 14.3 14.3 14.3 14.3 16.8 16.8
+[gains] kd 2.56 6.31 2.56 6.31 1.81 1.81 2.56 6.31 2.56 6.31 1.81 1.81 2.56 1.81 1.81 0.91 0.91 0.91 0.91 0.91 1.07 1.07 0.91 0.91 0.91 0.91 0.91 1.07 1.07
+1796827876.946268 [173]     python: selected interface "lo" is not multicast-capable: disabling multicast
+[startup] lowstate ok: mode_machine=5 tick=0
+[PASSIVE] tilt   0.0 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.00  temp   0 C
+[PASSIVE] tilt   1.0 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.55  temp   0 C
+[PASSIVE] tilt   6.7 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.16  temp   0 C
+[PASSIVE] tilt   7.1 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.06  temp   0 C
+[PASSIVE] tilt   5.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.03  temp   0 C
+[22:51:21] state -> INTERP
+[INTERP ] tilt   4.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.59  temp   0 C
+[INTERP ] tilt   3.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.58  temp   0 C
+[22:51:23] state -> HOLD
+[HOLD   ] tilt   4.2 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.10  temp   0 C
+[HOLD   ] tilt   5.1 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.03  temp   0 C
+[22:51:25] state -> POLICY
+[POLICY ] tilt   3.1 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.25  temp   0 C
+[POLICY ] tilt   2.1 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.06  temp   0 C
+[POLICY ] tilt   2.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.28  temp   0 C
+[POLICY ] tilt   0.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.14  temp   0 C
+[POLICY ] tilt   2.2 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.26  temp   0 C
+[POLICY ] tilt   1.9 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.24  temp   0 C
+[POLICY ] tilt   0.7 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.22  temp   0 C
+[POLICY ] tilt   1.0 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.19  temp   0 C
+[POLICY ] tilt   1.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.74  temp   0 C
+[POLICY ] tilt   0.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.20  temp   0 C
+[POLICY ] tilt   1.1 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.75  temp   0 C
+[POLICY ] tilt   0.9 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.11  temp   0 C
+[POLICY ] tilt   0.0 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.87  temp   0 C
+[POLICY ] tilt   3.5 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.46  temp   0 C
+[POLICY ] tilt   0.5 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.35  temp   0 C
+[POLICY ] tilt   1.5 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.12  temp   0 C
+[POLICY ] tilt   1.4 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.30  temp   0 C
+[POLICY ] tilt   2.7 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.06  temp   0 C
+[POLICY ] tilt   0.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.36  temp   0 C
+[POLICY ] tilt   1.1 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.08  temp   0 C
+[POLICY ] tilt   0.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.65  temp   0 C
+[POLICY ] tilt   1.4 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.41  temp   0 C
+[POLICY ] tilt   0.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  1.70  temp   0 C
+[POLICY ] tilt   2.4 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.35  temp   0 C
+[POLICY ] tilt   1.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.46  temp   0 C
+[POLICY ] tilt   0.7 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.57  temp   0 C
+[POLICY ] tilt   0.7 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.04  temp   0 C
+[POLICY ] tilt   0.6 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.05  temp   0 C
+[POLICY ] tilt   0.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.01  temp   0 C
+[POLICY ] tilt   0.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.01  temp   0 C
+[POLICY ] tilt   0.4 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.00  temp   0 C
+[exit] damping sent; log /home/songchao/laptop_upload/g1_deployment/verification/laptop_20261209/upper_F1_vx0/upper_F1_20261209_225117.npz

@@ -1,0 +1,16 @@
+robot: "g1"
+robot_scene: "scene_29dof.xml"
+
+domain_id: 0
+interface: "lo"
+
+use_joystick: 0
+joystick_type: "keyboard"
+joystick_device: ""
+joystick_bits: 16
+
+print_scene_information: 0
+enable_yaw_overlay: 1
+yaw_overlay_body: "torso_link"
+yaw_overlay_arrow_length: 0.55
+enable_elastic_band: 0

@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "manifest.yaml": {
+      "sha256": "3e25229535e6209df20e7d2f2977eb29f0ab5e50903ae1120bad65704628fbca",
+      "size": 108
+    },
+    "pass_beer_R_002__A533_M.npz": {
+      "sha256": "77e7893e98a8109c19b0294db302afdc3d4c719da5ea7e6af8e2692237ed0dd7",
+      "size": 469724
+    }
+  }
+}

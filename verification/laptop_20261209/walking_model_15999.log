@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/songchao/laptop_upload/g1_deployment/walking/sim_walking_test.py", line 108, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/songchao/laptop_upload/g1_deployment/walking/sim_walking_test.py", line 85, in main
+    raise RuntimeError("Insufficient simulation samples")
+RuntimeError: Insufficient simulation samples

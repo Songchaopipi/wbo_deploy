@@ -1,0 +1,13 @@
+emergency-event 1796836394.145260 [191] nwbo-nativ: selected interface "lo" is not multicast-capable: disabling multicast
+emergency-event READY
+emergency-event STOPPED
+Firmware ownership stopped: DDS ownership conflict or firmware emergency-stop event
+silent-competing-writer 1796836395.364544 [191] nwbo-nativ: selected interface "lo" is not multicast-capable: disabling multicast
+silent-competing-writer READY
+silent-competing-writer STOPPED
+Firmware ownership stopped: DDS ownership conflict or firmware emergency-stop event
+active-competing-writer 1796836396.431456 [191] nwbo-nativ: selected interface "lo" is not multicast-capable: disabling multicast
+active-competing-writer READY
+active-competing-writer STOPPED
+Firmware ownership stopped: DDS ownership conflict or firmware emergency-stop event
+Native ownership event cases: 3/3 passed, loopback only

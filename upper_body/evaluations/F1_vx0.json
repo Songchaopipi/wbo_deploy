@@ -1,0 +1,16 @@
+{
+  "condition": "F1_vx0",
+  "trial": 0,
+  "speed_cmd_mps": 0.0,
+  "duration_s": 20.0,
+  "fell": 0,
+  "finish": 1,
+  "timeout": 0,
+  "forward_m": 0.021949043884196717,
+  "lateral_offset_m": 0.006575674621470906,
+  "achieved_forward_mps": 0.0010974521942098358,
+  "nwbo_heading_mae_deg": 7.149417384636966,
+  "foot_planar_drift_m": 0.038369762686259884,
+  "foot_heading_drift_deg": 15.657572297529224,
+  "upper_rmse_rad": 0.051619803196923164
+}

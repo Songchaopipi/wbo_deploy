@@ -1,0 +1,1 @@
+DDC hardware validation failed: Physical DDC execution requires the exact checkpoint to pass all ten actual C++/DDS lifecycle trials; attach the validation report before --real-robot

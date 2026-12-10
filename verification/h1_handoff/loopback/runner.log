@@ -1,0 +1,73 @@
+[bundle] /home/songchao/laptop_upload/g1_deployment/walking/policies/model_15999
+[bundle] checkpoint sha256 28adc930b0679f92d773e9cecad8b305b1e86ec3d129666a71f808152597931b
+[bundle] actor.onnx       aafd15cea116edc8f5bf62d8adb957e6c1da0388240423987a110f433820a51a
+[bundle] nwbo.onnx        c31ac85847036523e3cd6537dae9c15e39319af2138d9abeec63f53531b27e6b
+[bundle] controller.json  24251e48830548ca9c86a9606ce6926af83a1ac8b45d19ad8e8a3c84f6ed86a6
+[bundle] deploy.py        2d6b941809e33f2b2c86f2aa4ffc121082f6c705352b609eeb95253c349e3021
+[bundle] scene.mjb        a70f80bcf2264ccfa4160760be5c912dc9c6824c382c82c007176a848241cc5e
+[gains] kp 40.2 99.1 40.2 99.1 28.5 28.5 40.2 99.1 40.2 99.1 28.5 28.5 40.2 28.5 28.5 14.3 14.3 14.3 14.3 14.3 16.8 16.8 14.3 14.3 14.3 14.3 14.3 16.8 16.8
+[gains] kd 2.56 6.31 2.56 6.31 1.81 1.81 2.56 6.31 2.56 6.31 1.81 1.81 2.56 1.81 1.81 0.91 0.91 0.91 0.91 0.91 1.07 1.07 0.91 0.91 0.91 0.91 0.91 1.07 1.07
+1796830053.020253 [183]     python: selected interface "lo" is not multicast-capable: disabling multicast
+[startup] lowstate ok: mode_machine=5 tick=0
+[PASSIVE] tilt   0.0 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.00  temp   0 C
+[PASSIVE] tilt   1.0 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.55  temp   0 C
+[PASSIVE] tilt   6.6 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.15  temp   0 C
+[PASSIVE] tilt   7.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.06  temp   0 C
+[PASSIVE] tilt   5.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.03  temp   0 C
+[PASSIVE] tilt   6.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.03  temp   0 C
+[PASSIVE] tilt   4.9 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.02  temp   0 C
+[23:27:39] state -> INTERP
+[INTERP ] tilt   3.1 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.67  temp   0 C
+[INTERP ] tilt   3.1 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.53  temp   0 C
+[23:27:41] state -> HOLD
+[HOLD   ] tilt   3.5 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.10  temp   0 C
+[HOLD   ] tilt   4.9 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.02  temp   0 C
+[23:27:43] state -> POLICY
+[POLICY ] tilt   1.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.17  temp   0 C
+[POLICY ] tilt   2.0 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.06  temp   0 C
+[POLICY ] tilt   1.8 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.03  temp   0 C
+[POLICY ] tilt   1.2 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.00  temp   0 C
+[POLICY ] tilt   1.5 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.00  temp   0 C
+[POLICY ] tilt   1.5 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.00  temp   0 C
+[POLICY ] tilt   1.1 deg  cmd vx +0.41 vy +0.00 wz +0.00  max|dq|  2.39  temp   0 C
+[POLICY ] tilt   1.6 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  1.39  temp   0 C
+[POLICY ] tilt   1.8 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  1.70  temp   0 C
+[POLICY ] tilt   1.9 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  1.77  temp   0 C
+[POLICY ] tilt   1.5 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  4.34  temp   0 C
+[POLICY ] tilt   1.8 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  1.73  temp   0 C
+[POLICY ] tilt   1.2 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  3.41  temp   0 C
+[POLICY ] tilt   2.1 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  2.43  temp   0 C
+[POLICY ] tilt   1.7 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  2.12  temp   0 C
+[POLICY ] tilt   1.9 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  2.97  temp   0 C
+[POLICY ] tilt   1.2 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  1.55  temp   0 C
+[POLICY ] tilt   2.2 deg  cmd vx +0.50 vy +0.00 wz +0.00  max|dq|  2.22  temp   0 C
+[POLICY ] tilt   1.6 deg  cmd vx +0.50 vy +0.00 wz +0.40  max|dq|  1.46  temp   0 C
+[POLICY ] tilt   1.5 deg  cmd vx +0.50 vy +0.00 wz +0.40  max|dq|  2.99  temp   0 C
+[POLICY ] tilt   1.2 deg  cmd vx +0.50 vy +0.00 wz +0.40  max|dq|  1.94  temp   0 C
+[POLICY ] tilt   1.7 deg  cmd vx +0.50 vy +0.00 wz +0.40  max|dq|  2.72  temp   0 C
+[POLICY ] tilt   1.5 deg  cmd vx +0.50 vy +0.00 wz +0.40  max|dq|  1.70  temp   0 C
+[POLICY ] tilt   1.5 deg  cmd vx +0.50 vy +0.00 wz +0.40  max|dq|  3.21  temp   0 C
+[POLICY ] tilt   1.4 deg  cmd vx +0.50 vy +0.00 wz +0.40  max|dq|  1.70  temp   0 C
+[POLICY ] tilt   1.6 deg  cmd vx +0.48 vy +0.00 wz +0.44  max|dq|  3.19  temp   0 C
+[POLICY ] tilt   0.0 deg  cmd vx +0.00 vy +0.00 wz +0.50  max|dq|  0.78  temp   0 C
+[POLICY ] tilt   0.7 deg  cmd vx +0.00 vy +0.00 wz +0.50  max|dq|  2.02  temp   0 C
+[POLICY ] tilt   0.6 deg  cmd vx +0.00 vy +0.00 wz +0.50  max|dq|  0.41  temp   0 C
+[POLICY ] tilt   1.1 deg  cmd vx +0.00 vy +0.00 wz +0.50  max|dq|  1.99  temp   0 C
+[POLICY ] tilt   1.1 deg  cmd vx +0.00 vy +0.00 wz +0.50  max|dq|  0.73  temp   0 C
+[POLICY ] tilt   0.5 deg  cmd vx +0.00 vy +0.04 wz +0.42  max|dq|  1.87  temp   0 C
+[POLICY ] tilt   1.0 deg  cmd vx +0.00 vy +0.25 wz +0.00  max|dq|  0.86  temp   0 C
+[POLICY ] tilt   1.1 deg  cmd vx +0.00 vy +0.25 wz +0.00  max|dq|  2.13  temp   0 C
+[POLICY ] tilt   0.9 deg  cmd vx +0.00 vy +0.25 wz +0.00  max|dq|  0.83  temp   0 C
+[POLICY ] tilt   0.7 deg  cmd vx +0.00 vy +0.25 wz +0.00  max|dq|  3.01  temp   0 C
+[POLICY ] tilt   1.0 deg  cmd vx +0.00 vy +0.25 wz +0.00  max|dq|  1.40  temp   0 C
+[POLICY ] tilt   1.3 deg  cmd vx +0.00 vy +0.16 wz +0.00  max|dq|  1.97  temp   0 C
+[POLICY ] tilt   5.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  2.46  temp   0 C
+[POLICY ] tilt   0.9 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.15  temp   0 C
+[POLICY ] tilt   1.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.04  temp   0 C
+[POLICY ] tilt   1.3 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.01  temp   0 C
+[POLICY ] tilt   1.4 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.00  temp   0 C
+[POLICY ] tilt   1.4 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  0.00  temp   0 C
+[SAFETY] DAMP: operator L2+B
+[23:28:28] state -> DAMP
+[DAMP   ] tilt  12.2 deg  cmd vx +0.00 vy +0.00 wz +0.00  max|dq|  3.11  temp   0 C
+[exit] log /home/songchao/laptop_upload/g1_deployment/verification/h1_handoff/loopback/walking_20261209_232733.npz; ownership_error=None

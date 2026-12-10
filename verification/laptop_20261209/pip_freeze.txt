@@ -1,0 +1,26 @@
+absl-py==2.5.1
+click==8.5.1
+cyclonedds==0.10.2
+etils==1.15.0
+flatbuffers==25.12.19
+fsspec==2026.9.0
+glfw==2.11.0
+markdown-it-py==4.3.0
+mdurl==0.1.2
+mpmath==1.3.0
+mujoco==3.10.0
+numpy==1.26.0
+onnxruntime==1.24.4
+opencv-python==4.11.0.86
+packaging==26.4
+protobuf==7.36.2
+pygame==2.6.1
+Pygments==2.21.0
+PyOpenGL==3.1.10
+PyYAML==6.0.2
+rich==15.0.0
+rich-click==1.9.9
+sympy==1.14.0
+typing_extensions==4.16.0
+unitree_sdk2py @ file:///home/songchao/laptop_upload/g1_deployment/walking/vendor/unitree_sdk2_python
+zipp==4.1.2

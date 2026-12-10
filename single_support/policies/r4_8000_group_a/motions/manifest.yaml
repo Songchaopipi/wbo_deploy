@@ -1,0 +1,22 @@
+clips:
+- name: sample_left_5924_mj
+  file: sample_left_5924_mj.npz
+- name: sample_left_5948_mj
+  file: sample_left_5948_mj.npz
+- name: sample_left_328_mj
+  file: sample_left_328_mj.npz
+- name: sample_left_8852_mj
+  file: sample_left_8852_mj.npz
+- name: sample_left_9714_mj
+  file: sample_left_9714_mj.npz
+- name: sample_right_4471_mj
+  file: sample_right_4471_mj.npz
+- name: sample_right_6769_mj
+  file: sample_right_6769_mj.npz
+- name: sample_right_7311_mj
+  file: sample_right_7311_mj.npz
+- name: sample_right_3507_mj
+  file: sample_right_3507_mj.npz
+- name: sample_right_3633_mj
+  file: sample_right_3633_mj.npz
+default: sample_left_5924_mj

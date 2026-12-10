@@ -1,0 +1,5 @@
+DDC hardware lifecycle evidence verified
+[DDC selected clip] /home/songchao/laptop_upload/g1_deployment/single_support/policies/r4_8000_group_a/motions/sample_left_5924_mj.npz
+[DDC C++ preflight] /home/songchao/laptop_upload/g1_deployment/native/build/wbc_g1_ctrl --config /home/songchao/laptop_upload/g1_deployment/single_support/logs/ddc_cpp_real/20261210_014125_995970857_sample_left_5924_mj/controller.yaml --real-robot --network enp7s0 --log --preflight 
+[DDC C++ hardware] /home/songchao/laptop_upload/g1_deployment/native/build/wbc_g1_ctrl --config /home/songchao/laptop_upload/g1_deployment/single_support/logs/ddc_cpp_real/20261210_014125_995970857_sample_left_5924_mj/controller.yaml --real-robot --network enp7s0 --log 
+[DDC generated config] /home/songchao/laptop_upload/g1_deployment/single_support/logs/ddc_cpp_real/20261210_014125_995970857_sample_left_5924_mj/controller.yaml

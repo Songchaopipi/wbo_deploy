@@ -1,0 +1,8 @@
+{
+  "frames": 256,
+  "max_observation_error": 1.40666962e-05,
+  "max_goal_error": 7.74860382e-07,
+  "max_action_error": 1.40666962e-05,
+  "max_target_error": 6.16908073e-06
+}
+Preflight OK: mode=wbo, clips=136, obs=93, actions=29, dt=0.02, enable=held, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)

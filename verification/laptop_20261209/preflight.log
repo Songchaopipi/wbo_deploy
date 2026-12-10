@@ -1,0 +1,62 @@
+Internal ctest changing into directory: /home/songchao/laptop_upload/g1_deployment/native/build
+Test project /home/songchao/laptop_upload/g1_deployment/native/build
+    Start  7: nominal_stand_handoff_test
+1/5 Test  #7: nominal_stand_handoff_test .......   Passed    0.00 sec
+    Start  9: holosoma_policy_test
+2/5 Test  #9: holosoma_policy_test .............   Passed    0.05 sec
+    Start 14: simulation_start_sequence_test
+3/5 Test #14: simulation_start_sequence_test ...   Passed    0.00 sec
+    Start 16: lowstate_integrity_test
+4/5 Test #16: lowstate_integrity_test ..........   Passed    0.00 sec
+    Start 17: deploy_safety_test
+5/5 Test #17: deploy_safety_test ...............   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   0.06 sec
+{
+  "parity": {
+    "frames": 200,
+    "max_observation_error": 1.6689300537109375e-06,
+    "max_action_error": 1.0967254638671875e-05,
+    "max_target_error_rad": 1.2516975402832031e-06,
+    "max_reference_error_rad": 1.1734816909303447e-06,
+    "passed": true
+  },
+  "conditions": [],
+  "go": false
+}
+{
+  "parity": {
+    "frames": 200,
+    "max_observation_error": 9.5367431640625e-07,
+    "max_action_error": 8.58306884765625e-06,
+    "max_target_error_rad": 1.3560056686401367e-06,
+    "max_reference_error_rad": 1.1734816909303447e-06,
+    "passed": true
+  },
+  "conditions": [],
+  "go": false
+}
+{
+  "frames": 256,
+  "max_observation_error": 1.40666962e-05,
+  "max_goal_error": 7.74860382e-07,
+  "max_action_error": 1.40666962e-05,
+  "max_target_error": 6.16908073e-06
+}
+Preflight OK: mode=wbo, clips=136, obs=93, actions=29, dt=0.02, enable=held, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-09 22:48:45.853] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/policy
+[2026-12-09 22:48:45.955] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+Preflight OK: mode=wbo, clips=136, obs=93, actions=29, dt=0.02, enable=held, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+[DDC] native C++ offline preflight: DDC -> Holosoma, clip=sample_left_5924_mj
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-09 22:48:46] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/r4_8000_group_a
+[2026-12-09 22:48:46] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/single_support/policies/r4_8000_group_a
+Holosoma preflight OK: obs=100, actions=29, dt=0.02, default=stand, limits(vx,vy,wz)=(0.3,0.2,0.4), manual switch only (offline, no DDS initialized)
+[2026-12-09 22:48:46] [info] PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+PD torque clipping: ON — |tau| <= 98% of catalog peak (29 joints, 5.0–131.0 N·m)
+Preflight OK: mode=wbo, clips=1, obs=123, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=ddc history=1 goal=363 (offline, no DDS initialized)
+[DDC] offline C++ preflight passed; DDS was not initialized. Log: /home/songchao/laptop_upload/g1_deployment/single_support/logs/ddc_cpp_real/20261209_224846_517212658_sample_left_5924_mj/preflight.log

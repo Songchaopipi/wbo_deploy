@@ -1,0 +1,301 @@
+{
+  "clip": "idle_vigilance_loop_R_001__A503",
+  "controller_sha256": "22e44b04019241892b69587441b8ad3c9c4d621595b72055a651e99f01c4b417",
+  "started": false,
+  "terminal_frame": -1,
+  "original_frames": 371,
+  "complete": false,
+  "returned_stable": false,
+  "safety_faults": [
+    "Robot pelvis tilt deviates excessively from the motion reference"
+  ],
+  "observed_initial_max_error_rad": 0.815,
+  "wbc_entry_sample": {
+    "tick": 19666,
+    "reference_frame": -1,
+    "joint_max_error_rad": 0.814458,
+    "worst_joint": "left_hip_yaw_joint",
+    "worst_motor": 2,
+    "worst_q_rad": 0.135602,
+    "worst_ref_rad": 0.95006,
+    "joint_rms_error_rad": 0.321447,
+    "waist_roll_q_rad": 0.011158,
+    "waist_roll_ref_rad": -0.060088,
+    "pelvis_rp_deg": [
+      1.2533,
+      -2.4071
+    ],
+    "reference_pelvis_rp_deg": [
+      -4.9291,
+      -2.7711
+    ],
+    "pelvis_tilt_error_deg": 6.1868,
+    "measured_joint_q_rad": [
+      -0.401538,
+      0.140144,
+      0.135602,
+      0.865238,
+      -0.405953,
+      -0.054958,
+      -0.330478,
+      -0.10356,
+      -0.164151,
+      0.907428,
+      -0.530373,
+      -0.021469,
+      0.003117,
+      0.011158,
+      0.00832,
+      -0.097498,
+      0.179721,
+      -0.816213,
+      1.066834,
+      0.239954,
+      -0.068579,
+      0.201576,
+      -0.059103,
+      -0.134866,
+      0.621204,
+      1.08639,
+      -0.156858,
+      -0.116373,
+      -0.059039
+    ],
+    "reference_joint_q_rad": [
+      0.19592100381851196,
+      0.3792780041694641,
+      0.9500600099563599,
+      0.6543319821357727,
+      -0.5740119814872742,
+      -0.0966000035405159,
+      -0.23672500252723694,
+      0.13377900421619415,
+      0.5298699736595154,
+      0.11526499688625336,
+      0.13047100603580475,
+      0.26179999113082886,
+      -0.30829399824142456,
+      -0.06008800119161606,
+      0.19058099389076233,
+      -0.15769200026988983,
+      0.24609799683094025,
+      -0.8073710203170776,
+      1.05302894115448,
+      0.2407110035419464,
+      -0.06448200345039368,
+      0.1989070028066635,
+      0.02928199991583824,
+      -0.13596799969673157,
+      0.6489760279655457,
+      1.1175270080566406,
+      -0.16046300530433655,
+      -0.10437200218439102,
+      -0.05524799972772598
+    ]
+  },
+  "original_first_sample": null,
+  "last_preplay_sample": {
+    "tick": 28252,
+    "reference_frame": -1,
+    "joint_max_error_rad": 2.321942,
+    "worst_joint": "right_shoulder_pitch_joint",
+    "worst_motor": 22,
+    "worst_q_rad": -2.29266,
+    "worst_ref_rad": 0.029282,
+    "joint_rms_error_rad": 0.968982,
+    "waist_roll_q_rad": -0.544779,
+    "waist_roll_ref_rad": -0.060088,
+    "pelvis_rp_deg": [
+      -153.2475,
+      -35.2851
+    ],
+    "reference_pelvis_rp_deg": [
+      -4.9291,
+      -2.7711
+    ],
+    "pelvis_tilt_error_deg": 131.7519,
+    "measured_joint_q_rad": [
+      -0.83528,
+      1.0507,
+      -0.866354,
+      1.776524,
+      -0.367855,
+      -0.190943,
+      0.379342,
+      -2.013031,
+      1.483556,
+      1.085951,
+      0.328836,
+      0.023227,
+      -1.078999,
+      -0.544779,
+      0.432623,
+      1.085717,
+      0.277129,
+      0.18229,
+      0.150314,
+      -0.744122,
+      -0.006095,
+      0.571982,
+      -2.29266,
+      -0.103677,
+      1.162147,
+      -0.074887,
+      -1.092589,
+      0.490316,
+      -0.781038
+    ],
+    "reference_joint_q_rad": [
+      0.19592100381851196,
+      0.3792780041694641,
+      0.9500600099563599,
+      0.6543319821357727,
+      -0.5740119814872742,
+      -0.0966000035405159,
+      -0.23672500252723694,
+      0.13377900421619415,
+      0.5298699736595154,
+      0.11526499688625336,
+      0.13047100603580475,
+      0.26179999113082886,
+      -0.30829399824142456,
+      -0.06008800119161606,
+      0.19058099389076233,
+      -0.15769200026988983,
+      0.24609799683094025,
+      -0.8073710203170776,
+      1.05302894115448,
+      0.2407110035419464,
+      -0.06448200345039368,
+      0.1989070028066635,
+      0.02928199991583824,
+      -0.13596799969673157,
+      0.6489760279655457,
+      1.1175270080566406,
+      -0.16046300530433655,
+      -0.10437200218439102,
+      -0.05524799972772598
+    ]
+  },
+  "nearest_frame159_sample": null,
+  "actual_waist_roll_controlled_rad": [
+    -0.552694,
+    0.097464
+  ],
+  "actual_waist_roll_original_playback_rad": null,
+  "reference_waist_roll_original_rad": [
+    -0.195954,
+    -0.011926
+  ],
+  "executed_waist_roll_target_original_rad": null,
+  "max_abs_measured_waist_roll_velocity_rad_s": null,
+  "nominal_motor13_bounds_rad": [
+    -0.52,
+    0.52
+  ],
+  "release_sensor_guard_bounds_including_margin_rad": [
+    -0.67,
+    0.67
+  ],
+  "playback_pelvis_tilt_error_max_deg": null,
+  "forbidden_floor_peak": 2,
+  "diagnostic_arm_torso_peak": 2,
+  "hoist_release": true,
+  "foot_placement": {
+    "measured_at": "last_preplay_sample",
+    "reference_left_minus_right_in_heading_m": [
+      -0.312158,
+      0.206559,
+      0.004152
+    ],
+    "measured_left_minus_right_in_heading_m": [
+      -0.352398,
+      -0.961926,
+      -0.007599
+    ],
+    "measured_ground_force_n": [
+      0.0,
+      0.0
+    ],
+    "error_fore_lateral_vertical_m": [
+      -0.04024,
+      -1.168485,
+      -0.011751
+    ],
+    "measured_left_from_right_heading_angle_deg": -110.1201,
+    "reference_left_from_right_heading_angle_deg": 146.5069,
+    "heading_direction_error_deg": 103.373
+  },
+  "all_controlled_physics": {
+    "observations": 707,
+    "left_normal_ground_force_range_N": [
+      0.0,
+      602.409683
+    ],
+    "right_normal_ground_force_range_N": [
+      0.0,
+      620.487606
+    ],
+    "waist_roll_applied_torque_range_Nm": [
+      -12.556227,
+      25.74393
+    ],
+    "waist_roll_raw_torque_range_Nm": [
+      -12.776488,
+      25.457378
+    ],
+    "waist_roll_measured_rad": [
+      -0.55639,
+      0.102823
+    ],
+    "waist_roll_measured_velocity_rad_s": [
+      -5.958567,
+      5.642101
+    ],
+    "minimum_pelvis_height_m": 0.106492,
+    "forbidden_floor_contact_peak": 2,
+    "arm_torso_contact_peak": 2
+  },
+  "released_physics": {
+    "observations": 540,
+    "left_normal_ground_force_range_N": [
+      0.0,
+      602.409683
+    ],
+    "right_normal_ground_force_range_N": [
+      0.0,
+      620.487606
+    ],
+    "waist_roll_applied_torque_range_Nm": [
+      -12.556227,
+      25.74393
+    ],
+    "waist_roll_raw_torque_range_Nm": [
+      -12.776488,
+      25.457378
+    ],
+    "waist_roll_measured_rad": [
+      -0.55639,
+      0.102823
+    ],
+    "waist_roll_measured_velocity_rad_s": [
+      -5.958567,
+      5.642101
+    ],
+    "minimum_pelvis_height_m": 0.106492,
+    "forbidden_floor_contact_peak": 2,
+    "arm_torso_contact_peak": 2
+  },
+  "candidate_settle_messages": [
+    "[2026-12-10 16:33:03] [info] Tracker: playing 333 verified preparation frames before measured first-frame settle",
+    "[2026-12-10 16:33:03] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.815/0.250 rms=0.321/0.120 orientation=0.108/0.250 dq_max=0.076/0.600 gyro=0.013/0.300 dwell=0.00/0.35",
+    "[2026-12-10 16:33:03] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.803/0.250 rms=0.309/0.120 orientation=0.112/0.250 dq_max=0.327/0.600 gyro=0.251/0.300 dwell=0.00/0.35",
+    "[2026-12-10 16:33:04] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.794/0.250 rms=0.303/0.120 orientation=0.136/0.250 dq_max=0.041/0.600 gyro=0.024/0.300 dwell=0.00/0.35",
+    "[2026-12-10 16:33:04] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.801/0.250 rms=0.303/0.120 orientation=0.143/0.250 dq_max=0.079/0.600 gyro=0.024/0.300 dwell=0.00/0.35",
+    "[2026-12-10 16:33:05] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.782/0.250 rms=0.297/0.120 orientation=0.144/0.250 dq_max=0.135/0.600 gyro=0.038/0.300 dwell=0.00/0.35",
+    "[2026-12-10 16:33:05] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=9 max=0.741/0.250 rms=0.282/0.120 orientation=0.141/0.250 dq_max=0.538/0.600 gyro=0.216/0.300 dwell=0.00/0.35",
+    "[2026-12-10 16:33:06] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=9 max=0.816/0.250 rms=0.291/0.120 orientation=0.155/0.250 dq_max=1.932/0.600 gyro=0.161/0.300 dwell=0.00/0.35",
+    "[2026-12-10 16:33:06] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=9 max=1.194/0.250 rms=0.390/0.120 orientation=0.091/0.250 dq_max=3.902/0.600 gyro=1.435/0.300 dwell=0.00/0.35",
+    "[2026-12-10 16:33:07] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=18 max=1.242/0.250 rms=0.557/0.120 orientation=1.021/0.250 dq_max=6.913/0.600 gyro=5.246/0.300 dwell=0.00/0.35"
+  ]
+}

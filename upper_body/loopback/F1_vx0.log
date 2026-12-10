@@ -1,0 +1,23 @@
+{
+  "family": "F1",
+  "vx": 0.0,
+  "active_samples": 1452,
+  "min_pelvis_z_m": 0.7801379001101272,
+  "final_pelvis_z_m": 0.7824858481830539,
+  "max_tilt_deg": 3.686067523286132,
+  "dx_m": 0.04124103147228626,
+  "dy_m": 0.06878926562903233,
+  "actual_upper_excursion_rad": 2.112809181213379,
+  "target_upper_excursion_rad": 2.094395160675049,
+  "controller_policy_samples": 1598,
+  "controller_damped_during_trial": false,
+  "controller_log": "upper_F1_20261209_062418.npz",
+  "routine_phases": [
+    "hold",
+    "inactive",
+    "return",
+    "routine",
+    "warmup"
+  ],
+  "passed": true
+}

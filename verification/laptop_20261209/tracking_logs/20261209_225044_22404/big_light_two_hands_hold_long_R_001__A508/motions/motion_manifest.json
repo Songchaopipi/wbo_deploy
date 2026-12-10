@@ -1,0 +1,13 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "big_light_two_hands_hold_long_R_001__A508.npz": {
+      "sha256": "d50596dce2327403855b00bfc49f1f481f87a15932163861057c20b39f495977",
+      "size": 3073500
+    },
+    "manifest.yaml": {
+      "sha256": "b26c63423d2bba1850b6325ff62e8e541d972a1cef2a114701ea26656545d676",
+      "size": 162
+    }
+  }
+}
