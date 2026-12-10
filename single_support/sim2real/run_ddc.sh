@@ -106,7 +106,9 @@ CLIP_FILE="$(awk -v wanted="$CLIP" '
 }
 
 if $REAL_ROBOT; then
-  if [[ "$POLICY_DIR" != "$DEFAULT_BUNDLE" ]]; then
+  # The author released the 24k Top10 and the 6000-generation 40-clip bundles for
+  # hardware without the ten-clip lifecycle report; other bundles still need it.
+  if [[ "$POLICY_DIR" != "$DEFAULT_BUNDLE" && "$POLICY_DIR" != "$(realpath -e "$DDC_ROOT/policies/ddc6000_diverse40")" ]]; then
     python3 "$DDC_ROOT/sim2real/ddc_validation.py" --bundle "$POLICY_DIR" --controller "$CONTROLLER"
   fi
   ddc_validate_wired_interface "$NETWORK" /sys/class/net

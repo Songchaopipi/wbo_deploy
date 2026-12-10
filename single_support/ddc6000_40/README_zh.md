@@ -19,4 +19,4 @@ bash single_support/ddc6000_40/play.sh 33 preflight     # 离线检查，不连�
 
 实机按键：`LT + ↑` 进入 Holosoma 零速站立；站稳并确认吊架后松开按键，点按 `RT + A` 进入 DDC 并自动播放；播完自动回到 Holosoma 零速站立；`RT + ←` 手动回站；`LT + B` 被动阻尼。
 
-注意：`sim2real/run_ddc.sh --real-robot` 对非默认策略包要求十条 C++ 生命周期报告（`params/lifecycle_validation.json`），本策略包尚无此报告，`real` 模式会在发出电机指令前被拒绝。是否为此包补报告或放行由作者决定。
+作者已放行本策略包上机：`--real-robot` 不要求十条 C++ 生命周期报告（与 24k Top10 相同），其他策略包仍需报告。

@@ -29,7 +29,7 @@ bash single_support/ddc6000_40/play.sh 33               # sim2sim
 bash single_support/ddc6000_40/play.sh 33 real enp7s0   # sim2real
 ```
 
-说明见 [single_support/ddc6000_40/README_zh.md](single_support/ddc6000_40/README_zh.md)。实机模式目前会因缺少十条 C++ 生命周期报告被拒绝，见该文件末尾。
+说明见 [single_support/ddc6000_40/README_zh.md](single_support/ddc6000_40/README_zh.md)。作者已放行本包上机，不要求十条 C++ 生命周期报告。
 
 ## 本次控制器改动
 
