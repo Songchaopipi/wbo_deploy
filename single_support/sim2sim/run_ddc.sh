@@ -9,7 +9,7 @@ DEPLOY_ROOT="$(cd -- "$DDC_ROOT/../native" && pwd)"
 DEFAULT_BUNDLE="$DDC_ROOT/policies/swinglinks3_24000_all1800_selected10"
 CONTROLLER="$DEPLOY_ROOT/build/wbc_g1_ctrl"
 PLANT="$DEPLOY_ROOT/build-plant/unitree_mujoco_wbc"
-PROFILE="$DEPLOY_ROOT/config/ddc_wbo_recovery/controller.yaml"
+PROFILE="${DDC_PROFILE:-$DEPLOY_ROOT/config/ddc_wbo_recovery/controller.yaml}"
 
 POLICY_DIR="$DEFAULT_BUNDLE"
 CLIP=""

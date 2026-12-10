@@ -17,7 +17,9 @@ actual=$(sha256sum "$bundle/params/policy.onnx" | awk '{print $1}')
 printf '[DDC 6000] %s/%s actor=%s\n' "$1" "$clip" "${actual:0:12}"
 case "${2:-sim}" in
   sim)       exec bash "$root/sim2sim/run_ddc.sh" --policy-dir "$bundle" --clip "$clip" ;;
-  real)      exec bash "$root/sim2real/run_ddc.sh" --policy-dir "$bundle" --clip "$clip" --real-robot --network "${3:-enp7s0}" ;;
+  real)      export DDC_PROFILE="$root/../native/config/ddc_wbo_recovery/controller_hoist.yaml"
+             echo "实机：LT+↑ 吊架上到标称姿态 → 放脚落地 → LT+← Holosoma 零速站立 → RT+A 播放 DDC → 播完回 Holosoma；LT+B 被动阻尼"
+             exec bash "$root/sim2real/run_ddc.sh" --policy-dir "$bundle" --clip "$clip" --real-robot --network "${3:-enp7s0}" ;;
   preflight) exec bash "$root/sim2real/run_ddc.sh" --policy-dir "$bundle" --clip "$clip" --preflight ;;
   *) echo "模式: sim | real [网卡] | preflight" >&2; exit 2 ;;
 esac
