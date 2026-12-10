@@ -1,0 +1,81 @@
+ --- wbc_g1_deploy (WBC tracking) --- 
+[2026-12-10 16:46:00] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/deploy_nwbo/policy
+Holosoma preflight OK: obs=100, actions=29, dt=0.02, default=stand, limits(vx,vy,wz)=(0.3,0.2,0.4), manual switch only (offline, no DDS initialized)
+[2026-12-10 16:46:00] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+1796892360.543511 [177] wbc_g1_ctr: selected interface "lo" is not multicast-capable: disabling multicast
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+Preflight OK: mode=wbo, clips=10, obs=93, actions=29, dt=0.02, enable=latched, end=HolosomaLoco, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)
+[2026-12-10 16:46:00] [info] Waiting for connection to robot...
+[2026-12-10 16:46:01] [info] Connected to robot.
+[2026-12-10 16:46:01] [info] Initializing State_Passive ...
+[2026-12-10 16:46:01] [info] Initializing State_FixStand ...
+[2026-12-10 16:46:01] [info] Initializing State_Wbc_Tracking ...
+[2026-12-10 16:46:01] [info] Policy directory: /home/songchao/laptop_upload/g1_deployment/tracking/deploy_nwbo/policy
+[2026-12-10 16:46:01] [info] C++ FSM policy backend: supermimic_tracking, obs=93 history=1 goal=640
+[2026-12-10 16:46:01] [info] Motion clip [2/10] idle_vigilance_loop_R_001__A503 (7.42s)
+[2026-12-10 16:46:01] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-10 16:46:01] [info] Initializing State_TrackingPrepare ...
+[2026-12-10 16:46:01] [info] Initializing State_HolosomaLoco ...
+[2026-12-10 16:46:01] [info] PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+PD torque clipping: ON — |tau| <= 100% of catalog peak (29 joints, 5.0–139.0 N·m)
+[2026-12-10 16:46:01] [info] FSM: Start Passive
+[2026-12-10 16:46:01] [info] supermimic_tracking simulation: one-shot Passive -> FixStand -> Wbc_Tracking auto-entry
+Tracker: [L2 + D-pad Up] moves smoothly to the nominal pose under position control.
+Wait for 'nominal position hold ready', then press [L2 + D-pad Left] to start Holosoma.
+Wait for 'zero-speed stand settled' and verify physical support.
+Press [R2 + A] for supported reference preparation and automatic tracking.
+Release both buttons after triggering tracking; normal completion returns to standing.
+After settled standing: R2+A plays the selected clip from frame zero; R2+D-pad Right selects the next clip (wraps to the first).
+Tracker standing: walking disabled; normal completion returns to Holosoma.
+Latched tracking enable. Press [L2 + B] for Passive.
+[2026-12-10 16:46:01] [info] FixStand: supported pose preparation; retain hoist protection
+[2026-12-10 16:46:01] [info] FSM: FixStand
+[2026-12-10 16:46:04] [info] FixStand: nominal position hold ready; press L2+Left to start Holosoma
+[2026-12-10 16:46:04] [info] HolosomaLoco: direct Holosoma zero-speed entry
+[2026-12-10 16:46:04] [info] Holosoma PPO: standing (zero command). Zero-speed standing only; walking disabled.
+[2026-12-10 16:46:04] [info] FSM: HolosomaLoco
+[2026-12-10 16:46:04] [info] HolosomaLoco: zero-speed stand settled; fresh R2+A permits guarded tracking entry (operator controls hoist)
+[2026-12-10 16:46:06] [info] TrackingPrepare: selected reference idle_vigilance_loop_R_001__A503
+[2026-12-10 16:46:06] [info] Holosoma PPO: standing (zero command). Zero-speed standing only; walking disabled.
+[2026-12-10 16:46:06] [info] TrackingPrepare: supported pose preparation; retain hoist protection
+[2026-12-10 16:46:06] [info] FSM: TrackingPrepare
+[2026-12-10 16:46:11] [info] TrackingPrepare: arm interpolation complete; starting tracking
+[2026-12-10 16:46:11] [info] Motion clip [2/10] idle_vigilance_loop_R_001__A503 (7.42s)
+[2026-12-10 16:46:11] [info] WBC single-reference auto-play armed: idle_vigilance_loop_R_001__A503 (no extra A press)
+[2026-12-10 16:46:11] [info] FSM: Wbc_Tracking
+[2026-12-10 16:46:11] [info] Tracker: playing 176 verified preparation frames before measured first-frame settle
+[2026-12-10 16:46:11] [info] Tracker: approaching first frame with all joints, initial error=0.815 rad over 1.63s; holding motion preview at frame zero until settled
+[2026-12-10 16:46:11] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.815/0.250 rms=0.321/0.120 orientation=0.108/0.250 dq_max=0.076/0.600 gyro=0.013/0.300 foot_xy_error=0.364m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:11] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.911/0.250 rms=0.333/0.120 orientation=0.189/0.250 dq_max=0.963/0.600 gyro=0.846/0.300 foot_xy_error=0.400m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:12] [info] History/goal C++ frame=0 hold=false dq_max=2.27731
+[2026-12-10 16:46:12] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=8 max=1.115/0.250 rms=0.358/0.120 orientation=0.674/0.250 dq_max=1.228/0.600 gyro=0.519/0.300 foot_xy_error=0.450m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:12] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=8 max=1.025/0.250 rms=0.363/0.120 orientation=0.989/0.250 dq_max=0.721/0.600 gyro=0.358/0.300 foot_xy_error=0.462m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:13] [info] History/goal C++ frame=0 hold=false dq_max=0.47007
+[2026-12-10 16:46:13] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.986/0.250 rms=0.320/0.120 orientation=0.937/0.250 dq_max=0.507/0.600 gyro=0.460/0.300 foot_xy_error=0.457m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:13] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.733/0.250 rms=0.259/0.120 orientation=0.681/0.250 dq_max=0.645/0.600 gyro=0.658/0.300 foot_xy_error=0.391m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:14] [info] History/goal C++ frame=0 hold=false dq_max=0.80128
+[2026-12-10 16:46:14] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=2 max=0.343/0.250 rms=0.166/0.120 orientation=0.290/0.250 dq_max=0.712/0.600 gyro=0.701/0.300 foot_xy_error=0.286m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:14] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=10 max=0.292/0.250 rms=0.136/0.120 orientation=0.191/0.250 dq_max=0.197/0.600 gyro=0.051/0.300 foot_xy_error=0.258m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:15] [info] History/goal C++ frame=0 hold=false dq_max=0.20191
+[2026-12-10 16:46:15] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=10 max=0.287/0.250 rms=0.134/0.120 orientation=0.165/0.250 dq_max=0.172/0.600 gyro=0.036/0.300 foot_xy_error=0.253m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:15] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=10 max=0.260/0.250 rms=0.119/0.120 orientation=0.142/0.250 dq_max=0.263/0.600 gyro=0.093/0.300 foot_xy_error=0.246m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:16] [info] History/goal C++ frame=0 hold=false dq_max=0.07061
+[2026-12-10 16:46:16] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=approach worst_joint=4 max=0.252/0.250 rms=0.111/0.120 orientation=0.123/0.250 dq_max=0.037/0.600 gyro=0.005/0.300 foot_xy_error=0.241m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:16] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.252/0.250 rms=0.110/0.120 orientation=0.126/0.250 dq_max=0.018/0.600 gyro=0.005/0.300 foot_xy_error=0.242m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:17] [info] History/goal C++ frame=0 hold=false dq_max=0.01482
+[2026-12-10 16:46:17] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.254/0.250 rms=0.110/0.120 orientation=0.128/0.250 dq_max=0.014/0.600 gyro=0.004/0.300 foot_xy_error=0.244m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:17] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.255/0.250 rms=0.110/0.120 orientation=0.129/0.250 dq_max=0.011/0.600 gyro=0.003/0.300 foot_xy_error=0.245m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:18] [info] History/goal C++ frame=0 hold=false dq_max=0.00916
+[2026-12-10 16:46:18] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.256/0.250 rms=0.110/0.120 orientation=0.130/0.250 dq_max=0.008/0.600 gyro=0.003/0.300 foot_xy_error=0.246m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:18] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.256/0.250 rms=0.110/0.120 orientation=0.131/0.250 dq_max=0.007/0.600 gyro=0.002/0.300 foot_xy_error=0.247m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:19] [info] History/goal C++ frame=0 hold=false dq_max=0.00577
+[2026-12-10 16:46:19] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.256/0.250 rms=0.110/0.120 orientation=0.132/0.250 dq_max=0.005/0.600 gyro=0.002/0.300 foot_xy_error=0.247m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:19] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.257/0.250 rms=0.110/0.120 orientation=0.133/0.250 dq_max=0.004/0.600 gyro=0.002/0.300 foot_xy_error=0.248m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:20] [info] History/goal C++ frame=0 hold=false dq_max=0.00385
+[2026-12-10 16:46:20] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.257/0.250 rms=0.110/0.120 orientation=0.134/0.250 dq_max=0.004/0.600 gyro=0.002/0.300 foot_xy_error=0.248m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:20] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.257/0.250 rms=0.110/0.120 orientation=0.134/0.250 dq_max=0.003/0.600 gyro=0.001/0.300 foot_xy_error=0.249m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:21] [info] History/goal C++ frame=0 hold=false dq_max=0.00277
+[2026-12-10 16:46:21] [info] Tracker first-frame settle idle_vigilance_loop_R_001__A503 phase=hold worst_joint=4 max=0.257/0.250 rms=0.110/0.120 orientation=0.135/0.250 dq_max=0.003/0.600 gyro=0.001/0.300 foot_xy_error=0.249m foot_check=true dwell=0.00/0.35
+[2026-12-10 16:46:21] [error] Safety stop: Tracker first frame did not settle before entry deadline: idle_vigilance_loop_R_001__A503
+[2026-12-10 16:46:21] [info] FSM: Passive

@@ -1,5 +1,5 @@
 {
-  "controller_sha256": "a6198f9a2319e0c75e164fc60f5832efd354b23702b2b96a0c2f52303b2b2dcd",
+  "controller_sha256": "4b4aad6a1cbb8c964d12bb1835be77d720d6d286e3891233d91bd2050fb10328",
   "hardware_test": "not_run",
   "offline_library": "Preflight OK: mode=wbo, clips=136, obs=93, actions=29, dt=0.02, enable=held, end=Passive, casing_limit=80C, winding_limit=80C, backend=supermimic_tracking history=1 goal=640 (offline, no DDS initialized)",
   "parity": {

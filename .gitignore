@@ -13,3 +13,4 @@ log/
 .env
 .env.*
 /verification/laptop_20261209/cyclonedds-build/
+!/native/build/wbc_g1_ctrl_measured_entry

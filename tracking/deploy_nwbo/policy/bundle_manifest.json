@@ -1,7 +1,7 @@
 {
   "schema": "supermimic_tracking_deploy_bundle_v1",
   "hardware_validated": false,
-  "controller_sha256": "a6198f9a2319e0c75e164fc60f5832efd354b23702b2b96a0c2f52303b2b2dcd",
+  "controller_sha256": "4b4aad6a1cbb8c964d12bb1835be77d720d6d286e3891233d91bd2050fb10328",
   "files": {
     "controller.yaml": {
       "sha256": "bfff313d4acc7bfe6c743efabaff4f91ad9c889852ab790d4ba8ee301231a718",

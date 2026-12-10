@@ -13,7 +13,7 @@ os.environ["NWBO_TRACKING_BUNDLE"] = str(RELEASE / "policy")
 sys.path.insert(0, str(RELEASE.parent))
 import launch
 
-launch.CONTROLLER = launch.NATIVE / "build/wbc_g1_ctrl_playlist_tilt"
+launch.CONTROLLER = launch.NATIVE / "build/wbc_g1_ctrl_measured_entry"
 
 
 def playlist_config(out, names, initial):
