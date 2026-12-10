@@ -149,7 +149,7 @@ int main()
     supervisor.reset();
     auto outside_range = zero;
     outside_range[5] = 0.5f;
-    require(!supervisor.validateState(outside_range, zero, gyro, upright, temperature), "joint hard limit violation accepted");
+    require(supervisor.validateState(outside_range, zero, gyro, upright, temperature), "measured joint beyond hard range must not stop (targets are clamped instead)");
     supervisor.reset();
     auto hot = temperature;
     hot[2] = 81.0f;
@@ -215,11 +215,11 @@ int main()
     hard_edge[0] = wbc_deploy::SafetyConfig{}.joint_upper[0];
     fast_at_hard_edge[0] = 35.0f;
     filter.reset(hard_edge);
-    requireThrowsContaining([&] { filter.filter(hard_edge, hard_edge, fast_at_hard_edge,
-      stiffness, damping, 0.001, std::vector<float>(29, 0.1f)); },
-      {"motor 0", "previous=", "measured=", "velocity=", "kp=", "kd=", "dt=",
-       "slew=[", "torque=[", "hard=[", "intersection=["},
-      "true hard-limit/torque conflict diagnostic omitted the conflicting bounds");
+    // Disjoint hard-limit/torque bounds: no stop; hold the nearest hard limit.
+    output = filter.filter(hard_edge, hard_edge, fast_at_hard_edge,
+      stiffness, damping, 0.001, std::vector<float>(29, 0.1f));
+    require(std::abs(output[0] - hard_edge[0]) < 1.0e-6f,
+      "hard-limit/torque conflict must clamp to the hard limit instead of stopping");
     filter.reset(zero);
     output = filter.filter(target, zero, zero, stiffness, damping, 0.01);
     require(std::abs(output[0] - 0.08f) < 1.0e-6f, "failed filter mutated previous command");

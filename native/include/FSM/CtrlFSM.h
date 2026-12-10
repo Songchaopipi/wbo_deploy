@@ -153,6 +153,8 @@ private:
     double last_blocked_warning_ = 0.0;
     SimulationStartSequence simulation_start_;
     bool simulation_target_passthrough_ = false;
+    bool simulation_tracking_started_ = false;
+    double holosoma_entered_ = 0.;
     std::atomic<bool> simulation_start_requested_{false};
     SimulationClockStart initial_clock_;
 
@@ -225,15 +227,24 @@ private:
 
         if (simulation_start_.active()) {
             const auto stand_times = param::config["FSM"]["FixStand"]["ts"];
+            const auto initial = param::config["simulation_initial_state"].as<std::string>(
+                param::config["FSM"]["_"]["TrackingPrepare"] ? "TrackingPrepare" : "Wbc_Tracking");
             const auto automatic_state = simulation_start_.next(currentState->getStateString(), healthy,
                 supervisor_->latched(), now, stand_times[stand_times.size() - 1].as<double>(),
-                currentState->canExitTo("Wbc_Tracking"));
+                currentState->getStateString() != "FixStand" || currentState->canExitTo(initial));
             if (nextStateMode == 0 && !automatic_state.empty()) {
-                const auto destination = automatic_state == "Wbc_Tracking"
-                    ? param::config["simulation_initial_state"].as<std::string>(
-                        param::config["FSM"]["_"]["TrackingPrepare"] ? "TrackingPrepare" : "Wbc_Tracking")
-                    : automatic_state;
+                const auto destination = automatic_state == "Wbc_Tracking" ? initial : automatic_state;
                 nextStateMode = FSMStringMap.right.at(destination);
+            }
+        }
+        // Loopback only: start tracking once after a settled Holosoma dwell, standing in for R2+A.
+        const double track_after = param::config["simulation_track_after_holosoma_s"].as<double>(0.);
+        if (param::simulation_reference_start && track_after > 0. && !simulation_tracking_started_
+            && nextStateMode == 0 && currentState->getStateString() == "HolosomaLoco") {
+            if (holosoma_entered_ == 0.) holosoma_entered_ = now;
+            if (now - holosoma_entered_ >= track_after && currentState->canExitTo("Wbc_Tracking")) {
+                simulation_tracking_started_ = true;
+                nextStateMode = FSMStringMap.right.at("Wbc_Tracking");
             }
         }
 

@@ -14,3 +14,7 @@ log/
 .env.*
 /verification/laptop_20261209/cyclonedds-build/
 !/native/build/wbc_g1_ctrl_measured_entry
+/tracking/deploy_nwbo/policy_v3_full/
+/tracking/deploy_nwbo/policy_v4lib_27823/
+/tracking/deploy_nwbo/policy_base_nwbo/
+/tracking/deploy_nwbo/policy_v4full_22876/

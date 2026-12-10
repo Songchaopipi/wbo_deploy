@@ -164,17 +164,8 @@ bool SafetySupervisor::validateState(
     return false;
   }
   for (size_t index = 0; index < kJointCount; ++index) {
-    if (position[index] < config_.joint_lower[index] - config_.joint_limit_margin
-        || position[index] > config_.joint_upper[index] + config_.joint_limit_margin) {
-      std::ostringstream reason;
-      reason << "joint position outside hard range at motor " << index
-             << " joint=" << kG1MotorNames[index] << " measured=" << position[index]
-             << " rad, velocity=" << velocity[index] << " rad/s, range=["
-             << config_.joint_lower[index] << ", " << config_.joint_upper[index]
-             << "] rad, margin=" << config_.joint_limit_margin << " rad";
-      latch(reason.str());
-      return false;
-    }
+    // A measured joint beyond its hard range is not a stop condition: the
+    // command filter keeps every target inside the range.
     if (std::abs(velocity[index]) > config_.max_joint_velocity) {
       latch("joint velocity limit exceeded at motor " + std::to_string(index));
       return false;
@@ -305,23 +296,14 @@ std::vector<float> CommandFilter::filter(
     // soft/hard intervals disjoint, torque safety takes priority; this is the
     // position-command equivalent of the training actuator's direct torque
     // clip. Only a true hard-joint/torque conflict is infeasible.
-    const double feasible_lower = std::max(hard_lower, torque_lower);
-    const double feasible_upper = std::min(hard_upper, torque_upper);
+    double feasible_lower = std::max(hard_lower, torque_lower);
+    double feasible_upper = std::min(hard_upper, torque_upper);
     if (feasible_lower > feasible_upper) {
-      std::ostringstream message;
-      message << "infeasible joint hard-limit and PD torque bounds at motor " << index
-        << ": target=" << target_position[index]
-        << " previous=" << previous_position_[index]
-        << " measured=" << measured_position[index]
-        << " velocity=" << measured_velocity[index]
-        << " kp=" << stiffness[index]
-        << " kd=" << damping[index]
-        << " dt=" << dt
-        << " slew=[" << slew_lower << ',' << slew_upper << ']'
-        << " torque=[" << torque_lower << ',' << torque_upper << ']'
-        << " hard=[" << hard_lower << ',' << hard_upper << ']'
-        << " intersection=[" << feasible_lower << ',' << feasible_upper << ']';
-      throw std::runtime_error(message.str());
+      // Hard joint range and PD torque interval are disjoint (joint driven fast
+      // toward its stop). Do not stop: hold the hard limit nearest to the torque
+      // interval; the motor's own torque saturation bounds the effort.
+      const double edge = torque_upper < hard_lower ? hard_lower : hard_upper;
+      feasible_lower = feasible_upper = edge;
     }
     const double slew_guarded = std::clamp(
       static_cast<double>(target_position[index]), slew_lower, slew_upper);

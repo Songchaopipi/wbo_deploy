@@ -37,6 +37,9 @@ private:
     bool standing_only_ = false;
     bool cold_sim_start_ = false;
     double started_ = 0, updated_ = 0;
+    double entry_blend_s_ = .5;
+    double entry_step_s_ = 0.;
+    std::array<float, 3> entry_step_command_{};
     std::string error_;
     std::function<bool(const unitree::common::UnitreeJoystick&)> toggle_walk_;
 };

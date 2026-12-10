@@ -1,0 +1,169 @@
+{
+  "schema_version": "wbc_motion_library_v1",
+  "files": {
+    "sample_left_2920_mj.npz": {
+      "sha256": "f165c8a0b05ea00ed4862887d1bd6a6c820553ffe1c19d652470760e3db3b351",
+      "size": 1045226
+    },
+    "sample_right_mirror_391_mj.npz": {
+      "sha256": "65533a1619e8e028da39b5bfeb22d9a8f8c6dc2eb14690b046a3ff85df2e3a9a",
+      "size": 1042073
+    },
+    "sample_left_4284_mj.npz": {
+      "sha256": "d2119b21a8da62465e78fb4e794072ac5412c7b5321124d64fbf303ba56e5425",
+      "size": 1044373
+    },
+    "sample_right_2750_mj.npz": {
+      "sha256": "69a3057a376353bee8a82f2b1f8adeb9a733942046e080daf3e644c42c02a51c",
+      "size": 1044738
+    },
+    "sample_left_1957_mj.npz": {
+      "sha256": "7d14c8c96e1ad51e03fab4585a348316d24258a770c8c67736177eac2abb0022",
+      "size": 1044977
+    },
+    "sample_right_4550_mj.npz": {
+      "sha256": "06b742bd7fb3e4a040935411541ce343bb1dc75fea7e9d2983917733d64a07af",
+      "size": 1045881
+    },
+    "sample_left_3035_mj.npz": {
+      "sha256": "6851f300d41ae3bba74d68fddd4fcb189a20ca1fd548b06614f87ccff1536a0e",
+      "size": 1044589
+    },
+    "sample_right_7564_mj.npz": {
+      "sha256": "b9c09642140e992cb8dffd7bf3435bf1aeaabd12daacd7713d8c6c66cfbf67ca",
+      "size": 1046927
+    },
+    "sample_left_8003_mj.npz": {
+      "sha256": "3b335c59a1ebd8a29c3219caf0bd89ca048e924b1ab12f246cf81f1b5e19a400",
+      "size": 1045120
+    },
+    "sample_right_7197_mj.npz": {
+      "sha256": "fec7c803d18297242477ba314d8f08118bf09ed2e30495bae516f614efc01435",
+      "size": 1044708
+    },
+    "sample_left_4953_mj.npz": {
+      "sha256": "50118ea72c7cb986d3e8721b651c8f07f4dd792492219bb6eb6785b5d65d511b",
+      "size": 1043915
+    },
+    "sample_right_8304_mj.npz": {
+      "sha256": "29e2cf3eff48cf312f844cd61cd97cbf7a0a1b86ff5458c9d4aee7b461467aac",
+      "size": 1049568
+    },
+    "sample_left_2937_mj.npz": {
+      "sha256": "603d931722f1384161eb9b20d8f27709f053fa0fb9ddc31b01c19bd52b18475b",
+      "size": 1041961
+    },
+    "sample_right_mirror_4141_mj.npz": {
+      "sha256": "35d602be195a2d661edb7d35f946a6e18e6317dcf5f0e12c3ff87c8bb700398f",
+      "size": 1047432
+    },
+    "sample_left_4847_mj.npz": {
+      "sha256": "fc17996eb92206ed7db10726bdf77171ae481a3145be0ca373ea9a1a174881e4",
+      "size": 1049118
+    },
+    "sample_right_mirror_8865_mj.npz": {
+      "sha256": "07616a43610c25932b533b39d4d804e04c309bf2e1cc503dad2b0c8e532a9167",
+      "size": 1042152
+    },
+    "sample_left_2108_mj.npz": {
+      "sha256": "cf2e3c1f9b5c5c3a0a10572a20764322c3e4c8321307619c6e5aebd83088edc8",
+      "size": 1041978
+    },
+    "sample_right_2374_mj.npz": {
+      "sha256": "1e891a5681cf91f9c50f953470df64ece7467f8877007e5f2227f4ea3e3bbe01",
+      "size": 1044190
+    },
+    "sample_left_mirror_1929_mj.npz": {
+      "sha256": "0a0091ee95dbd5c64615669700c615f071ba3abca7e60298c7e6e9c755ce9c90",
+      "size": 1043824
+    },
+    "sample_right_mirror_4222_mj.npz": {
+      "sha256": "0e0d99e58ae88e43ff2d22cbe1a29eca6a3954885544f5c429f24d9d8b6aacfb",
+      "size": 1046468
+    },
+    "sample_left_1229_mj.npz": {
+      "sha256": "0f7010c5dc468ea188ca8b02f2a1400d5bf3ca146b9d8c50fd0747f8505f7702",
+      "size": 1040302
+    },
+    "sample_right_mirror_7855_mj.npz": {
+      "sha256": "122ded883bbb40d2f82c9c61bea9b11614e8cb6478c9f20a8f4edcc5b2db86c5",
+      "size": 1046382
+    },
+    "sample_left_mirror_8523_mj.npz": {
+      "sha256": "817fb7d5bb5c6b71847c143aabce043d715bb03b8540be064b234b52b9bba6ea",
+      "size": 1048076
+    },
+    "sample_right_1632_mj.npz": {
+      "sha256": "90c037d03e50522901f2430d503de38772ed4613d4f6d03981a19a3b02efdbb3",
+      "size": 1051126
+    },
+    "sample_left_6955_mj.npz": {
+      "sha256": "54e384ac89e5fd7ba8e917ab864b1c2707fb6f91d45ad4b550fa111438f047be",
+      "size": 1045793
+    },
+    "sample_right_mirror_2323_mj.npz": {
+      "sha256": "7201bd9b0090f28dad71ce90f39950c780a149f996c3712e373131bf374395fd",
+      "size": 1047371
+    },
+    "sample_left_mirror_5586_mj.npz": {
+      "sha256": "69b27440a1a41286a0a7b2642a795fb3708abc450cd4537fc56ec9ce2ed58601",
+      "size": 1045637
+    },
+    "sample_right_mirror_7122_mj.npz": {
+      "sha256": "b0d79467f5efd034aa90e25208b37a03ee960b2f180f9fa8a823f3a3a0d8ff14",
+      "size": 1048524
+    },
+    "sample_left_mirror_3719_mj.npz": {
+      "sha256": "e560c06d950432ed42dfb8e50a0eeee3ffe3750de99b23fcb42cd5e10b72b842",
+      "size": 1045967
+    },
+    "sample_right_2521_mj.npz": {
+      "sha256": "5bccb88dbc5b9e98272d222a8ce0b75372a9d659a8cb3e64fbbada4c3a713834",
+      "size": 1049011
+    },
+    "sample_left_mirror_6341_mj.npz": {
+      "sha256": "5ada79c38271f04bd4d3b8dffb51a5805eba5385da0df6657f59e4f7b5912810",
+      "size": 1046462
+    },
+    "sample_right_8637_mj.npz": {
+      "sha256": "afdf0ffe0b172b0f685686d7c63c53c210235848785235b367f6526060c2fb1c",
+      "size": 1044477
+    },
+    "sample_left_104_mj.npz": {
+      "sha256": "7e902cdefd83d1b4488f65fdf1961eee3b63e63574dd45b316768e3066900092",
+      "size": 1041331
+    },
+    "sample_right_mirror_178_mj.npz": {
+      "sha256": "0661ff1eb21502ddb270d7475c3ddf9adad851b99566f406f7d907fc4d203e04",
+      "size": 1047948
+    },
+    "sample_left_mirror_5649_mj.npz": {
+      "sha256": "6ae4a6dadbea5fd41ab4513bdb712d776111e139b8e7f0ca5b6a3948fce8bc00",
+      "size": 1043516
+    },
+    "sample_right_5407_mj.npz": {
+      "sha256": "dda58e87354e44155578dae1279040d4eb09f03d5c8b5f1c1353d13bca23b375",
+      "size": 1046977
+    },
+    "sample_left_6935_mj.npz": {
+      "sha256": "8139e56ab578e8e92c0ca15a38e50dfdd79b9199146291c306b656e6b452650a",
+      "size": 1043775
+    },
+    "sample_right_911_mj.npz": {
+      "sha256": "23bf0c393a0426e76deca0047777d7e46cf4c70c5b8446db4ac3b767e537eea9",
+      "size": 1049473
+    },
+    "sample_left_3033_mj.npz": {
+      "sha256": "ffb76585b20270300d06a37d4b879e3915e2fc3fc8e05c66dfac5ab448272eb1",
+      "size": 1045228
+    },
+    "sample_right_mirror_3922_mj.npz": {
+      "sha256": "862b6212750752b9ea69b4e621f1561e0692e0a2ba9afe148b79fc85f8cbf7b7",
+      "size": 1049911
+    },
+    "manifest.yaml": {
+      "sha256": "50483ea384fe782aa248bf80019521050cb12dc0748fe55ee638e6ede1a0c3c5",
+      "size": 2649
+    }
+  }
+}

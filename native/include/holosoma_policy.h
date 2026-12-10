@@ -2,6 +2,7 @@
 
 #include "isaaclab/assets/articulation/articulation.h"
 #include <array>
+#include <atomic>
 #include <filesystem>
 #include <memory>
 #include <vector>
@@ -9,6 +10,14 @@
 namespace isaaclab { class OrtRunner; }
 
 namespace wbc_deploy {
+
+// Reference velocity at the end of a tracked clip, heading frame (vx, vy, wz).
+// Set by the tracker when its clip completes, consumed by Holosoma on takeover.
+struct HandoffHint {
+    std::atomic<bool> valid{false};
+    std::atomic<float> vx{0.f}, vy{0.f}, wz{0.f};
+};
+HandoffHint& handoffHint();
 
 class HolosomaFeatures {
 public:

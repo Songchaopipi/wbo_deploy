@@ -26,6 +26,7 @@ private:
   bool reference_ready_=false;
   bool nominal_hold_ready_=false;
   bool prepare_on_entry_=false, preparing_=false;
+  bool forced_tracking_entry_=false;
   double preparation_start_=0., preparation_duration_=2., settled_since_=0.;
   std::vector<float> initial_q_, initial_target_, initial_kp_, initial_kd_;
 };

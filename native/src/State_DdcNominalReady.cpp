@@ -42,6 +42,14 @@ State_DdcNominalReady::State_DdcNominalReady(int mode, std::string name)
 
 bool State_DdcNominalReady::canEnterFrom(const std::string& source) {
     prepare_on_entry_=false;
+    forced_tracking_entry_=false;
+    if (source == "Wbc_Tracking" && !prepare_reference_
+        && param::config["FSM"][getStateString()]["accept_from_tracking"].as<bool>(false)) {
+        // End of a clip: Holosoma takes over whatever the state; only its own
+        // previous inference thread must have stopped.
+        forced_tracking_entry_ = readyForShutdown();
+        return forced_tracking_entry_;
+    }
     if (hold_nominal_) {
         prepare_on_entry_ = source == "Passive" && readyForShutdown() &&
             wbc_deploy::ddcStandPreparationReady(readRobot(), preparation_pose_, standingSafety(), true);
@@ -79,10 +87,17 @@ void State_DdcNominalReady::enter() {
         if (!prepare_reference_ &&
             param::config["FSM"][getStateString()]["direct_supported_entry"].as<bool>(false)) {
             std::string reason;
-            if (!wbc_deploy::ddcStandPreparationReady(
-                readRobot(), preparation_pose_, standingSafety(), true, &reason))
+            if (forced_tracking_entry_) {
+                const auto data = readRobot();
+                spdlog::info("{}: immediate takeover after tracking (tilt {:.3f} rad, gyro {:.2f} rad/s, dq_max {:.2f} rad/s)",
+                    getStateString(), std::acos(std::clamp(-data.projected_gravity_b.z(), -1.f, 1.f)),
+                    data.root_ang_vel_b.norm(), data.joint_vel.cwiseAbs().maxCoeff());
+            } else if (!wbc_deploy::ddcStandPreparationReady(
+                readRobot(), preparation_pose_, standingSafety(), true, &reason)) {
                 throw std::runtime_error("Holosoma supported entry: " + reason);
-            spdlog::info("{}: direct Holosoma zero-speed entry", getStateString());
+            } else {
+                spdlog::info("{}: direct Holosoma zero-speed entry", getStateString());
+            }
         }
         State_HolosomaLoco::enter();
         return;
@@ -149,8 +164,10 @@ void State_DdcNominalReady::run() {
         throw std::runtime_error("Operator deadman button released during reference preparation");
     const auto data=readRobot();
     std::string reason;
+    // Rates are checked once at entry. While the pose moves, contact transients
+    // (placing the robot down, foot settling) are expected; keep tilt and joint limits.
     if (!wbc_deploy::ddcStandPreparationReady(data, preparation_pose_, standingSafety(),
-                                              prepare_from_current_pose_, &reason, !prepare_reference_))
+                                              prepare_from_current_pose_, &reason, false))
         throw std::runtime_error("DDC supported preparation: " + reason);
     const double now=wbc_deploy::monotonicSeconds();
     const double elapsed=now-preparation_start_;

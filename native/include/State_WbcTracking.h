@@ -108,6 +108,10 @@ private:
     double terminal_hold_s_ = 0.5;
     double terminal_timeout_s_ = 3.0;
     bool prepare_tracking_entry_ = false;
+    bool direct_entry_ = false;
+    bool terminal_wait_for_stand_ = false;
+    double terminal_wait_logged_ = 0.0;
+    double terminal_settle_max_s_ = 0.0;
     int approach_frames_ = 0;
     bool check_after_approach_ = false;
     double entry_deadline_ = 0.0;

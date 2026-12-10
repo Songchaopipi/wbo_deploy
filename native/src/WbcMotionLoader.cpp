@@ -348,6 +348,11 @@ Eigen::Vector3f WbcMotionLoader::terminal_anchor_lin_vel_w() const
   return heading_alignment_ * anchor_lin_vels_.back();
 }
 
+Eigen::Quaternionf WbcMotionLoader::terminal_anchor_quat_w() const
+{
+  return heading_alignment_ * anchor_quaternions_.back();
+}
+
 Eigen::Vector3f WbcMotionLoader::terminal_anchor_ang_vel_w() const
 {
   return heading_alignment_ * anchor_ang_vels_.back();

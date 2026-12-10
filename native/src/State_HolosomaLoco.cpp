@@ -84,6 +84,28 @@ void State_HolosomaLoco::enter() {
         updated_ = 0;
         started_ = wbc_deploy::monotonicSeconds();
     }
+    entry_blend_s_ = param::config["FSM"][getStateString()]["entry_blend_s"].as<double>(.5);
+    if (!(entry_blend_s_ > 0.) || entry_blend_s_ > 2.) throw std::runtime_error("Invalid Holosoma entry_blend_s");
+    // After a tracked clip: walk out of the clip's final velocity instead of
+    // freezing the gait. The command starts at the reference end velocity
+    // (clamped), decays linearly to a small floor, and the gait clock runs for
+    // entry_step_s; then the zero-speed stand resumes.
+    entry_step_s_ = 0.;
+    {
+        auto& hint = wbc_deploy::handoffHint();
+        const double step_s = param::config["FSM"][getStateString()]["entry_step_s"].as<double>(0.);
+        if (!std::isfinite(step_s) || step_s < 0. || step_s > 5.) throw std::runtime_error("Invalid Holosoma entry_step_s");
+        if (hint.valid.exchange(false) && step_s > 0.) {
+            const auto cap = param::config["FSM"][getStateString()]["entry_step_cap"].as<std::vector<float>>(
+                std::vector<float>{.8f, .4f, .8f});
+            entry_step_command_ = {std::clamp(hint.vx.load(), -cap.at(0), cap.at(0)),
+                                   std::clamp(hint.vy.load(), -cap.at(1), cap.at(1)),
+                                   std::clamp(hint.wz.load(), -cap.at(2), cap.at(2))};
+            entry_step_s_ = step_s;
+            spdlog::info("Holosoma: stepping exit for {:.1f}s from reference velocity ({:.2f}, {:.2f}, {:.2f})",
+                         step_s, entry_step_command_[0], entry_step_command_[1], entry_step_command_[2]);
+        }
+    }
     toggle_walk_ = compileJoystickTransition("RT + right");
     running_ = true;
     finished_ = false;
@@ -107,7 +129,17 @@ void State_HolosomaLoco::enter() {
                     axes = axes_;
                     walking = walking_;
                 }
-                const auto velocity = command.update(axes, walking, .02f);
+                auto velocity = command.update(axes, walking, .02f);
+                if (entry_step_s_ > 0.) {
+                    const double t = wbc_deploy::monotonicSeconds() - started_;
+                    if (t < entry_step_s_) {
+                        const float decay = static_cast<float>(1. - t / entry_step_s_);
+                        for (size_t i = 0; i < 3; ++i) velocity[i] = entry_step_command_[i] * decay;
+                        // Keep the gait clock running: a zero command freezes it.
+                        if (std::hypot(velocity[0], velocity[1]) < .05f && std::abs(velocity[2]) < .05f)
+                            velocity[0] = .05f;
+                    }
+                }
                 const auto targets = policy_.step(data, velocity);
                 const double now = wbc_deploy::monotonicSeconds();
                 const bool stationary = !walking && std::all_of(velocity.begin(), velocity.end(),
@@ -179,7 +211,7 @@ void State_HolosomaLoco::run() {
     // A nominal-start loopback plant has no external support when released.
     // Its first command must already bear weight. Normal live handoffs blend.
     const float alpha = cold_sim_start_
-        ? 1.f : static_cast<float>(std::clamp((now - started_) / .5, 0., 1.));
+        ? 1.f : static_cast<float>(std::clamp((now - started_) / entry_blend_s_, 0., 1.));
     for (int i = 0; i < 29; ++i) {
         auto& cmd = lowcmd->msg_.motor_cmd()[i];
         cmd.q() = entry_q_[i] + alpha * (targets[i] - entry_q_[i]);

@@ -50,6 +50,7 @@ public:
   Eigen::VectorXf terminal_joint_vel() const;
   Eigen::Vector3f terminal_anchor_lin_vel_w() const;
   Eigen::Vector3f terminal_anchor_ang_vel_w() const;
+  Eigen::Quaternionf terminal_anchor_quat_w() const;
   float ref_base_height(float env_origin_z) const;
   std::vector<float> ref_base_lin_vel_b() const;
   std::vector<float> ref_base_ang_vel_b() const;

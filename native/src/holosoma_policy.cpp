@@ -63,6 +63,11 @@ void HolosomaFeatures::acceptAction(const std::vector<float>& action) {
     for (size_t i = 0; i < 29; ++i) action_[i] = std::clamp(action[i], -100.f, 100.f);
 }
 
+HandoffHint& handoffHint() {
+    static HandoffHint hint;
+    return hint;
+}
+
 std::array<float, 3> HolosomaCommand::update(const std::array<float, 3>& axes, bool walking, float dt) {
     if (!std::isfinite(dt) || dt <= 0 || dt > .1f) throw std::runtime_error("Invalid command timestep");
     constexpr std::array<float, 3> limits{.3f, .2f, .4f}, acceleration{.5f, .5f, .8f};

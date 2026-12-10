@@ -10,6 +10,7 @@
 #include "wbc_tracking_params.h"
 #include "wbo_observation_runtime.h"
 #include "supermimic_policy.h"
+#include "holosoma_policy.h"
 #include "isaaclab/algorithms/algorithms.h"
 
 #include <spdlog/spdlog.h>
@@ -48,11 +49,23 @@ State_WbcTracking::State_WbcTracking(int state_mode, std::string state_string)
     throw std::runtime_error("WBC end_state must be FixStand, Passive, Hold or HolosomaLoco");
   }
   terminal_hold_s_ = cfg["terminal_hold_s"].as<double>(0.5);
+  double terminal_hold_s = terminal_hold_s_;
   terminal_timeout_s_ = cfg["terminal_timeout_s"].as<double>(3.0);
   initial_pose_tolerance_ = cfg["initial_pose_tolerance"].as<float>(0.6f);
   entry_blend_s_ = cfg["entry_blend_s"].as<double>(0.0);
   max_reference_tilt_error_ = cfg["max_reference_tilt_error"].as<float>(0.9f);
   auto_play_on_entry_ = cfg["auto_play_on_entry"].as<bool>(false);
+  // Direct entry: the tracker takes over from the measured Holosoma stance and
+  // plays from frame zero, as in training. No first-frame approach or settle gate.
+  direct_entry_ = cfg["direct_entry"].as<bool>(false);
+  terminal_wait_for_stand_ = cfg["terminal_timeout_action"].as<std::string>("stop") == "hold";
+  // Immediate handoff: the clip's last tick requests Holosoma, whatever the robot state.
+  if (cfg["terminal_handoff"].as<std::string>("guarded") == "immediate") {
+    terminal_hold_s = 0.0;
+    terminal_wait_for_stand_ = true;
+  }
+  terminal_hold_s_ = terminal_hold_s;
+  terminal_settle_max_s_ = cfg["terminal_settle_max_s"].as<double>(0.0);
   nominal_lifecycle_ = cfg["nominal_lifecycle"].as<bool>(false);
   nominal_handoff_.dwell_s=cfg["nominal_stable_s"].as<double>(.5);
   if(nominal_handoff_.dwell_s<=0 || !std::isfinite(nominal_handoff_.dwell_s))
@@ -86,7 +99,8 @@ State_WbcTracking::State_WbcTracking(int state_mode, std::string state_string)
 
   YAML::Node deploy;
   const auto backend = cfg["policy_backend"].as<std::string>("wbt");
-  prepare_tracking_entry_ = backend == "supermimic_tracking" && root["FSM"]["_"]["TrackingPrepare"].IsDefined();
+  prepare_tracking_entry_ = !direct_entry_ && backend == "supermimic_tracking"
+      && root["FSM"]["_"]["TrackingPrepare"].IsDefined();
   if (backend == "supermimic" || backend == "instanttrack" || backend == "ddc" || backend == "supermimic_tracking") {
     supermimic_policy_ = std::make_unique<wbc_deploy::SuperMimicPolicy>(policy_dir, backend);
     deploy = supermimic_policy_->deploymentConfig();
@@ -262,6 +276,15 @@ void State_WbcTracking::handleClipSwitch()
     terminal_reference_stationary_ = wbc_deploy::referenceIsStationary(
       std::vector<float>(ref_dq.data(), ref_dq.data() + ref_dq.size()),
       {ref_lv.x(), ref_lv.y(), ref_lv.z()}, {ref_av.x(), ref_av.y(), ref_av.z()}, safety_cfg_);
+    {
+      const Eigen::Quaternionf q = motion->terminal_anchor_quat_w();
+      const float yaw = std::atan2(2.f * (q.w() * q.z() + q.x() * q.y()), 1.f - 2.f * (q.y() * q.y() + q.z() * q.z()));
+      auto& hint = wbc_deploy::handoffHint();
+      hint.vx = std::cos(yaw) * ref_lv.x() + std::sin(yaw) * ref_lv.y();
+      hint.vy = -std::sin(yaw) * ref_lv.x() + std::cos(yaw) * ref_lv.y();
+      hint.wz = ref_av.z();
+      hint.valid = true;
+    }
     terminal_started_ = wbc_deploy::monotonicSeconds();
     telemetry_finished_=true;
     terminal_stable_since_ = 0.0;
@@ -561,7 +584,8 @@ bool State_WbcTracking::standingHandoffPending() const
 
 bool State_WbcTracking::canEnterFrom(const std::string& source)
 {
-  return worker_finished_.load() && (wbc_deploy::standingPlaylist().entries.empty() || source == "TrackingPrepare");
+  return worker_finished_.load() && (wbc_deploy::standingPlaylist().entries.empty() || source == "TrackingPrepare"
+      || (direct_entry_ && source == "HolosomaLoco"));
 }
 
 bool State_WbcTracking::canExitTo(const std::string& target)
@@ -726,7 +750,10 @@ void State_WbcTracking::checkInitialPose()
   }
   Eigen::Index joint = 0;
   const float maximum_error = (reference - actual).cwiseAbs().maxCoeff(&joint);
-  if (maximum_error > initial_pose_tolerance_) {
+  if (direct_entry_) {
+    spdlog::info("Direct entry from measured stance: max joint error to frame zero {:.3f} rad (joint {})",
+                 maximum_error, joint);
+  } else if (maximum_error > initial_pose_tolerance_) {
     std::ostringstream message;
     message << "Clip start pose is incompatible with current joints; joint=" << joint
             << " actual=" << actual[joint] << " reference=" << reference[joint]
@@ -747,11 +774,25 @@ void State_WbcTracking::checkTerminalState()
   if (terminal_started_ == 0.0) return;
   if (end_state_ == "HolosomaLoco") {
     const double elapsed = wbc_deploy::monotonicSeconds() - terminal_started_;
-    if (elapsed >= terminal_hold_s_) {
+    // Optional bounded settle: request as soon as the body is calm, and at the
+    // latest after terminal_settle_max_s, whatever the state.
+    bool calm = true;
+    if (terminal_settle_max_s_ > 0. && elapsed < terminal_settle_max_s_) {
+      const auto& d = env->robot->data;
+      calm = d.root_ang_vel_b.norm() < 1.0f && d.joint_vel.cwiseAbs().maxCoeff() < 2.0f;
+    }
+    if (elapsed >= terminal_hold_s_ && calm) {
       requested_transition_.store(FSMStringMap.right.at("HolosomaLoco"));
     }
     if (elapsed >= terminal_timeout_s_) {
-      throw std::runtime_error("Terminal handoff to the standing actor did not become admissible");
+      if (!terminal_wait_for_stand_)
+        throw std::runtime_error("Terminal handoff to the standing actor did not become admissible");
+      // Keep the tracker balancing on the final frame until Holosoma accepts.
+      const double now = wbc_deploy::monotonicSeconds();
+      if (now - terminal_wait_logged_ >= 1.) {
+        spdlog::warn("Terminal handoff waiting {:.1f}s: tracker holds the final frame until Holosoma accepts", elapsed);
+        terminal_wait_logged_ = now;
+      }
     }
     return;
   }
